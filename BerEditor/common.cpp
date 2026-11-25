@@ -33,6 +33,9 @@ extern int g_nVerbose;
 const QString GetSystemID()
 {
     QString strID;
+    strID = QSysInfo::machineUniqueId();
+
+    if( strID.length() >= 8 ) return strID;
 
 #ifdef Q_OS_MACOS
     QProcess proc;
@@ -65,7 +68,6 @@ const QString GetSystemID()
         }
     }
 #endif
-
     return strID;
 }
 
