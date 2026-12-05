@@ -128,5 +128,7 @@
         <file>images/est.png</file>
         <file>images/manual.png</file>
         <file>LICENSE</file>
+        <file>i18n/bereditor_ja_JP.ts</file>
+        <file>i18n/bereditor_ja_JP.qm</file>
     </qresource>
 </RCC>

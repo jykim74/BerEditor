@@ -410,6 +410,7 @@ RESOURCES += \
     bereditor.qrc
 
 TRANSLATIONS += i18n/bereditor_ko_KR.ts
+TRANSLATIONS += i18n/bereditor_ja_JP.ts
 
 
 

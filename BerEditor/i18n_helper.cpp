@@ -16,6 +16,7 @@ const char* langs[] = {
     NULL,
     "en",
     "ko_KR",
+    "ja_JP",
     NULL
 };
 
