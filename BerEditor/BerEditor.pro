@@ -411,6 +411,9 @@ RESOURCES += \
 
 TRANSLATIONS += i18n/bereditor_ko_KR.ts
 TRANSLATIONS += i18n/bereditor_ja_JP.ts
+TRANSLATIONS += i18n/bereditor_zh_CN.ts
+TRANSLATIONS += i18n/bereditor_es_ES.ts
+TRANSLATIONS += i18n/bereditor_de_DE.ts
 
 
 

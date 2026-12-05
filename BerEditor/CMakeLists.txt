@@ -372,6 +372,13 @@ target_compile_definitions( ${PROJECT_NAME} PRIVATE
     QT_DEPRECATED_WARNINGS
 )
 
+#qt_create_translation(${PROJECT_NAME}
+#    TS_FILES
+#        i18n/bereditor_ko_KR.ts
+#        i18n/bereditor_ja_JP.ts
+#    RESOURCE_PREFIX "/i18n"      # .qm 파일을 리소스 :/i18n/ 에 넣음
+#)
+
 
 find_package(Qt${QT_VERSION_MAJOR} COMPONENTS Widgets LinguistTools REQUIRED)
 set(TS_FILES bereditor_ko_KR.ts)
