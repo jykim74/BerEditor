@@ -23,6 +23,9 @@
 #include <QFileDialog>
 #include <QElapsedTimer>
 
+#include "ai_dlg.h"
+#include "ai_assist.h"
+
 BerTreeView::BerTreeView( QWidget *parent )
     : QTreeView (parent)
 {
@@ -756,6 +759,7 @@ void BerTreeView::ShowContextMenu(QPoint point)
         QAction *pChangeDefinite = NULL;
         QAction *pBinViewAct = NULL;
         QAction *pTextViewAct = NULL;
+        QAction *pExplainAIAct = NULL;
 
         if( item->isConstructed() )
         {
@@ -773,6 +777,11 @@ void BerTreeView::ShowContextMenu(QPoint point)
         pBinViewAct = menu.addAction( tr("Binary view" ), tree_model, SLOT(BinView()));
         pTextViewAct = menu.addAction( tr( "Text view" ), tree_model, SLOT(TextView()));
 
+#ifdef _AI
+        menu.addSeparator();
+        pExplainAIAct = menu.addAction( tr("Explain with AI"), this, SLOT(explainWithAI()) );
+#endif
+
         if( item->parent() )
             pDeleteAct = menu.addAction( tr("Delete node" ), tree_model, SLOT(DeleteBER()));
 
@@ -784,6 +793,7 @@ void BerTreeView::ShowContextMenu(QPoint point)
             if( pDeleteAct != NULL ) pDeleteAct->setEnabled( false );
             if( pChangeDefinite != NULL ) pChangeDefinite->setEnabled( false );
             if( pTextViewAct != NULL ) pTextViewAct->setEnabled( false );
+            if( pExplainAIAct != NULL ) pExplainAIAct->setEnabled( false );
         }
 
         if( item->isType( JS_OCTETSTRING ) || item->isType( JS_BITSTRING ) )
@@ -864,6 +874,17 @@ end :
 
     onItemClicked( index );
     expand( index );
+}
+
+void BerTreeView::explainWithAI()
+{
+    BerItem *item = currentItem();
+    if( item == NULL ) return;
+
+    BerModel *tree_model = (BerModel *)model();
+    AIDlg::openDlg( AI_TASK_EXPLAIN_NODE,
+                   AIAssist::buildNodeContext( item, &tree_model->getBER() ),
+                   berApplet->mainWindow() );
 }
 
 void BerTreeView::expandToTop( const BerItem *pItem )

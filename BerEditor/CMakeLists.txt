@@ -17,6 +17,7 @@ set(CMAKE_AUTORCC ON)
 
 add_definitions( -D_USE_LCN_SRV )
 add_definitions( -D_STDLIB_PATCH )
+#add_definitions( -D_AI )
 
 
 set( OPENSSL "openssl35" )
@@ -241,8 +242,7 @@ add_executable(${PROJECT_NAME}
     sel_list_dlg.h sel_list_dlg.cpp sel_list_dlg.ui
     dns_check_dlg.h dns_check_dlg.cpp dns_check_dlg.ui
     make_dn_dlg.cpp make_dn_dlg.h make_dn_dlg.ui
-
-
+    ai_assist.h ai_assist.cpp ai_dlg.h ai_dlg.cpp ai_settings_dlg.h ai_settings_dlg.cpp
 
 )
 

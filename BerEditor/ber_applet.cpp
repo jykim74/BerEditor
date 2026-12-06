@@ -35,6 +35,9 @@
 #include "lcn_info_dlg.h"
 #include "js_gen.h"
 
+#include "ai_assist.h"
+#include "ai_dlg.h"
+
 BerApplet *berApplet;
 
 BerApplet::BerApplet(QObject *parent) : QObject(parent)
@@ -264,7 +267,23 @@ void BerApplet::warningBox(const QString& msg, QWidget *parent)
     box.setWindowTitle(getBrand());
     box.setIcon(QMessageBox::Warning);
     box.addButton(tr("OK"), QMessageBox::YesRole);
+
+#ifdef _AI
+    QPushButton *aiBtn = NULL;
+    if( AIAssist::showErrorButton() )
+        aiBtn = box.addButton( tr("Diagnose with AI"), QMessageBox::ActionRole );
+#endif
+
     box.exec();
+
+#ifdef _AI
+    if( aiBtn && box.clickedButton() == aiBtn )
+    {
+        QWidget *pWin = parent ? parent : (QWidget *)main_win_;
+        AIDlg::openDlg( AI_TASK_DIAGNOSE_ERROR,
+                       AIAssist::buildErrorContext( msg, pWin->windowTitle() ), pWin );
+    }
+#endif
 
     if (!parent && main_win_) {
         main_win_->showWindow();

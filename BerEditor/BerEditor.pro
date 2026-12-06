@@ -26,6 +26,7 @@ DEFINES += BER_EDITOR_VERSION=$$PROJECT_VERSION
 #DEFINES += _AUTO_UPDATE
 DEFINES += USE_OCSP
 DEFINES += _USE_LCN_SRV
+#DEFINES += _AI
 
 # You can also make your code fail to compile if you use deprecated APIs.
 # In order to do so, uncomment the following line.
@@ -140,7 +141,10 @@ SOURCES += \
     sel_list_dlg.cpp \
     dns_check_dlg.cpp \
     est_client_dlg.cpp \
-    make_dn_dlg.cpp
+    make_dn_dlg.cpp \
+    ai_assist.cpp \
+    ai_dlg.cpp \
+    ai_settings_dlg.cpp
 
 
 HEADERS += \
@@ -246,7 +250,10 @@ HEADERS += \
     sel_list_dlg.h \
     dns_check_dlg.h \
     est_client_dlg.h \
-    make_dn_dlg.h
+    make_dn_dlg.h \
+    ai_assist.h \
+    ai_dlg.h \
+    ai_settings_dlg.h
 
 
 

@@ -33,6 +33,7 @@ private slots:
     void onItemClicked( const QModelIndex& index );
     void ShowContextMenu( QPoint point );
     void ExpandValue();
+    void explainWithAI();
 
 
 public slots:
