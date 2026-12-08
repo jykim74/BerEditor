@@ -1305,22 +1305,8 @@ void DocSignerDlg::clickCMSMakeSign()
     if( ret != 0 ) goto end;
 
 
-
-#if 0
-    ret = JS_PKCS7_makeSignedData(
-                                         &binSrc,
-                                         &binPri,
-                                         &binCert,
-                                         nFlags,
-                                         &binSigned );
-#else
-    ret = JS_CMS_makeSignedData(
-                                         &binSrc,
-                                         &binPri,
-                                         &binCert,
-                                         nFlags,
-                                         &binSigned );
-#endif
+    ret = JS_CMS_makeSignedData2( &binSrc, strHash.toStdString().c_str(), &binPri, &binCert, nFlags, &binSigned );
+//    ret = JS_CMS_makeSignedData( &binSrc, &binPri, &binCert, nFlags, &binSigned );
 
     if( ret == JSR_OK && mUseTSPCheck->isChecked() == true )
     {
