@@ -79,6 +79,8 @@ void TSPClientDlg::initUI()
     QDateTime dateTime = QDateTime::currentDateTime();
     mVerifyDateTime->setDateTime(dateTime);
 
+    mPKCS7Check->setChecked( true );
+
     checkAtTime();
 }
 
@@ -424,11 +426,23 @@ void TSPClientDlg::clickVerify()
         tAtTime = mVerifyDateTime->dateTime().toSecsSinceEpoch();
 
 
-    ret = JS_TSP_verifyResponse( &binRsp,
+    if( mPKCS7Check->isChecked() == true )
+    {
+        ret = JS_TSP_verifyResponse( &binRsp,
                                 mCAListCheck->isChecked() ? strCAManPath.toLocal8Bit().toStdString().c_str() : NULL,
                                 mTrustListCheck->isChecked() ? strTrustPath.toLocal8Bit().toStdString().c_str() : NULL,
                                 &binCA,
                                 &binSrvCert, tAtTime, &binData, sResMsg );
+    }
+    else
+    {
+        ret = JS_TSP_verifyResponseCMS( &binRsp,
+                                    mCAListCheck->isChecked() ? strCAManPath.toLocal8Bit().toStdString().c_str() : NULL,
+                                    mTrustListCheck->isChecked() ? strTrustPath.toLocal8Bit().toStdString().c_str() : NULL,
+                                    &binCA,
+                                    &binSrvCert, tAtTime, &binData, sResMsg );
+    }
+
     if( ret == JSR_VERIFY )
     {
         berApplet->messageLog( tr( "verify reponse successfully"), this );
@@ -497,16 +511,32 @@ void TSPClientDlg::clickVerifySigned()
         goto end;
     }
 
-    ret = JS_PKCS7_verifySignedData(
-        &binSigned,
-        &binSrvCert,
-        NULL,
-        nFlags,
-        check_t,
-        mCAListCheck->isChecked() ? berApplet->settingsMgr()->CACertPath().toLocal8Bit().toStdString().c_str() : NULL,
-        mTrustListCheck->isChecked() ? berApplet->settingsMgr()->trustCertPath().toLocal8Bit().toStdString().c_str() : NULL,
-        &binMsg,
-        sResMsg );
+    if( mPKCS7Check->isChecked() == true )
+    {
+        ret = JS_PKCS7_verifySignedData(
+            &binSigned,
+            &binSrvCert,
+            NULL,
+            nFlags,
+            check_t,
+            mCAListCheck->isChecked() ? berApplet->settingsMgr()->CACertPath().toLocal8Bit().toStdString().c_str() : NULL,
+            mTrustListCheck->isChecked() ? berApplet->settingsMgr()->trustCertPath().toLocal8Bit().toStdString().c_str() : NULL,
+            &binMsg,
+            sResMsg );
+    }
+    else
+    {
+        ret = JS_CMS_verifySignedData(
+            &binSigned,
+            &binSrvCert,
+            NULL,
+            nFlags,
+            check_t,
+            mCAListCheck->isChecked() ? berApplet->settingsMgr()->CACertPath().toLocal8Bit().toStdString().c_str() : NULL,
+            mTrustListCheck->isChecked() ? berApplet->settingsMgr()->trustCertPath().toLocal8Bit().toStdString().c_str() : NULL,
+            &binMsg,
+            sResMsg );
+    }
 
     if( ret == JSR_VERIFY )
     {
