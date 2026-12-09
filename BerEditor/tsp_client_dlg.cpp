@@ -390,12 +390,10 @@ void TSPClientDlg::clickVerify()
     QString strCAManPath = berApplet->settingsMgr()->CACertPath();
     QString strTrustPath = berApplet->settingsMgr()->trustCertPath();
 
-    JTSTInfo    sTSTInfo;
     char        sResMsg[1024];
 
     time_t tAtTime = time(NULL);
 
-    memset( &sTSTInfo, 0x00, sizeof(sTSTInfo));
     memset( sResMsg, 0x00, sizeof(sResMsg));
 
     if( strRspHex.length() < 1 )
@@ -430,7 +428,7 @@ void TSPClientDlg::clickVerify()
                                 mCAListCheck->isChecked() ? strCAManPath.toLocal8Bit().toStdString().c_str() : NULL,
                                 mTrustListCheck->isChecked() ? strTrustPath.toLocal8Bit().toStdString().c_str() : NULL,
                                 &binCA,
-                                &binSrvCert, tAtTime, &binData, &sTSTInfo, sResMsg );
+                                &binSrvCert, tAtTime, &binData, sResMsg );
     if( ret == JSR_VERIFY )
     {
         berApplet->messageLog( tr( "verify reponse successfully"), this );
@@ -445,7 +443,6 @@ end :
     JS_BIN_reset( &binCA );
     JS_BIN_reset( &binSrvCert );
     JS_BIN_reset( &binData );
-    JS_TSP_resetTSTInfo( &sTSTInfo );
 }
 
 void TSPClientDlg::clickVerifySigned()
