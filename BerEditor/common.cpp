@@ -1606,7 +1606,7 @@ int checkOCSP( const QString strURL, const BIN *pCA, const BIN *pCert, JCertStat
     ret = JS_OCSP_decodeResponse( &binDER, NULL, 0, &sIDInfo, pStatusInfo, &binSigner, sResMsg );
     if( ret != JSR_VERIFY )
     {
-        if( g_nVerbose ) fprintf( stderr, "failed to decode respose:%d(%s)\n", ret, sResMsg);
+        if( g_nVerbose ) fprintf( stderr, "failed to decode response:%d(%s)\n", ret, sResMsg);
         goto end;
     }
 

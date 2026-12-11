@@ -272,7 +272,7 @@ void TTLVClientDlg::clickSend()
 
     if( strURL.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert KMIP URL"), this );
+        berApplet->warningBox( tr( "Enter KMIP URL"), this );
         mURLCombo->setFocus();
         return;
     }
@@ -395,7 +395,7 @@ void TTLVClientDlg::clickSend()
         ret = JS_KMS_receiveSSL( pSSL, &binResponse );
         if( ret != 0 )
         {
-            berApplet->warningBox( tr( "failed to recv TTLV: %1").arg( JERR(ret) ), this );
+            berApplet->warningBox( tr( "failed to receive TTLV: %1").arg( JERR(ret) ), this );
             goto end;
         }
     }
@@ -411,7 +411,7 @@ void TTLVClientDlg::clickSend()
         ret = JS_KMS_receive( nSockFd, &binResponse );
         if( ret != 0 )
         {
-            berApplet->warningBox( tr( "failed to recv TTLV: %1").arg( JERR(ret) ), this );
+            berApplet->warningBox( tr( "failed to receive TTLV: %1").arg( JERR(ret) ), this );
             goto end;
         }
     }

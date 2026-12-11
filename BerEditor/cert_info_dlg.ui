@@ -266,7 +266,7 @@
      </widget>
      <widget class="QWidget" name="mPathTab">
       <attribute name="title">
-       <string>Path Validataion</string>
+       <string>Path Validation</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <item>
@@ -470,7 +470,7 @@
             <item row="2" column="1">
              <widget class="QPushButton" name="mOCSPCheckBtn">
               <property name="toolTip">
-               <string>Ceritificattion valid check with OCSP Server</string>
+               <string>Check certificate status with OCSP server</string>
               </property>
               <property name="text">
                <string>OCSP Check</string>

@@ -236,7 +236,7 @@ void EditValueDlg::runChange()
     BerModel *ber_model = (BerModel *)ber_item_->model();
     QStringList listPos;
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure you want to modify it?" ), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to modify it?" ), this, false );
     if( bVal == false ) return;
 
     ret = getBINFromString( &binNewVal, mValueTypeCombo->currentText(), strValue );
@@ -244,7 +244,7 @@ void EditValueDlg::runChange()
 
     if( ber_item_->isType( JS_BOOLEAN ) && binNewVal.nLen > 1 )
     {
-        berApplet->warningBox( tr( "In the boolean case, the input value is 1 byte." ), this );
+        berApplet->warningBox( tr( "A BOOLEAN value must be 1 byte." ), this );
         mValueText->setFocus();
         JS_BIN_reset( &binNewVal );
         return;
@@ -254,7 +254,7 @@ void EditValueDlg::runChange()
     {
         if( binNewVal.pVal[0] >= 0x08 )
         {
-            berApplet->warningBox( tr( "The first byte of a bit string is between 0x00 and 0x07." ), this );
+            berApplet->warningBox( tr( "The first byte of a bit string must be between 0x00 and 0x07." ), this );
             mValueText->setFocus();
             JS_BIN_reset( &binNewVal );
             return;
@@ -322,7 +322,7 @@ void EditValueDlg::runAdd()
 
     if( ber_item_->isType( JS_BOOLEAN ) && binVal.nLen > 1 )
     {
-        berApplet->warningBox( tr( "In the boolean case, the input value is 1 byte." ), this );
+        berApplet->warningBox( tr( "A BOOLEAN value must be 1 byte." ), this );
         mValueText->setFocus();
         ret = JSR_ERR;
         goto end;
@@ -332,7 +332,7 @@ void EditValueDlg::runAdd()
     {
         if( binData.pVal[0] >= 0x08 )
         {
-            berApplet->warningBox( tr( "The first byte of a bit string is between 0x00 and 0x07." ), this );
+            berApplet->warningBox( tr( "The first byte of a bit string must be between 0x00 and 0x07." ), this );
             mValueText->setFocus();
             ret = JSR_ERR;
             goto end;

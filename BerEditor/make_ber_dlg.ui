@@ -35,14 +35,14 @@
      <item row="0" column="3">
       <widget class="QCheckBox" name="mMoreTypeCheck">
        <property name="text">
-        <string>More Type</string>
+        <string>More Types</string>
        </property>
       </widget>
      </item>
      <item row="0" column="1">
       <widget class="QLabel" name="mHeadLabel">
        <property name="text">
-        <string>Basic Encoding Rule Encode</string>
+        <string>Basic Encoding Rules Encode</string>
        </property>
       </widget>
      </item>

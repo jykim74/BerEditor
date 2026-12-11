@@ -115,7 +115,7 @@ void SSSDlg::initialize()
     mShareText->setValidator( regVal );
 
     mPrimeText->setPlaceholderText( tr( "Enter the prime number to use for SSS" ) );
-    mShareText->setPlaceholderText( tr( "Enter the values ​​to combine" ));
+    mShareText->setPlaceholderText( tr( "Enter the values to combine" ));
     mSrcText->setPlaceholderText( tr( "Enter the key value to split" ) );
 }
 
@@ -185,7 +185,7 @@ void SSSDlg::clickAdd()
         QTableWidgetItem *item = mShareTable->item( i, 0 );
         if( item->text() == strValue )
         {
-            berApplet->warningBox( tr( "%1 is already added").arg( strValue ), this );
+            berApplet->warningBox( tr( "%1 has already been added").arg( strValue ), this );
             return;
         }
     }
@@ -214,7 +214,7 @@ void SSSDlg::clickSplit()
 
     if( mSharesText->text().length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a shared number" ), this );
+        berApplet->warningBox( tr( "Enter the number of shares" ), this );
         mSharesText->setFocus();
         return;
     }
@@ -261,7 +261,7 @@ void SSSDlg::clickSplit()
 
     if( JS_BN_cmp( &binPrime, &binSrc ) <= 0 )
     {
-        berApplet->warningBox( tr( "Prime value ​​must be greater to the source value" ), this );
+        berApplet->warningBox( tr( "Prime value must be greater than the source value" ), this );
         mPrimeText->setFocus();
         goto end;
     }
@@ -329,7 +329,7 @@ void SSSDlg::clickJoin()
 
     if( nRow < 2 )
     {
-        berApplet->warningBox( tr( "Two or more shared values ​​are required" ), this );
+        berApplet->warningBox( tr( "Two or more shared values are required" ), this );
         mShareText->setFocus();
         return;
     }
@@ -483,7 +483,7 @@ void SSSDlg::clickIsPrime()
 
     if( strPrime.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert a prime value" ), this );
+        berApplet->warningBox( tr( "Enter a prime value" ), this );
         mPrimeText->setFocus();
         return;
     }

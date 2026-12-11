@@ -1035,7 +1035,7 @@ void CAVPDlg::clickECCRun()
                 ret = makeECDSA_KPG( strParam, 10 );
                 if( ret != 0 )
                 {
-                    berApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                    berApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                     return;
                 }
             }
@@ -1053,7 +1053,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_PKV( strParam, strYX, strYY );
                     if( ret != 0 )
                     {
-                        berApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this);
+                        berApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this);
                         return;
                     }
                 }
@@ -1072,7 +1072,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_SGT( strParam, strHash, strM );
                     if( ret != 0 )
                     {
-                        berApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this);
+                        berApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this);
                         return;
                     }
                 }
@@ -1091,7 +1091,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_SVT( strParam, strHash, strM, strYX, strYY, strR, strS );
                     if( ret != 0 )
                     {
-                        berApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                        berApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                         return;
                     }
                 }
@@ -2060,7 +2060,7 @@ void CAVPDlg::clickSymMCTRun()
     {
         if( strIV.length() < 1 )
         {
-            berApplet->warningBox( tr( "Please enter  a IV" ), this );
+            berApplet->warningBox( tr( "Please enter an IV" ), this );
             mSymMCTIVText->setFocus();
             return;
         }
@@ -2239,7 +2239,7 @@ void CAVPDlg::clickDRBG2Run()
 
     if( strEntroypInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a entropy input" ), this );
+        berApplet->warningBox( tr( "Enter an entropy input" ), this );
         mDRBG2EntropyInputText->setFocus();
         return;
     }

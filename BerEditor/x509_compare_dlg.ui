@@ -300,7 +300,7 @@
      <item row="0" column="3">
       <widget class="QCheckBox" name="mAutoDetectCheck">
        <property name="text">
-        <string>Auto dectection X509 type( Certificate, CRL, CSR )</string>
+        <string>Auto detection X509 type( Certificate, CRL, CSR )</string>
        </property>
       </widget>
      </item>

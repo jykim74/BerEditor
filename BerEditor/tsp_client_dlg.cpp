@@ -267,7 +267,7 @@ void TSPClientDlg::clickEncode()
 /*
     if( strPolicy.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert policy OID" ), this );
+        berApplet->warningBox( tr( "Enter policy OID" ), this );
         mPolicyText->setFocus();
         return;
     }
@@ -312,7 +312,7 @@ void TSPClientDlg::clickSend()
 
     if( strURL.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert TSP URL"), this );
+        berApplet->warningBox( tr( "Enter TSP URL"), this );
         goto end;
     }
 
@@ -445,7 +445,7 @@ void TSPClientDlg::clickVerify()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageLog( tr( "verify reponse successfully"), this );
+        berApplet->messageLog( tr( "Response verified successfully"), this );
     }
     else
     {

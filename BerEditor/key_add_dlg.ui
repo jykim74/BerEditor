@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Key Add Window</string>
+   <string>Add Key Window</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -42,7 +42,7 @@
      <item row="0" column="1">
       <widget class="QLabel" name="mTitleLabel">
        <property name="text">
-        <string>Symmetric Key Add</string>
+        <string>Add Symmetric Key</string>
        </property>
       </widget>
      </item>

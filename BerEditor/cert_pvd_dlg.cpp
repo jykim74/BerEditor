@@ -268,7 +268,7 @@ int CertPVDDlg::getStatusDataList( const BIN *pCert, bool bOnline, BINList **ppC
 
         if( bSelf == true )
         {
-            berApplet->log( QString( "%1 certificate is selfsigned" ).arg( sCertInfo.pSubjectName) );
+            berApplet->log( QString( "%1 certificate is self-signed" ).arg( sCertInfo.pSubjectName) );
 
             JS_PKI_resetCertInfo( &sCertInfo );
             ret = JSR_OK;
@@ -542,7 +542,7 @@ void CertPVDDlg::addList( const QString strType, const BIN *pData )
 
         if( JS_PKI_isCA( pData ) == 0 )
         {
-            berApplet->elog( QString( "DN[%1] is not CA certificate" ).arg(sCertInfo.pSubjectName) );
+            berApplet->elog( QString( "DN[%1] is not a CA certificate" ).arg(sCertInfo.pSubjectName) );
             JS_PKI_resetCertInfo( &sCertInfo );
             return;
         }
@@ -739,7 +739,7 @@ void CertPVDDlg::getCRL()
     if( binCRL.nLen > 0 )
     {
         addList( kTypeCRL, &binCRL );
-        berApplet->messageBox( tr("I have added the CRL."), this );
+        berApplet->messageBox( tr("The CRL has been added."), this );
     }
     else
     {
@@ -961,7 +961,7 @@ void CertPVDDlg::clickVerifyCert()
         }
         else
         {
-            berApplet->warningBox( "Select trust certificate", this );
+            berApplet->warningBox( "Select a trusted certificate", this );
             mTrustPathText->setFocus();
             goto end;
         }
@@ -973,7 +973,7 @@ void CertPVDDlg::clickVerifyCert()
     }
     else
     {
-        berApplet->warningBox( "Select untrust certificate", this );
+        berApplet->warningBox( "Select a untrusted  certificate", this );
         mUntrustPathText->setFocus();
         goto end;
     }
@@ -996,12 +996,12 @@ void CertPVDDlg::clickVerifyCert()
 
     if( ret == 1 )
     {
-        QString strOK = tr( "The certificate verification (byCA) successful" );
+        QString strOK = tr( "Certificate verification by CA succeeded" );
         berApplet->messageLog( strOK, this );
     }
     else
     {
-        QString strErr = tr( "The certificate verification (byCA) failed: %1" ).arg(sMsg);
+        QString strErr = tr( "Certificate verification by CA failed: %1" ).arg(sMsg);
         berApplet->warnLog( strErr, this );
     }
 
@@ -1035,7 +1035,7 @@ void CertPVDDlg::clickVerifyCRL()
 
     if( strCAPath.length() < 1 )
     {
-        berApplet->warningBox( "Select trust certificate or untrust certificate", this );
+        berApplet->warningBox( "Select a trusted certificate or untrust certificate", this );
         goto end;
     }
 
@@ -1246,7 +1246,7 @@ void CertPVDDlg::clickPolicyCheck()
         QString strErr;
 
         if( ret == -2 )
-            strErr = tr( "Validation Fail because X509_V_FLAG_EXPLICIT_POLICY was requested But policy_oids is empty" );
+            strErr = tr( "Validation failed: X509_V_FLAG_EXPLICIT_POLICY was requested but policy_oids is empty" );
         else if( ret == -1 )
             strErr = tr( "At least one of the certs contains invalid or inconsistent extensions" );
         else if( ret == 0 )
@@ -1384,12 +1384,12 @@ void CertPVDDlg::clickPathValidation()
 
     if( JS_PKI_isSelfSignedCert2( &binTarget, &nSelfVerify ) == JSR_YES )
     {
-        berApplet->log( "The target ceritificate is self-signed" );
+        berApplet->log( "The target certificate is self-signed" );
 
         if( nSelfVerify == JSR_VALID )
-            berApplet->log( "The self signature is good" );
+            berApplet->log( "The self-signature is valid" );
         else
-            berApplet->elog( "The self signature is bad" );
+            berApplet->elog( "The self-signature is invalid" );
     }
 
     nCount = mPathTable->rowCount();
@@ -1408,7 +1408,7 @@ void CertPVDDlg::clickPathValidation()
             }
             else
             {
-                berApplet->warnLog( tr( "Trust values ​​are not supported when using a trust list"), this );
+                berApplet->warnLog( tr( "Trust values are not supported when using a trust list"), this );
             }
         }
         else if( strType == kTypeUCert )
@@ -1518,7 +1518,7 @@ void CertPVDDlg::clickTrustInfo()
     QString strPath = mTrustPathText->text();
     if( strPath.length() < 1 )
     {
-        berApplet->warningBox( "Select trust certificate", this );
+        berApplet->warningBox( "Select a trusted certificate", this );
         mTrustPathText->setFocus();
         return;
     }
@@ -1533,7 +1533,7 @@ void CertPVDDlg::clickUntrustInfo()
     QString strPath = mUntrustPathText->text();
     if( strPath.length() < 1 )
     {
-        berApplet->warningBox( "Select untrust certificate", this );
+        berApplet->warningBox( "Select a untrusted certificate", this );
         mUntrustPathText->setFocus();
         return;
     }
@@ -1562,7 +1562,7 @@ void CertPVDDlg::clickTargetInfo()
 {
     if( target_.nLen < 1 )
     {
-        berApplet->warningBox( "Select target ceritifcate", this );
+        berApplet->warningBox( "Select target certificate", this );
         return;
     }
 
@@ -1579,7 +1579,7 @@ void CertPVDDlg::clickTrustAdd()
     {
         CertManDlg certMan;
         certMan.setMode(ManModeSelCA);
-        certMan.setTitle( tr( "Select trust CA certificate" ));
+        certMan.setTitle( tr( "Select a trusted CA certificate" ));
 
         if( certMan.exec() != QDialog::Accepted )
             return;
@@ -1587,7 +1587,7 @@ void CertPVDDlg::clickTrustAdd()
         strPath = certMan.getSeletedCAPath();
         if( strPath.length() < 1 )
         {
-            berApplet->warningBox( "Select trust CA certificate", this );
+            berApplet->warningBox( "Select a trusted CA certificate", this );
             return;
         }
         else
@@ -1615,7 +1615,7 @@ void CertPVDDlg::clickUntrustAdd()
         strPath = certMan.getSeletedCAPath();
         if( strPath.length() < 1 )
         {
-            berApplet->warningBox( "Select untrust CA certificate", this );
+            berApplet->warningBox( "Select a untrusted CA certificate", this );
             return;
         }
         else
@@ -1829,7 +1829,7 @@ void CertPVDDlg::clickTrustDecode()
 
     if( strPath.length() < 1 )
     {
-        berApplet->warningBox( "Select trust certificate", this );
+        berApplet->warningBox( "Select a trusted certificate", this );
         mTrustPathText->setFocus();
         return;
     }
@@ -1854,7 +1854,7 @@ void CertPVDDlg::clickUntrustDecode()
 
     if( strPath.length() < 1 )
     {
-        berApplet->warningBox( "Select untrust certificate", this );
+        berApplet->warningBox( "Select a untrusted certificate", this );
         mUntrustPathText->setFocus();
         return;
     }
@@ -1901,7 +1901,7 @@ void CertPVDDlg::clickTargetDecode()
 {
     if( target_.nLen < 1 )
     {
-        berApplet->warningBox( "Select target ceritifcate", this );
+        berApplet->warningBox( "Select a target certificate", this );
         return;
     }
 
@@ -1915,7 +1915,7 @@ void CertPVDDlg::clickTargetList()
 
     if( target_.nLen < 1 )
     {
-        berApplet->warningBox( "Select target ceritifcate", this );
+        berApplet->warningBox( "Select a target certificate", this );
         return;
     }
 

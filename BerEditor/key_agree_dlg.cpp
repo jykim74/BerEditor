@@ -523,7 +523,7 @@ void KeyAgreeDlg::genDHParam()
     {
         mPText->setPlainText( getHexString( binP.pVal, binP.nLen));
 
-        berApplet->log( "-- Genreate DH parameter" );
+        berApplet->log( "-- Generate DH parameter" );
         berApplet->log( QString( "Length : %1").arg( mParamLenCombo->currentText()));
         berApplet->log( QString( "P      : %1").arg(getHexString( &binP)));
         berApplet->log( QString( "G      : %1").arg(getHexString( &binG)));
@@ -622,8 +622,8 @@ void KeyAgreeDlg::genADHPri()
     JS_BIN_encodeHex( &binPri, &pHex );
     mAPrivateKeyText->setText( pHex );
 
-    berApplet->log( "-- Generate DH A PrivateKey");
-    berApplet->log( QString( "A PrivteKey : %1").arg( pHex ));
+    berApplet->log( "-- Generate DH A Private Key");
+    berApplet->log( QString( "A Private Key : %1").arg( pHex ));
 
     if( pHex ) JS_free( pHex );
     update();
@@ -640,8 +640,8 @@ void KeyAgreeDlg::genBDHPri()
     JS_BIN_encodeHex( &binPri, &pHex );
     mBPrivateKeyText->setText( pHex );
 
-    berApplet->log( "-- Generate DH B PrivateKey");
-    berApplet->log( QString( "B PrivteKey : %1").arg( pHex ));
+    berApplet->log( "-- Generate DH B Private Key");
+    berApplet->log( QString( "B Private Key : %1").arg( pHex ));
 
     if( pHex ) JS_free( pHex );
     update();

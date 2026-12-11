@@ -130,7 +130,7 @@ void SettingsDlg::updateSettings()
         I18NHelper::getInstance()->setPreferredLanguage(mLangComboBox->currentIndex());
     }
 
-    if( language_changed && berApplet->yesOrNoBox(tr("You have changed language. Restart to apply it?"), this, true))
+    if( language_changed && berApplet->yesOrNoBox(tr("Language changed. Restart now to apply it?"), this, true))
         berApplet->restartApp();
 
     mgr->setOIDConfigPath( mOIDConfigPathText->text() );

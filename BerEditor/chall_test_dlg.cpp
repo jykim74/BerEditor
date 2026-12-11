@@ -395,7 +395,7 @@ int ChallTestDlg::clickSend()
             mResponseText->setPlainText( strRsp );
         }
 
-        berApplet->messageBox( tr( "Request message sent complete [status:%1]" ).arg(nStatus ), this );
+        berApplet->messageBox( tr( "Request message sent [status:%1]" ).arg(nStatus ), this );
     }
     else
     {

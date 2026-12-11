@@ -732,7 +732,7 @@ int TTLVEncoderDlg::runCreate()
         nAlg = JS_PKI_KEY_TYPE_AES;
     else
     {
-        berApplet->warningBox( tr( "Invalid algorith: %1" ).arg( strAlg ), this );
+        berApplet->warningBox( tr( "Invalid algorithm: %1" ).arg( strAlg ), this );
         goto end;
     }
 
@@ -858,7 +858,7 @@ int TTLVEncoderDlg::runEncrypt()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -960,7 +960,7 @@ int TTLVEncoderDlg::runDecrypt()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -1059,7 +1059,7 @@ int TTLVEncoderDlg::runSign()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -1148,7 +1148,7 @@ int TTLVEncoderDlg::runVerify()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -1237,7 +1237,7 @@ int TTLVEncoderDlg::runRegister()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -1373,7 +1373,7 @@ int TTLVEncoderDlg::runCreateKeyPair()
     }
     else
     {
-        berApplet->warningBox( tr( "Invalid algorith: %1" ).arg( strAlg ), this );
+        berApplet->warningBox( tr( "Invalid algorithm: %1" ).arg( strAlg ), this );
         goto end;
     }
 
@@ -1491,7 +1491,7 @@ int TTLVEncoderDlg::runAddAttribute()
 
     if( strAttrName.length() < 1 )
     {
-        berApplet->warningBox( tr( "Select a Attribute Name" ), this );
+        berApplet->warningBox( tr( "Select an Attribute Name" ), this );
         mAttributeCombo->setFocus();
         goto end;
     }
@@ -1617,7 +1617,7 @@ int TTLVEncoderDlg::runModifyAttribute()
 
     if( strAttrName.length() < 1 )
     {
-        berApplet->warningBox( tr( "Select a Attribute Name" ), this );
+        berApplet->warningBox( tr( "Select an Attribute Name" ), this );
         mAttributeCombo->setFocus();
         goto end;
     }
@@ -1686,7 +1686,7 @@ int TTLVEncoderDlg::runDeleteAttribute()
 
     if( strAttrName.length() < 1 )
     {
-        berApplet->warningBox( tr( "Select a Attribute Name" ), this );
+        berApplet->warningBox( tr( "Select an Attribute Name" ), this );
         mAttributeCombo->setFocus();
         goto end;
     }
@@ -1856,7 +1856,7 @@ int TTLVEncoderDlg::runRNGSeed()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }
@@ -1916,7 +1916,7 @@ int TTLVEncoderDlg::runHash()
 
     if( strInput.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a input" ), this );
+        berApplet->warningBox( tr( "Enter an input value" ), this );
         mInputText->setFocus();
         goto end;
     }

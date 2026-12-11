@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>474</width>
-    <height>368</height>
+    <width>533</width>
+    <height>442</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -23,7 +23,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <property name="elideMode">
       <enum>Qt::ElideNone</enum>
@@ -82,7 +82,7 @@
          <item row="0" column="2">
           <widget class="QLabel" name="label_7">
            <property name="text">
-            <string>Need to restart</string>
+            <string>Restart required</string>
            </property>
           </widget>
          </item>
@@ -196,7 +196,7 @@
        <item>
         <widget class="QCheckBox" name="mAutoExpandCheck">
          <property name="text">
-          <string>OCTET STRING and BIT STRING automatic expansion</string>
+          <string>Expand OCTET STRING and BIT STRING automatically</string>
          </property>
         </widget>
        </item>
@@ -454,7 +454,7 @@
          <item>
           <widget class="QLabel" name="label">
            <property name="text">
-            <string>Language (need restart)</string>
+            <string>Language (restart required)</string>
            </property>
           </widget>
          </item>
@@ -484,7 +484,7 @@
          <item row="0" column="0">
           <widget class="QCheckBox" name="mSupportKeyPairChangeCheck">
            <property name="text">
-            <string>Support for changing original keypair</string>
+            <string>Allow changing the original key pair</string>
            </property>
           </widget>
          </item>
@@ -501,7 +501,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="label_9">
            <property name="text">
-            <string>Use fixed hex  and bit value area</string>
+            <string>Use fixed hex and bit value area</string>
            </property>
           </widget>
          </item>

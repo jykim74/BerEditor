@@ -91,7 +91,7 @@ void LinkManDlg::clickAdd()
 
     if( isHTTP( strURI ) == false )
     {
-        berApplet->warningBox( tr( "URI is not http link" ), this );
+        berApplet->warningBox( tr( "URI is not an HTTP link" ), this );
         mURIText->setFocus();
         return;
     }
@@ -118,7 +118,7 @@ void LinkManDlg::clickRemove()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure to remove?" ), this, true );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to remove it?" ), this, true );
     if( bVal == false ) return;
 
     mLinkTable->removeRow(row);
@@ -126,7 +126,7 @@ void LinkManDlg::clickRemove()
 
 void LinkManDlg::clickClearAll()
 {
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure to clear all?" ), this, true );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to clear all items?" ), this, true );
     if( bVal == false ) return;
 
     mLinkTable->setRowCount(0);

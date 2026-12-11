@@ -183,7 +183,7 @@ void CRLInfoDlg::clickVerifyCRL()
 
             if( strCertName != strCRLName )
             {
-                berApplet->warningBox( tr( "The certificate is not issuer of the CRL" ), this );
+                berApplet->warningBox( tr( "The certificate is not the issuer of the CRL" ), this );
                 berApplet->elog( QString( "CertName: %1" ).arg( strCertName ) );
                 berApplet->elog( QString( "CRLName: %1").arg( strCRLName) );
 

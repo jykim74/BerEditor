@@ -100,7 +100,7 @@ void X509CompareDlg::dropEvent(QDropEvent *event)
                 break;
             }
 
-            berApplet->warningBox( tr( "Both files A and B already exist"), this );
+            berApplet->warningBox( tr( "Files A and B are already loaded"), this );
             break;
         }
     } else if (event->mimeData()->hasText()) {
@@ -129,7 +129,7 @@ void X509CompareDlg::changeType()
         mBBtn->setIcon( getIcon(ICON_CERT) );
     }
 
-    mTitleLabel->setText( tr( "%1 comparision" ).arg( strType ));
+    mTitleLabel->setText( tr( "%1 comparison" ).arg( strType ));
 
     mAPathLabel->setText( tr( "A %1 Path" ).arg( strType ));
     mBPathLabel->setText( tr( "B %1 Path" ).arg( strType ));
@@ -1308,7 +1308,7 @@ void X509CompareDlg::clickCompare()
     nAType = JS_PKI_getX509Type( &A_bin_ );
     if( nAType < 0 )
     {
-        berApplet->warningBox( tr( "This A file(%1) is not X509 format" ).arg(strAPath), this );
+        berApplet->warningBox( tr( "File A (%1) is not in X.509 format" ).arg(strAPath), this );
         goto end;
     }
 
@@ -1321,7 +1321,7 @@ void X509CompareDlg::clickCompare()
     {
         if( strType != JS_PKI_getX509TypeName( nAType ) )
         {
-            berApplet->warningBox( tr( "This A file is not %1" ).arg( strType ), this );
+            berApplet->warningBox( tr( "File A is not a %1" ).arg( strType ), this );
             goto end;
         }
     }
@@ -1357,7 +1357,7 @@ void X509CompareDlg::clickCompare()
         nBType = JS_PKI_getX509Type( &B_bin_ );
         if( nBType < 0 )
         {
-            berApplet->warningBox( tr( "This B file(%1) is not X509 format" ).arg(strBPath), this );
+            berApplet->warningBox( tr( "File B (%1) is not in X.509 format" ).arg(strBPath), this );
             goto end;
         }
     }

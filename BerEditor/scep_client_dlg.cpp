@@ -1116,7 +1116,7 @@ void SCEPClientDlg::clickMakeGetCRL()
     }
     else
     {
-        berApplet->warnLog( tr( "failed to make to get crl: %1").arg(ret), this );
+        berApplet->warnLog( tr( "failed to make GetCRL request: %1").arg(ret), this );
     }
 
     strLink = strURL;

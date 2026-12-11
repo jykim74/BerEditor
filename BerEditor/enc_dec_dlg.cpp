@@ -262,7 +262,7 @@ void EncDecDlg::dataRun()
     {
         if( strIV.length() < 1 )
         {
-            berApplet->warningBox( tr( "Please enter a IV" ), this );
+            berApplet->warningBox( tr( "Please enter an IV" ), this );
             mIVText->setFocus();
             return;
         }
@@ -296,7 +296,7 @@ void EncDecDlg::dataRun()
         if( mEncryptRadio->isChecked() )
         {
             char *pTag = NULL;
-            strMethod = "AE Encrypt";
+            strMethod = "AEAD Encrypt";
 
             if( strAlg == JS_PKI_KEY_NAME_CHACHA20_POLY1305 )
             {
@@ -336,7 +336,7 @@ void EncDecDlg::dataRun()
             if( ret == JSR_OK )
             {
                 berApplet->logLine();
-                berApplet->log( QString( "-- AE Encrypt [time: %1 ms]" ).arg( getMS( us )) );
+                berApplet->log( QString( "-- AEAD Encrypt [time: %1 ms]" ).arg( getMS( us )) );
                 berApplet->logLine2();
                 berApplet->log( QString( "SymAlg     : %1").arg( strSymAlg ));
                 berApplet->log( QString( "Enc Src    : %1" ).arg( getHexString( &binSrc )));
@@ -347,17 +347,17 @@ void EncDecDlg::dataRun()
                 berApplet->log( QString( "Enc Output : %1" ).arg(getHexString( &binOut )));
                 berApplet->logLine();
 
-                berApplet->messageLog( tr( "AE %1 success" ).arg( strSymAlg ), this );
+                berApplet->messageLog( tr( "AEAD %1 success" ).arg( strSymAlg ), this );
             }
             else
             {
-                berApplet->warnLog( tr( "AE %1 encryption error: %2").arg( strSymAlg ).arg( JERR(ret) ), this );
+                berApplet->warnLog( tr( "AEAD %1 encryption error: %2").arg( strSymAlg ).arg( JERR(ret) ), this );
             }
         }
         else
         {
             QString strTag = mTagText->text();
-            strMethod = "AE Decrypt";
+            strMethod = "AEAD Decrypt";
 
             ret = getBINFromString( &binTag, DATA_HEX, strTag );
             FORMAT_WARN_GO(ret);
@@ -393,7 +393,7 @@ void EncDecDlg::dataRun()
             if( ret == JSR_OK )
             {
                 berApplet->logLine();
-                berApplet->log( QString( "-- AE Decrypt [time: %1 ms]" ).arg( getMS( us )) );
+                berApplet->log( QString( "-- AEAD Decrypt [time: %1 ms]" ).arg( getMS( us )) );
                 berApplet->logLine2();
                 berApplet->log( QString( "SymAlg     : %1").arg( strSymAlg ));
                 berApplet->log( QString( "Dec Src    : %1" ).arg( getHexString( &binSrc )));
@@ -404,11 +404,11 @@ void EncDecDlg::dataRun()
                 berApplet->log( QString( "Dec Output : %1" ).arg(getHexString( &binOut )));
                 berApplet->logLine();
 
-                berApplet->messageLog( tr( "AD %1 success" ).arg( strSymAlg ), this );
+                berApplet->messageLog( tr( "AEAD %1 success" ).arg( strSymAlg ), this );
             }
             else
             {
-                berApplet->warnLog( tr( "AD %1 decryption error: %2").arg( strSymAlg ).arg( JERR(ret) ), this );
+                berApplet->warnLog( tr( "AEAD %1 decryption error: %2").arg( strSymAlg ).arg( JERR(ret) ), this );
             }
         }
     }
@@ -495,7 +495,7 @@ void EncDecDlg::dataRun()
             }
             else
             {
-                berApplet->warnLog( tr( "%1 Decryption error: %1").arg( strSymAlg ).arg( JERR(ret) ), this );
+                berApplet->warnLog( tr( "%1 Decryption error: %2").arg( strSymAlg ).arg( JERR(ret) ), this );
             }
         }
     }
@@ -539,7 +539,7 @@ void EncDecDlg::fileRun()
 
     if( strSrcFile.length() < 1 )
     {
-        berApplet->warningBox( tr("Select a input file"), this );
+        berApplet->warningBox( tr("Select an input file"), this );
         mSrcFileText->setFocus();
         return;
     }
@@ -575,7 +575,7 @@ void EncDecDlg::fileRun()
 
     if( QFile::exists( strDstFile ) )
     {
-        QString strMsg = tr( "The target file[%1] is already exist.\nDo you want to delete the file and continue?" ).arg( strDstFile );
+        QString strMsg = tr( "The target file[%1] already exists.\nDo you want to delete the file and continue?" ).arg( strDstFile );
         bool bVal = berApplet->yesOrNoBox( strMsg, this, false );
 
         if( bVal == true )
@@ -799,7 +799,7 @@ int EncDecDlg::encDecInit()
     {
         if( strIV.length() < 1 )
         {
-            berApplet->warningBox( tr( "Please enter a IV" ), this );
+            berApplet->warningBox( tr( "Please enter an IV" ), this );
             mIVText->setFocus();
             return -1;
         }
@@ -846,7 +846,7 @@ int EncDecDlg::encDecInit()
                 {
                     if( binSrc.nLen > 0 )
                     {
-                        QString strMsg = tr( "Do you want the entire length of the data to be the length of the input value(%1)?" ).arg(binSrc.nLen);
+                        QString strMsg = tr( "Use the input length (%1) as the total data length?" ).arg(binSrc.nLen);
 
                         bool bVal = berApplet->yesOrNoBox( strMsg, this );
                         if( bVal == false )
@@ -1560,7 +1560,7 @@ void EncDecDlg::startTask()
 
     if( QFile::exists( strDstFile ) )
     {
-        QString strMsg = tr( "The target file[%1] is already exist.\nDo you want to delete the file and continue?" ).arg( strDstFile );
+        QString strMsg = tr( "The target file[%1] already exists.\nDo you want to delete the file and continue?" ).arg( strDstFile );
         bool bVal = berApplet->yesOrNoBox( strMsg, this, false );
 
         if( bVal == true )

@@ -345,7 +345,7 @@ void PDFSignerDlg::copyValue()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -364,7 +364,7 @@ void PDFSignerDlg::decodeValue()
 
     if( item1 == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -374,7 +374,7 @@ void PDFSignerDlg::decodeValue()
     JS_BIN_decodeHex( strValue.toStdString().c_str(), &binData );
     if( JS_PKI_isBER( &binData ) == false )
     {
-        berApplet->warningBox( tr( "No avaiable BER" ), this );
+        berApplet->warningBox( tr( "No available BER" ), this );
         goto end;
     }
 
@@ -393,7 +393,7 @@ void PDFSignerDlg::viewValue()
 
     if( item1 == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -405,7 +405,7 @@ void PDFSignerDlg::viewValue()
 
     if( JS_PKI_isBER( &binData ) == false )
     {
-        berApplet->warningBox( tr( "No avaiable BER" ), this );
+        berApplet->warningBox( tr( "No available BER" ), this );
         goto end;
     }
 
@@ -488,7 +488,7 @@ void PDFSignerDlg::slotTableMenuRequested( QPoint pos )
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -539,7 +539,7 @@ void PDFSignerDlg::copyTreeValue()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -555,7 +555,7 @@ void PDFSignerDlg::decodeTreeValue()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -565,7 +565,7 @@ void PDFSignerDlg::decodeTreeValue()
     JS_BIN_decodeHex( strValue.toStdString().c_str(), &binData );
     if( JS_PKI_isBER( &binData ) == false )
     {
-        berApplet->warningBox( tr( "No avaiable BER" ), this );
+        berApplet->warningBox( tr( "No available BER" ), this );
         goto end;
     }
 
@@ -581,7 +581,7 @@ void PDFSignerDlg::viewTreeValue()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -595,7 +595,7 @@ void PDFSignerDlg::viewTreeValue()
 
     if( JS_PKI_isBER( &binData ) == false )
     {
-        berApplet->warningBox( tr( "No avaiable BER" ), this );
+        berApplet->warningBox( tr( "No available BER" ), this );
         goto end;
     }
 
@@ -650,7 +650,7 @@ void PDFSignerDlg::treePVD()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -783,7 +783,7 @@ void PDFSignerDlg::slotTreeMenuRequested( QPoint pos )
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -2027,13 +2027,13 @@ void PDFSignerDlg::clickEncrypt()
 
     if( sInfo.nEncrypted )
     {
-        berApplet->warningBox( tr("It's already encrypted"), this );
+        berApplet->warningBox( tr("The PDF is already encrypted"), this );
         return;
     }
 
     if( sInfo.nCMS )
     {
-        bool bVal = berApplet->yesOrNoBox( tr("There is an electronic signature. Encryption will result in a signature mismatch. Would you like to continue?"), this, false );
+        bool bVal = berApplet->yesOrNoBox( tr("This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?"), this, false );
         if( bVal == false ) return;
     }
 
@@ -2130,13 +2130,13 @@ void PDFSignerDlg::clickDecrypt()
 
     if( sInfo.nEncrypted == false )
     {
-        berApplet->warningBox( tr("It is not encrypted"), this );
+        berApplet->warningBox( tr("The PDF is not encrypted"), this );
         return;
     }
 
     if( sInfo.nCMS )
     {
-        bool bVal = berApplet->yesOrNoBox( tr("There is an electronic signature. Decryption will result in a signature mismatch. Would you like to continue?"), this, false );
+        bool bVal = berApplet->yesOrNoBox( tr("This PDF is signed. Decrypting it will invalidate the signature. Would you like to continue?"), this, false );
         if( bVal == false ) return;
     }
 
@@ -2682,7 +2682,7 @@ void PDFSignerDlg::clickAddDocTSP()
 
     if( ret != JSR_OK ) goto end;
 
-    berApplet->messageBox( tr("append DocTSP successfully"), this );
+    berApplet->messageBox( tr("DocTSP appended successfully"), this );
 
 end :
     if( ret != JSR_OK )

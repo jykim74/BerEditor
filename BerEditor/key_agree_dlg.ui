@@ -19,7 +19,7 @@
      <item>
       <widget class="QPushButton" name="mClearDataAllBtn">
        <property name="text">
-        <string>Clear Data All</string>
+        <string>Clear All Data</string>
        </property>
       </widget>
      </item>

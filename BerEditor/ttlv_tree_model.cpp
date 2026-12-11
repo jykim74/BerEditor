@@ -752,7 +752,7 @@ void TTLVTreeModel::insertNode()
 
     if( item->isStructure() == false )
     {
-        berApplet->warningBox( tr( "The item is not structured" ), ttlv_view_ );
+        berApplet->warningBox( tr( "The item is not a Structure" ), ttlv_view_ );
         return;
     }
 

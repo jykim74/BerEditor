@@ -215,7 +215,7 @@ void CMPClientDlg::slotITAVTableMenuRequested( QPoint pos )
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -237,7 +237,7 @@ void CMPClientDlg::copyITAVValue()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -340,7 +340,7 @@ void CMPClientDlg::savePriKeyCert( const BIN *pPriKey, const BIN *pCert )
     int ret = 0;
 
     bool bVal = false;
-    bVal = berApplet->yesOrNoBox( tr( "Do you want to save the private key and certificate"), this, true );
+    bVal = berApplet->yesOrNoBox( tr( "Do you want to save the private key and certificate?"), this, true );
     if( bVal == true )
     {
         int nKeyType = -1;
@@ -360,7 +360,7 @@ void CMPClientDlg::savePriKeyCert( const BIN *pPriKey, const BIN *pCert )
             {
                 ret = certMan.writePriKeyCert( &binEncPri, pCert );
                 if( ret == 0 )
-                    berApplet->messageLog( tr( "The private key and certificate are saved successfully" ), this );
+                    berApplet->messageLog( tr( "The private key and certificate were saved successfully" ), this );
                 else
                     berApplet->warnLog( tr( "failed to save the private key and certificate" ), this );
             }
@@ -740,7 +740,7 @@ void CMPClientDlg::clickGENM()
 
     if( strRef.length() < 1 )
     {
-        berApplet->warningBox(tr("Enter Referrence Number"), this );
+        berApplet->warningBox(tr("Enter Reference Number"), this );
         mRefNumText->setFocus();
         return;
     }
@@ -871,7 +871,7 @@ void CMPClientDlg::clickIR()
 
     if( strRef.length() < 1 )
     {
-        berApplet->warningBox(tr("Enter Referrence Number"), this );
+        berApplet->warningBox(tr("Enter Reference Number"), this );
         mRefNumText->setFocus();
         return;
     }
@@ -1004,7 +1004,7 @@ void CMPClientDlg::clickCR()
 
     if( strRef.length() < 1 )
     {
-        berApplet->warningBox(tr("Enter Referrence Number"), this );
+        berApplet->warningBox(tr("Enter Reference Number"), this );
         mRefNumText->setFocus();
         return;
     }
@@ -1133,7 +1133,7 @@ void CMPClientDlg::clickP10CR()
 
     if( strRef.length() < 1 )
     {
-        berApplet->warningBox(tr("Enter Referrence Number"), this );
+        berApplet->warningBox(tr("Enter Reference Number"), this );
         mRefNumText->setFocus();
         return;
     }

@@ -478,7 +478,7 @@ const QString CertManDlg::getModeName( int nMode )
     if( nMode == ManModeSelCert )
         strMode = tr("Certificate Only");
     else if( nMode == ManModeSelBoth )
-        strMode = tr("Ceritifcate and PrivateKey");
+        strMode = tr("Certificate and PrivateKey");
     else if( nMode == ManModeSelCA )
         strMode = tr( "CA certificate" );
     else if( nMode == ManModeSelCRL )
@@ -1410,7 +1410,7 @@ int CertManDlg::writePriKeyCert( const BIN *pEncPriKey, const BIN *pCert )
 
     if( dir.exists( strPath ) == true )
     {
-        berApplet->elog( QString( "the path(%1) is already exist").arg( strPath ) );
+        berApplet->elog( QString( "the path(%1) already exists").arg( strPath ) );
         ret = JSR_FILE_ALREADY_EXIST;
         goto end;
     }
@@ -1746,7 +1746,7 @@ int CertManDlg::writeNameHash( const QString strPath, const BIN *pCert, QWidget 
     {
         if( parent )
         {
-            bool bVal = berApplet->yesOrNoBox( tr("The same DN certificate already exists. Do you want to overwrite it?"), parent, true );
+            bool bVal = berApplet->yesOrNoBox( tr("A certificate with the same DN already exists. Do you want to overwrite it?"), parent, true );
             if( bVal == false ) return JSR_FILE_ALREADY_EXIST;
 
             dir.remove( strFilePath );
@@ -1795,7 +1795,7 @@ int CertManDlg::writeCRL( const QString strCRLPath, const BIN *pCRL, QWidget *pa
     {
         if( parent )
         {
-            bool bVal = berApplet->yesOrNoBox( tr("The same issuer DN already exists. Do you want to overwrite it?"), parent, true );
+            bool bVal = berApplet->yesOrNoBox( tr("A CRL with the same issuer DN already exists. Do you want to overwrite it?"), parent, true );
             if( bVal == false ) return JSR_FILE_ALREADY_EXIST;
             dir.remove( strFilePath );
         }
@@ -2029,7 +2029,7 @@ void CertManDlg::clickDeleteCert()
         return;
     }
 
-    bVal = berApplet->yesOrCancelBox( tr( "Are you sure to delete the certificate" ), this, false );
+    bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete the certificate?" ), this, false );
     if( bVal == false ) return;
 
     strCertPath = QString( "%1/%2" ).arg( strPath ).arg( kCertFile );
@@ -2169,11 +2169,11 @@ void CertManDlg::clickCheckKeyPair()
     ret = JS_PKI_IsValidPriKeyCert( &binPriKey, &binCert );
     if( ret == 1 )
     {
-        berApplet->messageLog( tr( "The private key and ceritificate are good"), this );
+        berApplet->messageLog( tr( "The private key and certificate match"), this );
     }
     else
     {
-        berApplet->warnLog( tr( "The private key and certificate are bad" ), this );
+        berApplet->warnLog( tr( "The private key and certificate do not match" ), this );
     }
 
 end :
@@ -2233,7 +2233,7 @@ void CertManDlg::clickImport()
     if( ret == 0 )
     {
         loadEEList();
-        berApplet->messageLog( tr( "The private key and certificate are saved successfully"), this );
+        berApplet->messageLog( tr( "The private key and certificate were saved successfully"), this );
     }
     else
     {
@@ -2422,7 +2422,7 @@ void CertManDlg::clickViewPriKey()
 
         if( JS_BIN_cmp( &binRead, &binPriKey ) != 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
+            bool bVal = berApplet->yesOrCancelBox( tr( "Replace the original key with the modified key?" ), this, false );
             if( bVal == true )
             {
                 ret = JS_PKI_encryptPrivateKey( nPBE, strPass.toStdString().c_str(), &binRead, NULL, &binEnc );
@@ -2715,7 +2715,7 @@ void CertManDlg::clickAddCA()
 
         if( CertInfoDlg::isCA( strBC ) == false )
         {
-            berApplet->warningBox( tr( "This certificate is not CA certificate"), this );
+            berApplet->warningBox( tr( "This certificate is not a CA certificate"), this );
             goto end;
         }
 
@@ -2754,7 +2754,7 @@ void CertManDlg::clickRemoveCA()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Do you delete?"), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete it?"), this, false );
     if( bVal == false ) return;
 
     const QString strPath = item->data( Qt::UserRole ).toString();
@@ -2945,7 +2945,7 @@ void CertManDlg::clickRemoveOther()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Do you delete?"), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete it?"), this, false );
     if( bVal == false ) return;
 
     const QString strPath = item->data( Qt::UserRole ).toString();
@@ -3167,7 +3167,7 @@ void CertManDlg::clickRemoveCRL()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Do you delete?"), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete it?"), this, false );
     if( bVal == false ) return;
 
     const QString strPath = item->data( Qt::UserRole ).toString();
@@ -3332,7 +3332,7 @@ void CertManDlg::clickRemoveTrust()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Do you delete?"), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete it?"), this, false );
     if( bVal == false ) return;
 
     const QString strPath = item->data( Qt::UserRole ).toString();
@@ -4038,7 +4038,7 @@ void CertManDlg::clickTLEncryptPFX()
         goto end;
     }
 
-    berApplet->messageLog( tr( "PFX encrypt successfully(%1)" ).arg( strPFXPath ), this );
+    berApplet->messageLog( tr( "PFX encrypted successfully (%1)" ).arg( strPFXPath ), this );
     mTLPFXPathText->setText( strPFXPath );
 
 end :
@@ -4144,7 +4144,7 @@ void CertManDlg::clickTLDecryptPFX()
     mTLPriKeyPathText->setText( strPriKeyPath );
     mTLCertPathText->setText( strCertPath );
 
-    berApplet->messageLog( tr( "PFX decrypt successfully" ), this );
+    berApplet->messageLog( tr( "PFX decrypted successfully" ), this );
 
 end :
     JS_BIN_reset( &binData );
@@ -4211,7 +4211,7 @@ void CertManDlg::clickTLSavePFX()
     if( ret == JSR_OK )
     {
         loadEEList();
-        berApplet->messageLog( tr( "The private key and certificate are saved successfully"), this );
+        berApplet->messageLog( tr( "The private key and certificate were saved successfully"), this );
     }
     else
     {

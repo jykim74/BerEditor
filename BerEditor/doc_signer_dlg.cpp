@@ -215,7 +215,7 @@ void DocSignerDlg::dropEvent(QDropEvent *event)
                     QJsonDocument jDoc = QJsonDocument::fromJson( pString );
                     if( jDoc.isObject() == false )
                     {
-                        berApplet->warningBox( tr( "This file is not object" ), this );
+                        berApplet->warningBox( tr( "This file is not a JSON object" ), this );
                         goto end;
                     }
 
@@ -617,7 +617,7 @@ void DocSignerDlg::clickCMSViewSigner()
     ret = JS_CMS_getSignedDataSigner( &binCMS, &binCert );
     if( ret != JSR_OK )
     {
-        berApplet->warningBox( tr("failed to get signer certifificate: %1" ).arg(JERR(ret)), this );
+        berApplet->warningBox( tr("failed to get signer certificate: %1" ).arg(JERR(ret)), this );
         goto end;
     }
 
@@ -765,7 +765,7 @@ int DocSignerDlg::readCMSSrc( BIN *pData )
 
         if( strData.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a source data" ), this );
+            berApplet->warningBox( tr( "Enter source data" ), this );
             mCMSSrcText->setFocus();
             return -2;
         }
@@ -879,7 +879,7 @@ void DocSignerDlg::clickCMSRun()
 
                 if( strData.length() < 1 )
                 {
-                    berApplet->warningBox( tr( "Enter a CMS data" ), this );
+                    berApplet->warningBox( tr( "Enter CMS data" ), this );
                     mCMSSrcText->setFocus();
                     return;
                 }
@@ -905,7 +905,7 @@ void DocSignerDlg::clickCMSRun()
                 clickCMSDevelopedData();
             else
             {
-                berApplet->warningBox( tr( "not supported CMS type[%1]").arg( type ), this );
+                berApplet->warningBox( tr( "Unsupported CMS type[%1]").arg( type ), this );
                 return;
             }
         }
@@ -1353,13 +1353,13 @@ void DocSignerDlg::clickCMSMakeSign()
             berApplet->messageBox( tr( "The file[%1] was saved in CMS PEM format" ).arg( strDstPath ), this );
         }
 
-        berApplet->messageBox( tr( "Signed data creation success" ), this );
+        berApplet->messageBox( tr( "Signed data created successfully" ), this );
     }
 
 end:
     if( ret != JSR_OK )
     {
-        berApplet->warningBox( tr( "failed to make singed data: %1").arg( JERR( ret ) ), this );
+        berApplet->warningBox( tr( "failed to make signed data: %1").arg( JERR( ret ) ), this );
     }
     JS_BIN_reset( &binSrc );
     JS_BIN_reset( &binPri );
@@ -1545,7 +1545,7 @@ void DocSignerDlg::clickCMSDevelopedData()
     ret = JS_CMS_getType( &binSrc );
     if( ret != JS_PKCS7_TYPE_ENVELOPED )
     {
-        berApplet->warningBox( tr("This is not a enveloped data message:%1").arg(ret), this );
+        berApplet->warningBox( tr("This is not an enveloped data message:%1").arg(ret), this );
         goto end;
     }
 
@@ -1580,11 +1580,11 @@ void DocSignerDlg::clickCMSDevelopedData()
 
     if( ret == JSR_OK )
     {
-        berApplet->messageBox( tr( "Developed data OK" ), this );
+        berApplet->messageBox( tr( "Enveloped data decrypted" ), this );
     }
     else
     {
-        berApplet->warningBox( tr( "failed to develop data: %1(%2)").arg( JERR( ret ) ).arg(sResMsg), this );
+        berApplet->warningBox( tr( "failed to decrypt enveloped data: %1(%2)").arg( JERR( ret ) ).arg(sResMsg), this );
     }
 
 
@@ -1630,7 +1630,7 @@ void DocSignerDlg::clickCMSMakeData()
             berApplet->messageBox( tr( "The file[%1] was saved in CMS PEM format" ).arg( strDstPath ), this );
         }
 
-        berApplet->messageBox( tr( "CMS data creation success" ), this );
+        berApplet->messageBox( tr( "CMS data created successfully" ), this );
     }
     else
     {
@@ -1684,7 +1684,7 @@ void DocSignerDlg::clickCMSMakeDigest()
             berApplet->messageBox( tr( "The file[%1] was saved in CMS PEM format" ).arg( strDstPath ), this );
         }
 
-        berApplet->messageBox( tr( "CMS digest creation success" ), this );
+        berApplet->messageBox( tr( "CMS digest created successfully" ), this );
     }
     else
     {
@@ -1754,7 +1754,7 @@ void DocSignerDlg::clickCMSAddSign()
     }
     else
     {
-        berApplet->warningBox( tr( "failed to make singed data: %1").arg( JERR( ret ) ), this );
+        berApplet->warningBox( tr( "failed to make signed data: %1").arg( JERR( ret ) ), this );
     }
 
 end:
@@ -1928,7 +1928,7 @@ void DocSignerDlg::clickJSON_CheckObject()
     QJsonDocument jDoc = QJsonDocument::fromJson( strPayload.toLocal8Bit() );
     if( jDoc.isObject() == false )
     {
-        berApplet->warningBox( tr( "Payload is not object" ), this );
+        berApplet->warningBox( tr( "Payload is not a JSON object" ), this );
         mJSONPayloadText->setFocus();
         return;
     }
@@ -1999,7 +1999,7 @@ void DocSignerDlg::clickJSON_ComputeSignature()
     QJsonDocument jDoc = QJsonDocument::fromJson( strPayload.toLocal8Bit() );
     if( jDoc.isObject() == false )
     {
-        berApplet->warningBox( tr( "Payload is not object" ), this );
+        berApplet->warningBox( tr( "Payload is not a JSON object" ), this );
         mJSONPayloadText->setFocus();
         return;
     }
@@ -2279,7 +2279,7 @@ void DocSignerDlg::clickXML_Check()
         QString strBody = mXMLBodyText->toPlainText();
         if( strBody.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a XML body" ), this );
+            berApplet->warningBox( tr( "Enter an XML body" ), this );
             mXMLBodyText->setFocus();
             return;
         }
@@ -2376,7 +2376,7 @@ void DocSignerDlg::clickXML_MakeSign()
         QString strBody = mXMLBodyText->toPlainText();
         if( strBody.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a XML body" ), this );
+            berApplet->warningBox( tr( "Enter an XML body" ), this );
             mXMLBodyText->setFocus();
             return;
         }
@@ -2475,7 +2475,7 @@ void DocSignerDlg::clickXML_Encrypt()
         QString strBody = mXMLBodyText->toPlainText();
         if( strBody.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a XML body" ), this );
+            berApplet->warningBox( tr( "Enter an XML body" ), this );
             mXMLBodyText->setFocus();
             return;
         }
@@ -2595,7 +2595,7 @@ void DocSignerDlg::clickXML_VerifySign()
         QString strBody = mXMLBodyText->toPlainText();
         if( strBody.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a XML signature to body" ), this );
+            berApplet->warningBox( tr( "Enter an XML body that contains a signature" ), this );
             mXMLBodyText->setFocus();
             return;
         }
@@ -2674,7 +2674,7 @@ void DocSignerDlg::clickXML_Decrypt()
         QString strBody = mXMLBodyText->toPlainText();
         if( strBody.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a XML body" ), this );
+            berApplet->warningBox( tr( "Enter an XML body" ), this );
             mXMLBodyText->setFocus();
             return;
         }

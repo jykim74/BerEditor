@@ -652,9 +652,9 @@ void PriKeyInfoDlg::clickCheckKeyPair()
 
 end :
     if( ret == JSR_VALID )
-        berApplet->messageBox( tr( "KeyPair is matched" ), this );
+        berApplet->messageBox( tr( "The key pair matches" ), this );
     else
-        berApplet->warningBox( tr( "KeyPais is not matched" ), this );
+        berApplet->warningBox( tr( "The key pair does not match" ), this );
 
     JS_BIN_reset( &binPub );
 }

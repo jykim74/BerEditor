@@ -182,7 +182,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="mLinkTab">
       <attribute name="title">
@@ -287,7 +287,7 @@
          <item row="0" column="2">
           <widget class="QCheckBox" name="mAutoNonceCheck">
            <property name="text">
-            <string>Nonce automatic change</string>
+            <string>Change nonce automatically</string>
            </property>
           </widget>
          </item>
@@ -777,7 +777,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mThumbPrintBtn">
        <property name="text">
-        <string>Thumb Print</string>
+        <string>Thumbprint</string>
        </property>
       </widget>
      </item>

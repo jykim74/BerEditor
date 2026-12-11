@@ -624,7 +624,7 @@ int ExportDlg::exportPublic()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "Public Key export successfully" ), this );
+        berApplet->messageBox( tr( "Public Key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -658,7 +658,7 @@ int ExportDlg::exportPrivate()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "Private Key export successfully" ), this );
+        berApplet->messageBox( tr( "Private Key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -695,7 +695,7 @@ int ExportDlg::exportCert()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "Certificate export successfully" ), this );
+        berApplet->messageBox( tr( "Certificate exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -723,7 +723,7 @@ int ExportDlg::exportCRL()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "CRL export successfully" ), this );
+        berApplet->messageBox( tr( "CRL exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -751,7 +751,7 @@ int ExportDlg::exportCSR()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "CSR export successfully" ), this );
+        berApplet->messageBox( tr( "CSR exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -789,7 +789,7 @@ int ExportDlg::exportPFX()
     ret = JS_BIN_fileWrite( &binPFX, strFilename.toLocal8Bit().toStdString().c_str() );
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "PFX export successfully" ), this );
+        berApplet->messageBox( tr( "PFX exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -835,7 +835,7 @@ int ExportDlg::exportP8Enc()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "Encrypted privateKey export successfully" ), this );
+        berApplet->messageBox( tr( "Encrypted private key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -871,7 +871,7 @@ int ExportDlg::exportP8Info()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "PKCS8 Info export successfully" ), this );
+        berApplet->messageBox( tr( "PKCS8 Info exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -901,7 +901,7 @@ int ExportDlg::exportDHParam()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "DH Parameter export successfully" ), this );
+        berApplet->messageBox( tr( "DH Parameter exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -929,7 +929,7 @@ int ExportDlg::exportPKCS7()
 
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "PKCS7 export successfully" ), this );
+        berApplet->messageBox( tr( "PKCS7 exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -946,7 +946,7 @@ int ExportDlg::exportJSON()
     ret = JS_BIN_fileWrite( &data_, strFilename.toLocal8Bit().toStdString().c_str() );
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "JSON export successfully" ), this );
+        berApplet->messageBox( tr( "JSON exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -963,7 +963,7 @@ int ExportDlg::exportXML()
     ret = JS_BIN_fileWrite( &data_, strFilename.toLocal8Bit().toStdString().c_str() );
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "XML export successfully" ), this );
+        berApplet->messageBox( tr( "XML exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -980,7 +980,7 @@ int ExportDlg::exportBIN()
     ret = JS_BIN_fileWrite( &data_, strFilename.toLocal8Bit().toStdString().c_str() );
     if( ret > 0 )
     {
-        berApplet->messageBox( tr( "Binary export successfully" ), this );
+        berApplet->messageBox( tr( "Binary exported successfully" ), this );
         ret = JSR_OK;
     }
 

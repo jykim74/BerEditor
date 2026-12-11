@@ -227,14 +227,14 @@ int GetURIDlg::getLDAP()
     pLD = JS_LDAP_init( strHost.toStdString().c_str(), nPort );
     if( pLD == NULL )
     {
-        berApplet->warningBox( tr("failed to connnect LDAP server" ), this );
+        berApplet->warningBox( tr("failed to connect to LDAP server" ), this );
         return -1;
     }
 
     ret = JS_LDAP_bind( pLD, NULL, NULL );
     if( ret != 0 )
     {
-        berApplet->warningBox( tr("failed to bind LDAP server"), this );
+        berApplet->warningBox( tr("failed to bind to LDAP server"), this );
         goto end;
     }
 

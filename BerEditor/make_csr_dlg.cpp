@@ -65,7 +65,7 @@ void MakeCSRDlg::initUI()
 
     mEMAILADDRESSText->setPlaceholderText( "Email" );
     mCNText->setPlaceholderText( "Common Name" );
-    mOUText->setPlaceholderText( "Organization Unit" );
+    mOUText->setPlaceholderText( "Organizational Unit" );
     mOText->setPlaceholderText( "Organization" );
     mLText->setPlaceholderText( "Locality" );
     mSTText->setPlaceholderText( "State/Province" );
@@ -415,7 +415,7 @@ void MakeCSRDlg::clickOK()
 
     if( strDN.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert DN"), this );
+        berApplet->warningBox( tr( "Enter DN"), this );
         mCNText->setFocus();
         return;
     }

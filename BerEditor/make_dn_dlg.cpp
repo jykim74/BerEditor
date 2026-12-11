@@ -61,7 +61,7 @@ void MakeDNDlg::initUI()
 
     mEmailAddressText->setPlaceholderText( "Email" );
     mCNText->setPlaceholderText( "Common Name" );
-    mOUText->setPlaceholderText( "Organization Unit" );
+    mOUText->setPlaceholderText( "Organizational Unit" );
     mOText->setPlaceholderText( "Organization" );
     mLText->setPlaceholderText( "Locality" );
     mSTText->setPlaceholderText( "State/Province" );

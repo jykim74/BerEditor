@@ -113,7 +113,7 @@ void BerApplet::start()
     }
     else
     {
-        info( QString( "The %1 is not licensed" ).arg(getBrand()) );
+        info( QString( "%1 is not licensed" ).arg(getBrand()) );
         time_t tLastTime = berApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {

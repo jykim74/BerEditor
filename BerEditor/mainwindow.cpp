@@ -771,7 +771,7 @@ void MainWindow::createViewActions()
     connect( helpClearLogAct, &QAction::triggered, this, &MainWindow::viewHelpClearLog );
     helpMenu->addAction( helpClearLogAct );
 
-    QAction *helpHaltLogAct = new QAction( tr( "Halt Log"), this );
+    QAction *helpHaltLogAct = new QAction( tr( "Pause Log"), this );
     bVal = isView( ACT_HELP_HALT_LOG );
     helpHaltLogAct->setCheckable(true);
     helpHaltLogAct->setChecked(bVal);
@@ -1313,7 +1313,7 @@ void MainWindow::createServiceActions()
     if( isView( ACT_SERVICE_X509_COMP ) ) service_tool_->addAction( x509_comp_act_ );
 
     const QIcon signerIcon = QIcon::fromTheme( "document-signer", QIcon(":/images/doc_signer.png"));
-    doc_signer_act_ = new QAction(signerIcon, tr("&Docment Signer"), this);
+    doc_signer_act_ = new QAction(signerIcon, tr("&Document Signer"), this);
     doc_signer_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_D));
     connect( doc_signer_act_, &QAction::triggered, this, &MainWindow::docSigner );
     doc_signer_act_->setStatusTip(tr("Document Signer"));
@@ -1334,7 +1334,7 @@ void MainWindow::createServiceActions()
     cavp_act_ = new QAction(cavpIcon, tr("&CAVP"), this);
     cavp_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_F));
     connect( cavp_act_, &QAction::triggered, this, &MainWindow::CAVP );
-    cavp_act_->setStatusTip(tr("Cryptography Algorithm Valication Program"));
+    cavp_act_->setStatusTip(tr("Cryptography Algorithm Validation Program"));
     serviceMenu->addAction( cavp_act_ );
     if( isView( ACT_SERVICE_CAVP ) ) service_tool_->addAction( cavp_act_ );
 
@@ -1495,7 +1495,7 @@ void MainWindow::createHelpActions()
     halt_log_act_ = new QAction( logIcon, tr( "&Log" ), this );
     connect( halt_log_act_, &QAction::triggered, this, &MainWindow::toggleLog );
     halt_log_act_->setShortcut( QKeySequence(Qt::Key_F10));
-    halt_log_act_->setStatusTip( tr( "Halt logging in the log tab" ));
+    halt_log_act_->setStatusTip( tr( "Pause logging in the log tab" ));
     helpMenu->addAction( halt_log_act_ );
     if( isView( ACT_HELP_HALT_LOG ) ) help_tool_->addAction( halt_log_act_ );
 
@@ -1523,7 +1523,7 @@ void MainWindow::createHelpActions()
 
     const QIcon aboutIcon = QIcon::fromTheme("berview-icon", QIcon(":/images/logo/BERStudio_64.png"));
 
-    bug_issue_act_ = new QAction( aboutIcon, tr("Bug or Issue Report"), this);
+    bug_issue_act_ = new QAction( aboutIcon, tr("Report a Bug or Issue"), this);
     connect( bug_issue_act_, &QAction::triggered, this, &MainWindow::bugIssueReport);
     helpMenu->addAction( bug_issue_act_ );
     bug_issue_act_->setStatusTip(tr("Report bugs and issues"));
@@ -1647,7 +1647,7 @@ void MainWindow::runMakeBER()
         BIN binBer = ber_model_->getBER();
         if( binBer.nLen > 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr("Existing data already exists. Would you like to change it?"), this, true );
+            bool bVal = berApplet->yesOrCancelBox( tr("Data already exists. Do you want to replace it?"), this, true );
             if( bVal == false ) return;
         }
 
@@ -1686,7 +1686,7 @@ void MainWindow::runMakeTTLV()
         BIN binTTLV = ttlv_model_->getTTLV();
         if( binTTLV.nLen > 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr("Existing data already exists. Would you like to change it?"), this, true );
+            bool bVal = berApplet->yesOrCancelBox( tr("Data already exists. Do you want to replace it?"), this, true );
             if( bVal == false ) return;
         }
 
@@ -1784,7 +1784,7 @@ void MainWindow::openCert()
 
         if( JS_PKI_isCRL( &binCert ) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is CRL. Open it as CRL information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a CRL. Open it as CRL information?"), this, true );
             if( bVal == true )
             {
                 CRLInfoDlg crlInfo;
@@ -1794,7 +1794,7 @@ void MainWindow::openCert()
         }
         else if( JS_PKI_isCSR( &binCert ) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is CSR. Open it as CSR information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a CSR. Open it as CSR information?"), this, true );
             if( bVal == true )
             {
                 CSRInfoDlg csrInfo;
@@ -1834,7 +1834,7 @@ void MainWindow::openCRL()
         bool bVal = true;
         if( JS_PKI_isCert( &binCRL ) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is certificate. Open it as certificate information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a certificate. Open it as certificate information?"), this, true );
             if( bVal == true )
             {
                 CertInfoDlg certInfo;
@@ -1844,7 +1844,7 @@ void MainWindow::openCRL()
         }
         else if( JS_PKI_isCSR( &binCRL) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is CSR. Open it as CSR information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a CSR. Open it as CSR information?"), this, true );
             if( bVal == true )
             {
                 CSRInfoDlg csrInfo;
@@ -1883,7 +1883,7 @@ void MainWindow::openCSR()
         bool bVal = true;
         if( JS_PKI_isCert( &binCSR ) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is certificate. Open it as certificate information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a certificate. Open it as certificate information?"), this, true );
             if( bVal == true )
             {
                 CertInfoDlg certInfo;
@@ -1893,7 +1893,7 @@ void MainWindow::openCSR()
         }
         else if( JS_PKI_isCRL( &binCSR) == 1 )
         {
-            bVal = berApplet->yesOrCancelBox( tr( "This file is CRL. Open it as CRL information?"), this, true );
+            bVal = berApplet->yesOrCancelBox( tr( "This file is a CRL. Open it as CRL information?"), this, true );
             if( bVal == true )
             {
                 CRLInfoDlg crlInfo;
@@ -1928,7 +1928,7 @@ void MainWindow::openPriKey()
         nKeyType = JS_PKI_getPubKeyType( &binKey );
         if( nKeyType > 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr( "This file is Public Key. Open it as Public Key?"), this, true );
+            bool bVal = berApplet->yesOrCancelBox( tr( "This file is a Public Key. Open it as Public Key?"), this, true );
             if( bVal == true )
             {
                 PriKeyInfoDlg priKeyInfo;
@@ -1942,7 +1942,7 @@ void MainWindow::openPriKey()
 
                     if( JS_BIN_cmp( &binRead, &binKey ) != 0 )
                     {
-                        bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
+                        bVal = berApplet->yesOrCancelBox( tr( "Replace the original key with the modified key?" ), this, false );
                         if( bVal == true )
                         {
                             JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPath.toLocal8Bit().toStdString().c_str() );
@@ -2005,7 +2005,7 @@ void MainWindow::openPubKey()
         nKeyType = JS_PKI_getPriKeyType( &binKey );
         if( nKeyType > 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr( "This file is Private Key. Open it as Private Key?"), this, true );
+            bool bVal = berApplet->yesOrCancelBox( tr( "This file is a Private Key. Open it as Private Key?"), this, true );
             if( bVal == true )
             {
                 PriKeyInfoDlg priKeyInfo;
@@ -2226,7 +2226,7 @@ int MainWindow::openBer( const BIN *pBer )
     {
         if( berApplet->isLicense() == true )
         {
-            bool bVal = berApplet->yesOrNoBox( tr("The BER is TTLV format. Do you open as TTLV format?" ), this );
+            bool bVal = berApplet->yesOrNoBox( tr("This data is in TTLV format. Open it as TTLV?" ), this );
             if( bVal == true )
             {
                 ret = decodeTTLV( pBer );
@@ -4147,7 +4147,7 @@ void MainWindow::viewSetDefault()
     berApplet->settingsMgr()->clearViewValue(VIEW_KMIP);
     berApplet->settingsMgr()->clearViewValue(VIEW_HELP);
 
-    bVal = berApplet->yesOrNoBox(tr("You have changed toolbar settings. Restart to apply it?"), this, false);
+    bVal = berApplet->yesOrNoBox(tr("Toolbar settings changed. Restart now to apply it?"), this, false);
     if( bVal == false ) return;
 
     berApplet->restartApp();
@@ -4212,7 +4212,7 @@ void MainWindow::saveAs()
 
         if( bExist == true )
         {
-            if( berApplet->yesOrNoBox( tr("Do you want to overwrite %1 file?").arg(strFileName), this ) == false )
+            if( berApplet->yesOrNoBox( tr("Do you want to overwrite %1?").arg(strFileName), this ) == false )
             {
                 return;
             }
@@ -4257,13 +4257,13 @@ void MainWindow::toggleLog()
     if( log_halt_ == true )
     {
         log_halt_ = false;
-        log( "Log is enable" );
+        log( "Log is enabled" );
         halt_log_act_->setIcon( QIcon( ":/images/log_en.png" ));
         berApplet->messageBox( tr("Start logging"), this );
     }
     else
     {
-        log( "Log is halt" );
+        log( "Log is paused" );
         log_halt_ = true;
         halt_log_act_->setIcon( QIcon( ":/images/log_halt.png" ));
         berApplet->messageBox( tr("Stop logging"), this );

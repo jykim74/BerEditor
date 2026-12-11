@@ -365,7 +365,7 @@ QString BerItem::GetInfoString(const BIN *pBer)
             }
             else
             {
-                strMsg = QString( "%1 [bad unsued]" ).arg( strTag );
+                strMsg = QString( "%1 [bad unused]" ).arg( strTag );
             }
         }
         else

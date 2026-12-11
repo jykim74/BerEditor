@@ -66,9 +66,6 @@ QString LCNInfoDlg::getLicenseURI()
 
     if( !url_from_env.isEmpty() )
     {
-        qWarning( "winsparkle: using app cast url from JS_INC_LICENSE_URI: "
-                  "%s", url_from_env.toUtf8().data() );
-
         return url_from_env;
     }
 
@@ -114,12 +111,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
         
-        mMessageLabel->setText( tr("This %1 is licensed version").arg( berApplet->getBrand() ) );
+        mMessageLabel->setText( tr("This %1 is a licensed version").arg( berApplet->getBrand() ) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This %1 is unlicensed version" ).arg( berApplet->getBrand() );
+        QString strMsg = tr( "This %1 is an unlicensed version" ).arg( berApplet->getBrand() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -614,7 +611,7 @@ end :
     {
         berApplet->settingsMgr()->setRunTime(0);
 
-        if( berApplet->yesOrNoBox(tr("You have changed license. Restart to apply it?"), this, true))
+        if( berApplet->yesOrNoBox(tr("The license changed. Restart now to apply it?"), this, true))
             berApplet->restartApp();
 
         QDialog::accept();
@@ -737,7 +734,7 @@ end :
 
     if( ret == 0 )
     {
-        if( berApplet->yesOrNoBox(tr("You have changed license. Restart to apply it?"), this, true))
+        if( berApplet->yesOrNoBox(tr("The license changed. Restart now to apply it?"), this, true))
             berApplet->restartApp();
 
         QDialog::accept();

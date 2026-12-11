@@ -205,11 +205,11 @@ void KeyPairManDlg::initUI()
     mKeyTypeCombo->addItems( kKeyTypeList );
     mKeyTypeCombo->addItems( kPQCKeyTypeList );
 
-    mCheckKeyPairBtn->setToolTip( tr( "Check if the private key and public key pair are correct" ) );
+    mCheckKeyPairBtn->setToolTip( tr( "Check whether the private key and public key match" ) );
     mSaveToListBtn->setToolTip( tr( "Store private and public keys in the key pair list" ));
     mMakeCSRBtn->setToolTip( tr( "Create a CSR for your private key file" ) );
     mEncryptBtn->setToolTip( tr( "Encrypt your private key file" ));
-    mDecryptBtn->setToolTip( tr( "Decrypting an encrypted private key" ));
+    mDecryptBtn->setToolTip( tr( "Decrypt an encrypted private key" ));
 
     QStringList sTableLabels = { tr( "FolderName" ), tr( "ALG"), tr("Option"), tr("LastModified") };
 
@@ -229,7 +229,7 @@ void KeyPairManDlg::initUI()
 
     mPriPathText->setPlaceholderText( tr("Find a private key") );
     mPubPathText->setPlaceholderText( tr( "Find a public key" ) );
-    mEncPriPathText->setPlaceholderText( tr( "Find a encrypted private key" ));
+    mEncPriPathText->setPlaceholderText( tr( "Find an encrypted private key" ));
     mPriInfoPathText->setPlaceholderText( tr( "Private key information file path") );
     mCSRPathText->setPlaceholderText( tr( "CSR file path") );
 
@@ -659,7 +659,7 @@ void KeyPairManDlg::clickLDelete()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure to delete the keypair" ), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete the key pair?" ), this, false );
     if( bVal == false ) return;
 
     strPubKeyPath = QString( "%1/%2" ).arg( strPath ).arg( kPublicFile );
@@ -697,7 +697,7 @@ void KeyPairManDlg::clickLRename()
 
     NameDlg nameDlg;
 
-    nameDlg.setHeadLabel( tr("Enter the name you want to change") );
+    nameDlg.setHeadLabel( tr("Enter a new name") );
     nameDlg.setName( strBaseName );
 
     if( nameDlg.exec() != QDialog::Accepted )
@@ -810,7 +810,7 @@ void KeyPairManDlg::clickLViewPriKey()
 
         if( JS_BIN_cmp( &binRead, &binPri ) != 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
+            bool bVal = berApplet->yesOrCancelBox( tr( "Replace the original key with the modified key?" ), this, false );
             if( bVal == true )
             {
                 JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PRIVATE_KEY, strPriKeyPath.toLocal8Bit().toStdString().c_str() );
@@ -855,7 +855,7 @@ void KeyPairManDlg::clickLViewPubKey()
 
         if( JS_BIN_cmp( &binRead, &binPub ) != 0 )
         {
-            bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
+            bool bVal = berApplet->yesOrCancelBox( tr( "Replace the original key with the modified key?" ), this, false );
             if( bVal == true )
             {
                 JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPubKeyPath.toLocal8Bit().toStdString().c_str() );

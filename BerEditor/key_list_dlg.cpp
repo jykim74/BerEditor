@@ -132,8 +132,8 @@ void KeyListDlg::slotTableMenuRequested( QPoint pos )
 {
     QMenu *menu = new QMenu(this);
 
-    QAction* deleteAct = new QAction( tr( "Key Delete" ), this );
-    QAction* viewAct = new QAction( tr( "Key View" ), this );
+    QAction* deleteAct = new QAction( tr( "Delete Key" ), this );
+    QAction* viewAct = new QAction( tr( "View Key" ), this );
 
     connect( deleteAct, SIGNAL(triggered()), this, SLOT(clickKeyDel()));
     connect( viewAct, SIGNAL(triggered()), this, SLOT(clickKeyView()));
@@ -354,7 +354,7 @@ void KeyListDlg::clickKeyDel()
         return;
     }
 
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure to delete the key" ), this, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to delete the key?" ), this, false );
     if( bVal == false ) return;
 
     strSavePath = QString( "%1/%2" ).arg( strPath ).arg( item->text() );
@@ -379,7 +379,7 @@ void KeyListDlg::clickKeyView()
 
     KeyAddDlg keyDlg;
 
-    keyDlg.setTitle( tr( "Symmetric Key View" ));
+    keyDlg.setTitle( tr( "View Symmetric Key" ));
     int ret = keyDlg.readFile( item->text() );
     if( ret != 0 )
     {

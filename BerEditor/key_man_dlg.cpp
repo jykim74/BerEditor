@@ -1213,7 +1213,7 @@ void KeyManDlg::clickKEMCertType()
 
 void KeyManDlg::checkKEMEncap()
 {
-    mHeadLabel->setText( tr( "Key encapsulate" ) );
+    mHeadLabel->setText( tr( "Key Encapsulation" ) );
     mKEMKeyLabel->setText( tr( "Generated Key" ) );
 
     if( mKEMGroup->isChecked() == true )
@@ -1228,7 +1228,7 @@ void KeyManDlg::checkKEMEncap()
 
 void KeyManDlg::checkKEMDecap()
 {
-    mHeadLabel->setText( tr( "Key decapsulate" ) );
+    mHeadLabel->setText( tr( "Key Decapsulation" ) );
     mKEMKeyLabel->setText( tr( "Decrypted Key" ) );
 
     if( mKEMGroup->isChecked() == true )

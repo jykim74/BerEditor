@@ -173,7 +173,7 @@ void MakeTTLVDlg::clickOK()
             if( JS_KMS_isTTLV( &binVal ) == false )
             {
                 JS_BIN_reset( &binVal );
-                berApplet->warningBox( tr( "Structure input values ​​must be either absent or in TTLV format" ), this );
+                berApplet->warningBox( tr( "Structure input values must be either absent or in TTLV format" ), this );
                 mValueText->setFocus();
                 return;
             }

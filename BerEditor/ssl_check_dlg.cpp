@@ -342,7 +342,7 @@ void SSLCheckDlg::initUI()
     mClientPriKeyPathText->setPlaceholderText( tr("Select CertMan private key") );
 
     mTrustCAPathText->setPlaceholderText( tr("Find a trusted CA certificate") );
-    mURLLabel->setText( tr( "Enter a URL (ex https://www.google.com, www.naver.com)") );
+    mURLLabel->setText( tr( "Enter a URL (e.g. https://www.google.com, www.naver.com)") );
 }
 
 void SSLCheckDlg::changeCipherVersion()
@@ -539,7 +539,7 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
     nSockFd = JS_NET_connect( strHost.toStdString().c_str(), nPort );
     if( nSockFd < 0 )
     {
-        berApplet->elog( QString("failed to connect Server(%1:%2)").arg( strHost ).arg( nPort ));
+        berApplet->elog( QString("failed to connect to Server(%1:%2)").arg( strHost ).arg( nPort ));
         ret = ret = JSR_CONNECT_SERVER_FAIL;
         goto end;
     }
@@ -588,7 +588,7 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
 
     JS_SSL_getChains( pSSL, &pCertList );
     count = JS_BIN_countList( pCertList );
-    log( QString( "Server certificates : %1 counts").arg( count ) );
+    log( QString( "Server certificates : %1").arg( count ) );
 
     if( ret == 0 )
     {
@@ -851,7 +851,7 @@ void SSLCheckDlg::clickCheck()
 
     if( strURL.length() < 2 )
     {
-        berApplet->warningBox( tr( "Insert URL" ), this );
+        berApplet->warningBox( tr( "Enter URL" ), this );
         mURLCombo->setFocus();
         return;
     }
@@ -965,7 +965,7 @@ void SSLCheckDlg::checkRootAndTrust( const BIN *pCA, const QString strHost, int 
             else
             {
                 JS_BIN_reset( &binRoot );
-                berApplet->log( tr("This ceriticate is not root( DN: %1)" ).arg( sCertInfo.pSubjectName ) );
+                berApplet->log( tr("This certificate is not a root certificate (DN: %1)" ).arg( sCertInfo.pSubjectName ) );
             }
         }
     }

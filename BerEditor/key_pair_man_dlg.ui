@@ -1054,7 +1054,7 @@
      <item row="0" column="0">
       <widget class="QLabel" name="label">
        <property name="text">
-        <string>Private keys are not encrypted for testing purposes</string>
+        <string>Store private keys unencrypted (for testing only)</string>
        </property>
       </widget>
      </item>

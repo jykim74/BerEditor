@@ -55,7 +55,7 @@ void VIDDlg::initialize()
 
     mHashCombo->setCurrentText( berApplet->settingsMgr()->defaultHash() );
 
-    mSSNText->setPlaceholderText( tr( "Enter a identity value") );
+    mSSNText->setPlaceholderText( tr( "Enter an identity value") );
     mRandText->setPlaceholderText( tr( "Enter a random value" ) );
     mVIDText->setPlaceholderText( tr( "Hex value" ));
     mHashContentText->setPlaceholderText( tr( "Hex value" ));
@@ -135,7 +135,7 @@ void VIDDlg::clickVerifyVID()
         berApplet->messageLog( tr( "VID verification successful"), this );
 
         berApplet->logLine();
-        berApplet->log( "-- Verification VID Information" );
+        berApplet->log( "-- VID Verification Information" );
         berApplet->logLine2();
         berApplet->log( QString( "SSN         : %1" ).arg( strSSN ));
         berApplet->log( QString( "Random      : %1" ).arg( getHexString( &binRand )));

@@ -154,7 +154,7 @@ int BERCheckDlg::readSrc( BIN *pSrc )
 
         if( strData.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a source data" ), this );
+            berApplet->warningBox( tr( "Enter source data" ), this );
             mSrcText->setFocus();
             return -2;
         }
@@ -304,7 +304,7 @@ void BERCheckDlg::clickCheckType()
     else
     {
         mFormatCombo->setCurrentText( "" );
-        berApplet->warningBox( tr( "The data is not in the format to be checked or is incorrect: %1" ).arg(JERR(ret)), this );
+        berApplet->warningBox( tr( "The data does not match the selected format or is invalid: %1" ).arg(JERR(ret)), this );
     }
 
 end :

@@ -235,7 +235,7 @@ void MakeBerDlg::runMake()
 
     if( nTag == JS_BOOLEAN && binData.nLen > 1 )
     {
-        berApplet->warningBox( tr( "In the boolean case, the input value is 1 byte." ), this );
+        berApplet->warningBox( tr( "A BOOLEAN value must be 1 byte." ), this );
         mValueText->setFocus();
         JS_BIN_reset( &binData );
         return;
@@ -245,7 +245,7 @@ void MakeBerDlg::runMake()
     {
         if( binData.pVal[0] >= 0x08 )
         {
-            berApplet->warningBox( tr( "The first byte of a bit string is between 0x00 and 0x07." ), this );
+            berApplet->warningBox( tr( "The first byte of a bit string must be between 0x00 and 0x07." ), this );
             mValueText->setFocus();
             JS_BIN_reset( &binData );
             return;

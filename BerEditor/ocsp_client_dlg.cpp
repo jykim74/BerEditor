@@ -1090,7 +1090,7 @@ void OCSPClientDlg::clickSend()
 
     if( strURL.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert OCSP URL"), this );
+        berApplet->warningBox( tr( "Enter OCSP URL"), this );
         mURLCombo->setFocus();
         goto end;
     }
@@ -1108,7 +1108,7 @@ void OCSPClientDlg::clickSend()
     ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/ocsp-request", &binReq, &nStatus, &binRsp );
     if( ret != 0 )
     {
-        berApplet->warnLog( tr( "failed to request : %1)" ).arg( ret ), this );
+        berApplet->warnLog( tr( "failed to request : %1" ).arg( ret ), this );
         goto end;
     }
 
@@ -1224,7 +1224,7 @@ void OCSPClientDlg::clickVerify()
         strSrvCertPath = certMan.getSeletedCertPath();
         if( strSrvCertPath.length() < 1 )
         {
-            berApplet->warningBox( tr( "find a OCSP server certificate"), this );
+            berApplet->warningBox( tr( "find an OCSP server certificate"), this );
             goto end;
         }
         else

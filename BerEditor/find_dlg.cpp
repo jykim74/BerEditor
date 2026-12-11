@@ -290,7 +290,7 @@ void FindDlg::findBER_Next()
     }
     else
     {
-        berApplet->warningBox( tr( "There is no node to find" ), this );
+        berApplet->warningBox( tr( "No matching node found" ), this );
     }
 
     JS_BIN_reset( &binValue );
@@ -329,7 +329,7 @@ void FindDlg::findBER_Previous()
     }
     else
     {
-        berApplet->warningBox( tr( "There is no node to find" ), this );
+        berApplet->warningBox( tr( "No matching node found" ), this );
     }
 
     JS_BIN_reset( &binValue );
@@ -480,7 +480,7 @@ void FindDlg::findTTLV_Next()
     }
     else
     {
-        berApplet->warningBox( tr( "There is no node to find" ), this );
+        berApplet->warningBox( tr( "No matching node found" ), this );
     }
 
     JS_BIN_reset( &binValue );
@@ -527,7 +527,7 @@ void FindDlg::findTTLV_Previous()
     }
     else
     {
-        berApplet->warningBox( tr( "There is no node to find" ), this );
+        berApplet->warningBox( tr( "No matching node found" ), this );
     }
 
     JS_BIN_reset( &binValue );

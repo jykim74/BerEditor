@@ -267,7 +267,7 @@ int BNCalcDlg::getInput( BIN *pA, BIN *pB, BIN *pMod )
     {
         if( isValidNumFormat( strA, nNum ) != 1 )
         {
-            berApplet->warningBox( tr( "The A value have wrong character ( valid characters : %1 )" ).arg( validChars()), this );
+            berApplet->warningBox( tr( "The A value contains an invalid character ( valid characters : %1 )" ).arg( validChars()), this );
             mAText->setFocus();
             return -1;
         }
@@ -279,7 +279,7 @@ int BNCalcDlg::getInput( BIN *pA, BIN *pB, BIN *pMod )
     {
         if( isValidNumFormat( strB, nNum ) != 1 )
         {
-            berApplet->warningBox( tr( "The B value have wrong character ( valid characters : %1 )" ).arg( validChars()), this );
+            berApplet->warningBox( tr( "The B value contains an invalid character ( valid characters : %1 )" ).arg( validChars()), this );
             mBText->setFocus();
             return -2;
         }
@@ -291,7 +291,7 @@ int BNCalcDlg::getInput( BIN *pA, BIN *pB, BIN *pMod )
     {
         if( isValidNumFormat( strMod, nNum ) != 1 )
         {
-            berApplet->warningBox( tr( "The M value have wrong character ( valid characters : %1 )" ).arg( validChars()), this );
+            berApplet->warningBox( tr( "The M value contains an invalid character ( valid characters : %1 )" ).arg( validChars()), this );
             mModText->setFocus();
             return -3;
         }
@@ -536,7 +536,7 @@ void BNCalcDlg::clickAGenPrime()
 
     if( ret != 0 )
     {
-        berApplet->warnLog( QString( tr( "GenPrime fail: %1").arg( JS_BN_lastError())), this);
+        berApplet->warnLog( QString( tr( "GenPrime failed: %1").arg( JS_BN_lastError())), this);
         clearTime();
         goto end;
     }
@@ -617,7 +617,7 @@ void BNCalcDlg::clickAIsPrime()
 
     if( strVal.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert A value" ), this );
+        berApplet->warningBox( tr( "Enter A value" ), this );
         return;
     }
 
@@ -655,7 +655,7 @@ void BNCalcDlg::clickBIsPrime()
 
     if( strVal.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert B value" ), this );
+        berApplet->warningBox( tr( "Enter B value" ), this );
         return;
     }
 
@@ -692,7 +692,7 @@ void BNCalcDlg::clickModIsPrime()
 
     if( strVal.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert M value ( valid characters: %1 )" ).arg(validChars()), this );
+        berApplet->warningBox( tr( "Enter M value ( valid characters: %1 )" ).arg(validChars()), this );
         return;
     }
 
@@ -751,7 +751,7 @@ void BNCalcDlg::clickAdd()
 
     if( ret != 0 )
     {
-        berApplet->warnLog( QString( tr( "Calc fail: %1").arg( JS_BN_lastError())), this);
+        berApplet->warnLog( QString( tr( "Calc failed: %1").arg( JS_BN_lastError())), this);
         clearTime();
         goto end;
     }
@@ -827,7 +827,7 @@ void BNCalcDlg::clickSub()
 
     if( ret != 0 )
     {
-        berApplet->warnLog( QString( tr( "Calc fail: %1").arg( JS_BN_lastError())), this);
+        berApplet->warnLog( QString( tr( "Calc failed: %1").arg( JS_BN_lastError())), this);
         clearTime();
         goto end;
     }
@@ -1189,7 +1189,7 @@ void BNCalcDlg::clickGcd()
 
     if( mBaseGroupCombo->currentText() != kNumber )
     {
-        berApplet->elog( "GCD support Number only" );
+        berApplet->elog( "GCD supports the Number type only" );
         goto end;
     }
 
@@ -1403,7 +1403,7 @@ void BNCalcDlg::clickShr()
 /*
     if( mBaseGroupCombo->currentText() != kNumber )
     {
-        berApplet->elog( "SHR support Number only" );
+        berApplet->elog( "SHR supports the Number type only" );
         goto end;
     }
 */

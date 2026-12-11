@@ -230,7 +230,7 @@
      <item row="0" column="3">
       <widget class="QCheckBox" name="mShowCertCheck">
        <property name="text">
-        <string>Show ceritificate</string>
+        <string>Show certificate</string>
        </property>
       </widget>
      </item>

@@ -88,7 +88,7 @@ void BERCompareDlg::dropEvent(QDropEvent *event)
                 break;
             }
 
-            berApplet->warningBox( tr( "Both files A and B already exist"), this );
+            berApplet->warningBox( tr( "Files A and B are already loaded"), this );
             break;
         }
     } else if (event->mimeData()->hasText()) {

@@ -329,7 +329,7 @@
        <item>
         <widget class="QCheckBox" name="mStopMessageCheck">
          <property name="text">
-          <string>Do stop showing this message for the time being</string>
+          <string>Don't show this message again for now</string>
          </property>
         </widget>
        </item>

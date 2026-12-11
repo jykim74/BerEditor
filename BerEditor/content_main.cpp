@@ -47,7 +47,7 @@ static const QStringList kPKIXList = { "PKCS#1:RFC8017", "PKCS#3:RFC2631", "PKCS
 static const QString kASN1Desc = "Abstract Syntax Notation One";
 static const QString kRFCDesc = "Request for Comments";
 static const QString kPKIXDesc = "Public Key Infrastructure X.509";
-static const QString kLinkDesc = "Usefull Link Information";
+static const QString kLinkDesc = "Useful Link Information";
 
 ContentMain::ContentMain(QWidget *parent) :
     QMainWindow(parent)
@@ -175,7 +175,7 @@ void ContentMain::actSave()
     JS_BIN_fileWrite( &binData, fileName.toLocal8Bit().toStdString().c_str() );
     JS_BIN_reset( &binData );
 
-    berApplet->messageBox( tr( "Save file(%1) successfully").arg( fileName), this );
+    berApplet->messageBox( tr( "File (%1) saved successfully").arg( fileName), this );
 }
 
 void ContentMain::actPrint()

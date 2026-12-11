@@ -664,7 +664,7 @@ int ACMEClientDlg::parseAccountRsp( QJsonObject& object )
         {
             QString strCertID = listPath.at( listPath.size() - 1 );
 
-            bool bVal = berApplet->yesOrNoBox( tr( "Change Cert ID as %1?" ).arg( strCertID ), this, true );
+            bool bVal = berApplet->yesOrNoBox( tr( "Change Cert ID to %1?" ).arg( strCertID ), this, true );
             if( bVal == true )
                 mCertIDText->setText( strCertID );
         }
@@ -928,7 +928,7 @@ void ACMEClientDlg::clickVerify()
     if( ret == JSR_VERIFY )
         berApplet->messageBox( tr("Verify OK" ), this );
     else
-        berApplet->warningBox( tr("Verify fail: %1").arg( ret ), this );
+        berApplet->warningBox( tr("Verify failed: %1").arg( ret ), this );
 
     JS_BIN_reset( &binPub );
 }
@@ -1222,7 +1222,7 @@ void ACMEClientDlg::clickGetDirectory()
 
     if( strURL.length() < 1 )
     {
-        berApplet->warningBox( tr( "Insert ACME URL"), this );
+        berApplet->warningBox( tr( "Enter ACME URL"), this );
         goto end;
     }
 
@@ -1441,7 +1441,7 @@ int ACMEClientDlg::makeNewOrder( QJsonObject& object )
 
     if( mDNSList->count() < 1 )
     {
-        berApplet->warningBox( tr( "There is no DNS" ), this );
+        berApplet->warningBox( tr( "No DNS name" ), this );
         mDNSText->setFocus();
         return -1;
     }
@@ -1948,7 +1948,7 @@ int ACMEClientDlg::clickSend()
                 mNonceText->setText( pCurList->sNameVal.pValue );
             else
             {
-                bVal = berApplet->yesOrNoBox( tr( "Change Nonce as %1?" ).arg( pCurList->sNameVal.pValue ), this, true );
+                bVal = berApplet->yesOrNoBox( tr( "Change Nonce to %1?" ).arg( pCurList->sNameVal.pValue ), this, true );
                 if( bVal == true )
                     mNonceText->setText( pCurList->sNameVal.pValue );
             }
@@ -1963,7 +1963,7 @@ int ACMEClientDlg::clickSend()
 
             if( mCmdCombo->currentText().toUpper() == kCmdNewAccount.toUpper() )
             {
-                bVal = berApplet->yesOrNoBox( tr( "Change KID as %1?" ).arg( pCurList->sNameVal.pValue ), this, true );
+                bVal = berApplet->yesOrNoBox( tr( "Change KID to %1?" ).arg( pCurList->sNameVal.pValue ), this, true );
                 if( bVal == true )
                     mKIDText->setText( pCurList->sNameVal.pValue );
 
@@ -2004,7 +2004,7 @@ int ACMEClientDlg::savePriKeyCert( const BIN *pPriKey, const BIN *pCert )
     int ret = 0;
 
     bool bVal = false;
-    bVal = berApplet->yesOrNoBox( tr( "Do you want to save the private key and certificate"), this, true );
+    bVal = berApplet->yesOrNoBox( tr( "Do you want to save the private key and certificate?"), this, true );
     if( bVal == true )
     {
         int nKeyType = -1;
@@ -2024,7 +2024,7 @@ int ACMEClientDlg::savePriKeyCert( const BIN *pPriKey, const BIN *pCert )
             {
                 ret = certMan.writePriKeyCert( &binEncPri, pCert );
                 if( ret == 0 )
-                    berApplet->messageLog( tr( "The private key and certificate are saved successfully" ), this );
+                    berApplet->messageLog( tr( "The private key and certificate were saved successfully" ), this );
                 else
                     berApplet->warnLog( tr( "failed to save the private key and certificate" ), this );
             }
@@ -2063,7 +2063,7 @@ void ACMEClientDlg::clickIssueCert()
 {
     if( mCmdCombo->count() < 1 )
     {
-        berApplet->warningBox( tr( "Click the directory"), this );
+        berApplet->warningBox( tr( "Click Directory first"), this );
         mGetDirBtn->setFocus();
         return;
     }
@@ -2095,7 +2095,7 @@ void ACMEClientDlg::clickIssueCert()
 
     if( mDNSList->count() > 1 )
     {
-        berApplet->warningBox( tr( "Only 1 DNS is supported" ), this );
+        berApplet->warningBox( tr( "Only one DNS name is supported" ), this );
         return;
     }
 
@@ -2215,7 +2215,7 @@ void ACMEClientDlg::clickThumbPrint()
 
     QString strTP = ACMEObject::getThumbPrint( &pub_key_ );
     if( strTP.length() > 0 )
-        berApplet->messageLog( tr( "Thumb Print: %1").arg( strTP ), this );
+        berApplet->messageLog( tr( "Thumbprint: %1").arg( strTP ), this );
 }
 
 void ACMEClientDlg::clickTest()

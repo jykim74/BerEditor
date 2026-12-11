@@ -108,7 +108,6 @@ void OIDInfoDlg::findOID()
 
      if( strInput.isEmpty() )
      {
-//        berApplet->warningBox(tr( "You have to insert OID data" ), this );
          mOIDText->clear();
          mOIDHexText->clear();
          mSNText->clear();
@@ -188,7 +187,7 @@ void OIDInfoDlg::createOID()
 
     if( strOID.isEmpty() )
     {
-        berApplet->warningBox( tr("Enter a OID value"), this );
+        berApplet->warningBox( tr("Enter an OID value"), this );
         mOIDText->setFocus();
         return;
     }
@@ -221,7 +220,7 @@ void OIDInfoDlg::createOID()
         return;
     }
 
-    berApplet->messageBox( tr("OID(%1) has beed added successfully").arg( strOID ), this);
+    berApplet->messageBox( tr("OID(%1) has been added successfully").arg( strOID ), this);
 
     writeOIDConfig( QString( "\n# oid[%1] is added by config" ).arg(strOID) );
     writeOIDConfig( QString( "\nOID = %1").arg( strOID ) );

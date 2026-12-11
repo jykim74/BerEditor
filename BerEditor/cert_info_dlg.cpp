@@ -260,7 +260,7 @@ void CertInfoDlg::slotTreeMenuRequested( QPoint pos )
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -626,7 +626,7 @@ void CertInfoDlg::clickSaveToMan()
         berApplet->messageLog( tr( "The certificate is saved to manager folder" ), this );
     }
     else
-        berApplet->warnLog( tr( "failed to save to manager foler: %1" ).arg( JERR(ret) ), this );
+        berApplet->warnLog( tr( "failed to save to manager folder: %1" ).arg( JERR(ret) ), this );
 }
 
 void CertInfoDlg::clickSaveToCA()
@@ -648,7 +648,7 @@ void CertInfoDlg::clickSaveToCA()
         berApplet->messageLog( tr( "The certificate is saved to manager folder" ), this );
     }
     else
-        berApplet->warnLog( tr( "failed to save to manager foler: %1" ).arg( JERR(ret) ), this );
+        berApplet->warnLog( tr( "failed to save to manager folder: %1" ).arg( JERR(ret) ), this );
 }
 
 void CertInfoDlg::clickSaveTrustedCA()
@@ -732,7 +732,7 @@ void CertInfoDlg::clickMakeTree()
 
         if( bSelfSign == 1 )
         {
-            berApplet->log( QString( "%1 certificate is selfsigned" ).arg( sCertInfo.pSubjectName) );
+            berApplet->log( QString( "%1 certificate is self-signed" ).arg( sCertInfo.pSubjectName) );
             break;
         }
 
@@ -1017,7 +1017,7 @@ void CertInfoDlg::treeCertPVD()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 
@@ -1056,7 +1056,7 @@ void CertInfoDlg::treeViewCert()
 
     if( item == NULL )
     {
-        berApplet->warningBox( tr( "No avaiable item" ), this );
+        berApplet->warningBox( tr( "No available item" ), this );
         return;
     }
 

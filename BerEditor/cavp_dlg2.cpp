@@ -440,7 +440,7 @@ void CAVPDlg::saveJsonRsp( const QJsonDocument& pJsonDoc )
     saveFile.write( pJsonDoc.toJson() );
     saveFile.close();
 
-    berApplet->messageBox( tr( "%1 file save successfully").arg( strSaveName ), this );
+    berApplet->messageBox( tr( "%1 file saved successfully").arg( strSaveName ), this );
 
 }
 
@@ -926,7 +926,7 @@ int CAVPDlg::eddsaJsonWork( const QString strMode, const QJsonObject jObject, QJ
             else if( strMode == "keyVer" )
             {
 #if 1
-                berApplet->elog( QString( "(%1) does not support" ).arg( strMode ));
+                berApplet->elog( QString( "%1 is not supported" ).arg( strMode ));
                 ret = -1;
                 goto end;
 #else
@@ -1776,7 +1776,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
 
                     if( strKwCipher == "inverse" )
                     {
-                        berApplet->elog( QString( "KwCiper(%1) does not support" ).arg( strKwCipher ));
+                        berApplet->elog( QString( "KwCipher(%1) is not supported" ).arg( strKwCipher ));
                         ret = -1;
                         goto end;
                     }
@@ -2237,7 +2237,7 @@ void CAVPDlg::startLDTHash()
 
 void CAVPDlg::stopLDTHash()
 {
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure to stop?"), this, true );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to stop?"), this, true );
     if( bVal == false ) return;
 
     if( ldt_hash_ == NULL ) return;

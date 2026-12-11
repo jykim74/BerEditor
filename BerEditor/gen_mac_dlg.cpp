@@ -266,7 +266,7 @@ int GenMacDlg::macInit()
 
         if( strIV.length() < 1 )
         {
-            berApplet->warningBox( tr("Enter a IV value"), this );
+            berApplet->warningBox( tr("Enter an IV value"), this );
             mIVText->setFocus();
             ret = JSR_ERR;
             goto end;
@@ -634,7 +634,7 @@ void GenMacDlg::clickMAC()
 
         if( strIV.length() < 1 )
         {
-             berApplet->warningBox( tr("Enter a IV value"), this );
+             berApplet->warningBox( tr("Enter an IV value"), this );
              mIVText->setFocus();
              ret = JSR_ERR;
              goto end;
@@ -732,7 +732,7 @@ void GenMacDlg::clickMACSrcFile()
 
     if( strSrcFile.length() < 1 )
     {
-        berApplet->warningBox( tr("Select a input file"), this );
+        berApplet->warningBox( tr("Select an input file"), this );
         mSrcFileText->setFocus();
         return;
     }

@@ -557,7 +557,7 @@
       </size>
      </property>
      <property name="title">
-      <string>CertMan certificate include in verification</string>
+      <string>Include CertMan certificates in verification</string>
      </property>
      <layout class="QVBoxLayout" name="verticalLayout_3">
       <property name="spacing">

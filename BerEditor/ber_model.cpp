@@ -1168,7 +1168,7 @@ void BerModel::ChangeDefinite()
     }
 
     if( item->isConstructed() == false || item->indefinite_ == false ) return;
-    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure you want to change to definte length?" ), tree_view_, false );
+    bool bVal = berApplet->yesOrCancelBox( tr( "Are you sure you want to change to definite length?" ), tree_view_, false );
     if( bVal == false ) return;
 
     listPos = getPosition( item );
@@ -1368,7 +1368,7 @@ void BerModel::ViewBER()
 
 end :
     if( ret < 0 )
-        berApplet->warningBox( tr( "Node does not support view: %1" ).arg(JERR(ret)), tree_view_ );
+        berApplet->warningBox( tr( "This node cannot be viewed: %1" ).arg(JERR(ret)), tree_view_ );
 
     JS_BIN_reset( &binNode );
 }

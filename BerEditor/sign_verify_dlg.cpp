@@ -604,7 +604,7 @@ void SignVerifyDlg::signVerifyFinal()
         }
         else
         {
-            QString strFail = QString("|Final failure [%1]").arg(ret);
+            QString strFail = QString("Final failure [%1]").arg(ret);
             mStatusLabel->setText( QString("%1").arg(JERR(ret)));
             mUpdateText->setText( QString("%1").arg(ret));
             berApplet->elog( strFail );
@@ -909,7 +909,7 @@ void SignVerifyDlg::fileRun()
 
     if( strSrcFile.length() < 1 )
     {
-        berApplet->warningBox( tr("You have to find src file"), this );
+        berApplet->warningBox( tr("Select a source file"), this );
         mSrcFileText->setFocus();
         return;
     }

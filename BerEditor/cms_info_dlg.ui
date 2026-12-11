@@ -382,13 +382,13 @@
      </widget>
      <widget class="QWidget" name="mCertTab">
       <attribute name="title">
-       <string>Certficate</string>
+       <string>Certificate</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <item>
         <widget class="QLabel" name="label_4">
          <property name="text">
-          <string>Certficate List</string>
+          <string>Certificate List</string>
          </property>
         </widget>
        </item>

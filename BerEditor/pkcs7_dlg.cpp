@@ -619,7 +619,7 @@ void PKCS7Dlg::clickVerifyData()
     nCMSType = JS_PKCS7_getType( &binCMS );
     if( nCMSType != JS_PKCS7_TYPE_SIGNED )
     {
-        berApplet->warningBox( tr( "This message is not signed data type[Type:%1]").arg( nCMSType ), this);
+        berApplet->warningBox( tr( "This message is not of SignedData type[Type:%1]").arg( nCMSType ), this);
         goto end;
     }
 
@@ -738,7 +738,7 @@ void PKCS7Dlg::clickDevelopedData()
     nCMSType = JS_PKCS7_getType( &binCMS );
     if( nCMSType != JS_PKCS7_TYPE_ENVELOPED )
     {
-        berApplet->warningBox( tr( "This message is not enveloped data type[Type:%1]").arg( nCMSType ), this);
+        berApplet->warningBox( tr( "This message is not of EnvelopedData type[Type:%1]").arg( nCMSType ), this);
         goto end;
     }
 
@@ -780,7 +780,7 @@ void PKCS7Dlg::clickDevelopedData()
     }
 
     ret = JS_PKCS7_makeDevelopedData( &binCMS, &binPri, &binCert, nFlags, &binSrc, sResMsg );
-    berApplet->log( QString( "developedData results: %1").arg(ret));
+    berApplet->log( QString( "Decrypt enveloped data result: %1").arg(ret));
 
     if( ret == JSR_OK )
     {
@@ -799,11 +799,11 @@ void PKCS7Dlg::clickDevelopedData()
 
         mOutputText->setPlainText( strSrc );
 
-        berApplet->messageBox( tr( "DevelopedData Success" ), this );
+        berApplet->messageBox( tr( "Enveloped data decrypted" ), this );
     }
     else
     {
-        berApplet->warnLog( tr( "failed to develop data: %1(%2)").arg(JERR(ret)).arg( sResMsg ), this );
+        berApplet->warnLog( tr( "failed to decrypt enveloped data: %1(%2)").arg(JERR(ret)).arg( sResMsg ), this );
     }
 
 end :
@@ -1471,7 +1471,7 @@ void PKCS7Dlg::clickGetData()
     nCMSType = JS_PKCS7_getType( &binSrc );
     if( nCMSType != JS_PKCS7_TYPE_DATA )
     {
-        berApplet->warningBox( tr( "This message is not data type[Type:%1]").arg( nCMSType ), this);
+        berApplet->warningBox( tr( "This message is not of Data type[Type:%1]").arg( nCMSType ), this);
         goto end;
     }
 
@@ -1533,7 +1533,7 @@ void PKCS7Dlg::clickGetDigest()
     nCMSType = JS_PKCS7_getType( &binSrc );
     if( nCMSType != JS_PKCS7_TYPE_DIGEST )
     {
-        berApplet->warningBox( tr( "This message is not digest type[Type:%1]").arg( nCMSType ), this);
+        berApplet->warningBox( tr( "This message is not of DigestData type[Type:%1]").arg( nCMSType ), this);
         goto end;
     }
 
@@ -1682,7 +1682,7 @@ void PKCS7Dlg::clickRun()
                 clickDevelopedData();
             else
             {
-                berApplet->warningBox( tr( "not supported CMS type[%1]").arg( nCMSType ), this );
+                berApplet->warningBox( tr( "Unsupported CMS type[%1]").arg( nCMSType ), this );
                 return;
             }
         }
