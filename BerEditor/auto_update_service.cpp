@@ -21,12 +21,12 @@ SINGLETON_IMPL(AutoUpdateService)
 
 namespace  {
 #ifdef Q_OS_WIN32
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/bereditor_appcast_win.xml";
-//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/bereditor_appcast_win_ko.xml";
-    const char *kWinSparkleRegPath = "SOFTWARE\\JS Inc\\BerEditor\\WinSparkle";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/berstudio_appcast_win.xml";
+//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/berstudio_appcast_win_ko.xml";
+    const char *kWinSparkleRegPath = "SOFTWARE\\JKLab\\BERStudio\\WinSparkle";
 #else
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/bereditor_appcast_mac.xml";
-//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/bereditor_appcast_mac_ko.xml";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/berstudio_appcast_mac.xml";
+//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/berstudio_appcast_mac_ko.xml";
 #endif
     const char *kSparkleAlreadyEnableUpdateByDefault = "SparkleAlreadyEnableUpdateByDefault";
 }
@@ -64,8 +64,8 @@ public:
         win_sparkle_set_appcast_url(getAppcastURI().toUtf8().data());
         win_sparkle_set_app_details(
                     L"JKLab",
-                    L"BerEditor",
-                    QString(STRINGIZE(BER_EDITOR_VERSION)).toStdWString().c_str() );
+                    L"BERStudio",
+                    QString(STRINGIZE(BER_STUDIO_VERSION)).toStdWString().c_str() );
     }
 
     void start() {
@@ -164,7 +164,7 @@ void AutoUpdateService::checkUpdate()
 }
 
 bool AutoUpdateService::shouldSupportAutoUpdate() const {
-    return QString("BerEditor") == berApplet->getBrand();
+    return QString("BERStudio") == berApplet->getBrand();
 }
 
 bool AutoUpdateService::autoUpdateEnabled() const {

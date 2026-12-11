@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(BerEditor
-    VERSION 3.0.2
-    DESCRIPTION "BerEditor Application"
+project(BERStudio
+    VERSION 1.0.0
+    DESCRIPTION "BERStudio Application"
     LANGUAGES CXX )
 
 set(CMAKE_CXX_STANDARD 17)
@@ -165,15 +165,15 @@ set(PROJECT_SOURCES
     ${PROJECT_SRC} ${PROJECT_HEADER} ${PROJECT_FORM}
 )
 
-set(RESOURCE ${CMAKE_SOURCE_DIR}/bereditor.qrc)
+set(RESOURCE ${CMAKE_SOURCE_DIR}/berstudio.qrc)
 qt5_add_resources(RESOURCE_ADDED ${RESOURCE})
 
 add_executable(${PROJECT_NAME}
     ${PROJECT_SOURCES}
     ${RESOURCE_ADDED}
-    be.rc
-    bereditor.icns
-    BerEditor.pro
+    bs.rc
+    BERStudio_64.icns
+    BERStudio.pro
     ../LICENSE
     key_pair_man_dlg.h key_pair_man_dlg.cpp key_pair_man_dlg.ui
     gen_key_pair_dlg.h gen_key_pair_dlg.cpp gen_key_pair_dlg.ui
@@ -300,11 +300,11 @@ elseif(APPLE)
 
     # And the following tells CMake where to find and install the file itself.
 
-    set_source_files_properties(bereditor.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+    set_source_files_properties(BERStudio_64.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
 
     set_target_properties( ${PROJECT_NAME} PROPERTIES
         MACOSX_BUNDLE true
-        MACOSX_BUNDLE_ICON_FILE bereditor.icns
+        MACOSX_BUNDLE_ICON_FILE BERStudio_64.icns
         MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/Info.plist )
 
     include_directories( ../../PKILib
@@ -368,22 +368,22 @@ elseif(LINUX)
 endif()
 
 target_compile_definitions( ${PROJECT_NAME} PRIVATE
-    BER_EDITOR_VERSION=${PROJECT_VERSION}
+    BER_STUDIO_VERSION=${PROJECT_VERSION}
     QT_DEPRECATED_WARNINGS
 )
 
 #qt_create_translation(${PROJECT_NAME}
 #    TS_FILES
-#        i18n/bereditor_ko_KR.ts
-#        i18n/bereditor_ja_JP.ts
+#        i18n/berstudio_ko_KR.ts
+#        i18n/berstudio_ja_JP.ts
 #    RESOURCE_PREFIX "/i18n"      # .qm 파일을 리소스 :/i18n/ 에 넣음
 #)
 
 
 find_package(Qt${QT_VERSION_MAJOR} COMPONENTS Widgets LinguistTools REQUIRED)
-set(TS_FILES bereditor_ko_KR.ts)
+set(TS_FILES berstudio_ko_KR.ts)
 #qt_create_translation(QM_FILES ${CMAKE_SOURCE_DIR} ${TS_FILES})
-qt5_add_translation( ${PROJECT_NAME} TS_FILES bereditor_ko_KR.ts )
+qt5_add_translation( ${PROJECT_NAME} TS_FILES berstudio_ko_KR.ts )
 
 if(WIN32)
     install( TARGETS ${PROJECT_NAME} RUNTIME DESTINATION bin )

@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>612</width>
-    <height>532</height>
+    <height>536</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -542,7 +542,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
+        <iconset resource="berstudio.qrc">
          <normaloff>:/images/data_trans.png</normaloff>:/images/data_trans.png</iconset>
        </property>
        <property name="flat">
@@ -598,7 +598,7 @@
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="bereditor.qrc"/>
+  <include location="berstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

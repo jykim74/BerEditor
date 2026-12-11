@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>518</width>
-    <height>606</height>
+    <width>524</width>
+    <height>766</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -35,7 +35,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
+        <iconset resource="berstudio.qrc">
          <normaloff>:/images/est.png</normaloff>:/images/est.png</iconset>
        </property>
        <property name="flat">
@@ -116,7 +116,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
+        <iconset resource="berstudio.qrc">
          <normaloff>:/images/ca.png</normaloff>:/images/ca.png</iconset>
        </property>
        <property name="flat">
@@ -748,7 +748,7 @@
   </layout>
  </widget>
  <resources>
-  <include location="bereditor.qrc"/>
+  <include location="berstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

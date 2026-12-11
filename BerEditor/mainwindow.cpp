@@ -923,7 +923,7 @@ void MainWindow::createFileActions()
     fileMenu->addSeparator();
 
     quit_act_ = new QAction( tr("&Quit"), this );
-    quit_act_->setStatusTip( tr( "Quit BerEditor" ));
+    quit_act_->setStatusTip( tr( "Quit BERStudio" ));
     quit_act_->setShortcut(QKeySequence::Quit);
     connect( quit_act_, &QAction::triggered, this, &MainWindow::quit);
     fileMenu->addAction(quit_act_);
@@ -1507,21 +1507,21 @@ void MainWindow::createHelpActions()
     helpMenu->addAction( content_act_ );
     if( isView( ACT_HELP_CONTENT ) ) help_tool_->addAction( content_act_ );
 
-    const QIcon lcnIcon = QIcon::fromTheme("bereditor-license", QIcon(":/images/license.png"));
+    const QIcon lcnIcon = QIcon::fromTheme("berstudio-license", QIcon(":/images/license.png"));
     lcn_act_ = new QAction( lcnIcon, tr("License Information"), this);
     connect( lcn_act_, &QAction::triggered, this, &MainWindow::licenseInfo);
     helpMenu->addAction( lcn_act_ );
     lcn_act_->setStatusTip(tr("License Information and Registration"));
     if( isView( ACT_HELP_LICENSE_INFO ) ) help_tool_->addAction( lcn_act_ );
 
-    const QIcon manIcon = QIcon::fromTheme("bereditor_manual", QIcon(":/images/manual.png"));
+    const QIcon manIcon = QIcon::fromTheme("berstudio_manual", QIcon(":/images/manual.png"));
     man_act_ = new QAction( manIcon, tr("Manual"), this);
     connect( man_act_, &QAction::triggered, this, &MainWindow::openManual);
     helpMenu->addAction( man_act_ );
-    man_act_->setStatusTip(tr("BerEditor manual"));
+    man_act_->setStatusTip(tr("BERStudio manual"));
     if( isView( ACT_HELP_MANUAL ) ) help_tool_->addAction( man_act_ );
 
-    const QIcon aboutIcon = QIcon::fromTheme("berview-icon", QIcon(":/images/bereditor.png"));
+    const QIcon aboutIcon = QIcon::fromTheme("berview-icon", QIcon(":/images/logo/BERStudio_64.png"));
 
     bug_issue_act_ = new QAction( aboutIcon, tr("Bug or Issue Report"), this);
     connect( bug_issue_act_, &QAction::triggered, this, &MainWindow::bugIssueReport);
@@ -1535,10 +1535,10 @@ void MainWindow::createHelpActions()
     qna_act_->setStatusTip(tr("Question and Answer"));
     if( isView( ACT_HELP_QNA ) ) help_tool_->addAction( qna_act_ );
 
-    about_act_ = new QAction( aboutIcon, tr("&About BerEditor"), this );
+    about_act_ = new QAction( aboutIcon, tr("&About BERStudio"), this );
     connect( about_act_, &QAction::triggered, this, &MainWindow::about );
     about_act_->setShortcut( QKeySequence(Qt::Key_F1));
-    about_act_->setStatusTip(tr("About BerEditor"));
+    about_act_->setStatusTip(tr("About BERStudio"));
     helpMenu->addAction( about_act_ );
     if( isView( ACT_HELP_ABOUT ) ) help_tool_->addAction( about_act_ );
 
@@ -4292,19 +4292,19 @@ void MainWindow::licenseInfo()
 
 void MainWindow::bugIssueReport()
 {
-    QString link = "https://github.com/jykim74/BerEditor/issues/new";
+    QString link = "https://github.com/jykim74/BERStudio/issues/new";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::qnaDiscussion()
 {
-    QString link = "https://github.com/jykim74/BerEditor/discussions";
+    QString link = "https://github.com/jykim74/BERStudio/discussions";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::openManual()
 {
-    QString link = "https://jykim74.github.io/bereditor_manual";
+    QString link = "https://jykim74.github.io/berstudio_man";
     QDesktopServices::openUrl(QUrl(link));
 }
 

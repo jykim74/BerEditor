@@ -2,9 +2,9 @@
 <Wix xmlns='http://schemas.microsoft.com/wix/2006/wi'>
 	<?include Includes.wxi?>
 	<Product Id="$(var.ProductGuid)"
-			Name='!(loc.AppName) $(var.CurrentBerEditorVersion)'
+			Name='!(loc.AppName) $(var.CurrentBERStudioVersion)'
 			Language='1033'
-			Version='$(var.CurrentBerEditorVersion)'
+			Version='$(var.CurrentBERStudioVersion)'
 			Manufacturer='!(loc.Manufacturer)'
 			UpgradeCode="$(var.CurrentUpdateGuid)" >
 
@@ -17,33 +17,33 @@
 				Compressed='yes' />
 
 		<!-- http://wixtoolset.org/documentation/manual/v3/howtos/ui_and_localization/configure_arp_appearance.html -->
-		<Icon Id="icon.ico" SourceFile="bereditor.ico"/>
+		<Icon Id="icon.ico" SourceFile="berstudio.ico"/>
 		<Property Id="ARPPRODUCTICON" Value="icon.ico" />
 
 		<!-- Don't allow downgrade. -->
 		<MajorUpgrade DowngradeErrorMessage='!(loc.DowngradeErrorMessage)' />
 
-		<Property Id="SUPPRESS_LAUNCH_BEREDITOR_AFTER_INSTALL_FINISH">
-			<RegistrySearch Id="SuppressLaunchBerEditorHKCU"
+		<Property Id="SUPPRESS_LAUNCH_BERSTUDIO_AFTER_INSTALL_FINISH">
+			<RegistrySearch Id="SuppressLaunchBERStudioHKCU"
 							Root="HKCU"
 							Key="SOFTWARE\[Manufacturer]\!(loc.AppName)"
 							Name="PreconfigureSuppressLaunchAfterInstall"
 							Type="raw" />
 
-			<RegistrySearch Id="SuppressLaunchBerEditorHKLM"
+			<RegistrySearch Id="SuppressLaunchBERStudioHKLM"
 							Root="HKLM"
 							Key="SOFTWARE\[Manufacturer]\!(loc.AppName)"
 							Name="PreconfigureSuppressLaunchAfterInstall"
 							Type="raw" />
 		</Property>
 
-		<Media Id='1' Cabinet='bereditor.cab' EmbedCab='yes' />
+		<Media Id='1' Cabinet='berstudio.cab' EmbedCab='yes' />
 	
 		<Directory Id='TARGETDIR' Name='SourceDir'>
 			<Directory Id='DesktopFolder' Name="DesktopFolder" />
 
 			<Directory Id="ProgramMenuFolder">
-				<Directory Id="BerEditorStartMenuFolder" Name='!(loc.AppName)' />
+				<Directory Id="BERStudioStartMenuFolder" Name='!(loc.AppName)' />
 				</Directory>
 
 			<Directory Id='ProgramFiles64Folder' Name='PFiles'>
@@ -54,12 +54,12 @@
               			</RegistryKey>
 
 						<!--
-              			<File Id="bereditor.ico" Name="bereditor.ico" Source="bereditor.ico" />
+              			<File Id="berstudio.ico" Name="berstudio.ico" Source="berstudio.ico" />
 						-->
 
-              			<!-- bereditor shortcut on desktop -->
+              			<!-- berstudio shortcut on desktop -->
               			<Shortcut Id="ApplicationDesktopShortCut" Directory="DesktopFolder"
-                        	Name='!(loc.AppName)' Target="[#bereditor.exe]"
+                        	Name='!(loc.AppName)' Target="[#berstudio.exe]"
                         	Hotkey="0" IconIndex="0" Show="normal"
                         	WorkingDirectory="bin_Dir" />
             		</Component>
@@ -67,38 +67,38 @@
 			</Directory>
 		</Directory>
 
-		<Property Id="BEREDITOR_AUTO_START">1</Property>
+		<Property Id="BERSTUDIO_AUTO_START">1</Property>
 
 		<!-- Auto-start via Registry -->
 		<DirectoryRef Id="INSTALLDIR">
 			<!--
-			<Component Id="BerEditorAutoStart" Guid="$(var.GuidOfAutoStartComponent)">
+			<Component Id="BERStudioAutoStart" Guid="$(var.GuidOfAutoStartComponent)">
 				<RegistryKey Root="HKCU"
 							Key="Software\Microsoft\Windows\CurrentVersion\Run"
 							Action="create">
-					<RegistryValue Name='!(loc.AppName)' Value="[#bereditor.exe]" Type="string" KeyPath="yes" />
+					<RegistryValue Name='!(loc.AppName)' Value="[#berstudio.exe]" Type="string" KeyPath="yes" />
 				</RegistryKey>
 
-				<Condition>BEREDITOR_AUTO_START</Condition>
+				<Condition>BERSTUDIO_AUTO_START</Condition>
 			</Component>
 			-->
 		</DirectoryRef>
 
-		<DirectoryRef Id="BerEditorStartMenuFolder">
-			<Component Id="BerEditor_StartMenuShortCut" Guid="$(var.GuidOfStartMenuShortCutComponent)" >
-				<RemoveFolder Id="BerEditorStartMenuFolder" On="uninstall" />
+		<DirectoryRef Id="BERStudioStartMenuFolder">
+			<Component Id="BERStudio_StartMenuShortCut" Guid="$(var.GuidOfStartMenuShortCutComponent)" >
+				<RemoveFolder Id="BERStudioStartMenuFolder" On="uninstall" />
 				<RegistryValue Root="HKCU" Key="Software\[Manufacturer]\[ProductName]"
 						Name="Installed" Type="integer" Value="1" KeyPath='yes' />
 
-				<!-- shortcut to 'start bereditor' -->
-				<Shortcut Id="ApplicationStartMenuShortCut" Directory="BerEditorStartMenuFolder"
-							Name="!(loc.AppName)" Target="[#bereditor.exe]"
+				<!-- shortcut to 'start berstudio' -->
+				<Shortcut Id="ApplicationStartMenuShortCut" Directory="BERStudioStartMenuFolder"
+							Name="!(loc.AppName)" Target="[#berstudio.exe]"
 							Hotkey="0" IconIndex="0" Show="normal"
 							WorkingDirectory="bin" />
 				<!-- shortcut to 'Uninstall' -->
-				<Shortcut Id="UninstallProduct" Name="!(loc.UninstallBerEditor)"
+				<Shortcut Id="UninstallProduct" Name="!(loc.UninstallBERStudio)"
 							Target="[SystemFolder]msiexec.exe" IconIndex="0"
-							Arguments="/x [ProductCode]" Description="!(loc.UninstallBerEditor)" />
+							Arguments="/x [ProductCode]" Description="!(loc.UninstallBERStudio)" />
 			</Component>
 		</DirectoryRef>
 
@@ -110,10 +110,10 @@
 		</UI>
 
 		<Feature Id='Main' Level='1'>
-			<ComponentRef Id='BerEditor_StartMenuShortCut' />
+			<ComponentRef Id='BERStudio_StartMenuShortCut' />
 			<ComponentRef Id='ApplicationDesktopShortcut' />
 			<!--
-			<ComponentRef Id='BerEditorAutoStart' />
+			<ComponentRef Id='BERStudioAutoStart' />
 			-->
 			<!-- defined in fragment.wxs -->
 			<ComponentGroupRef Id='group_bin' />
@@ -122,8 +122,8 @@
 		<!--
 		<Property Id="CHECKBOX_DEL_BERVIEWER_DATA" Secure="yes" />
 		-->
-		<WixVariable Id="WixUIBannerBmp" Value="bereditor-top-banner.bmp" />
-		<WixVariable Id="WixUIDialogBmp" Value="bereditor-background.bmp" />
+		<WixVariable Id="WixUIBannerBmp" Value="berstudio-top-banner.bmp" />
+		<WixVariable Id="WixUIDialogBmp" Value="berstudio-background.bmp" />
 
 	</Product>
 </Wix>

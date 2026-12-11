@@ -113,7 +113,7 @@ void BerApplet::start()
     }
     else
     {
-        info( "The BerEditor is not licensed" );
+        info( QString( "The %1 is not licensed" ).arg(getBrand()) );
         time_t tLastTime = berApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -134,9 +134,9 @@ void BerApplet::start()
         }
     }
 
-    QString strVersion = STRINGIZE(BER_EDITOR_VERSION);
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
     logLine();
-    log( QString( "== Start BerEditor Version: %1" ).arg( strVersion ));
+    log( QString( "== Start %1 Version: %2" ).arg(getBrand()).arg( strVersion ));
     logLine();
 }
 
@@ -238,7 +238,7 @@ int BerApplet::checkLicense()
         }
     }
 
-    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_BEREDITOR, strSID.toStdString().c_str(), now_t );
+    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_BER_STUDIO, strSID.toStdString().c_str(), now_t );
     if( ret == JSR_VALID )
     {
         is_license_ = true;
@@ -257,7 +257,7 @@ end :
 
 QString BerApplet::getBrand()
 {
-    return QString::fromUtf8( "BerEditor" );
+    return QString::fromUtf8( JS_APP_NAME_BER_STUDIO );
 }
 
 void BerApplet::warningBox(const QString& msg, QWidget *parent)

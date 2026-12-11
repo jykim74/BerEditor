@@ -3,25 +3,25 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleExecutable</key>
-        <string>BerEditor</string>
+        <string>BERStudio</string>
 	<key>CFBundleGetInfoString</key>
-	<string>BerEditor Application</string>
+        <string>BERStudio Application</string>
 	<key>CFBundleIconFile</key>
-	<string>bereditor</string>
+        <string>BERStudio_64</string>
 	<key>CFBundleIdentifier</key>
-        <string>io.github.jykim74.BerEditor</string>
+        <string>io.github.jykim74.BERStudio</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleName</key>
-	<string>BerEditor</string>
+        <string>BERStudio</string>
 	<key>CFBundleShortVersionString</key>
-	<string>3.0.2</string>
+        <string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>3.0.2</string>
+        <string>1.0.0</string>
 	<key>CFBundleSignature</key>
         <string>hbwr</string>
         <key>SUFeedURL</key>
-        <string>https://jykim74.github.io/appcast/bereditor_appcast_mac.xml</string>
+        <string>https://jykim74.github.io/appcast/berstudio_appcast_mac.xml</string>
         <key>SUPublicEDKey</key>
         <string>SlJc/+T+jL7Mrp4PDlfttKS7irAwbwHN4u6vXB3SBvQ=</string>
 </dict>

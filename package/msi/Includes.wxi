@@ -1,47 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Include Id="BerEditorInclude">
-  <?define CurrentBerEditorVersion="3.0.2" ?>
+<Include Id="BERStudioInclude">
+  <?define CurrentBERStudioVersion="1.0.0" ?>
 
-  <!-- BerEditor Product Guid  -->
-  <?define ProductGuid="41cfd4da-2028-41ac-91df-271ec62d4d2a" ?> <!-- Version 3.0.0 -->
-  <!-- ?define ProductGuid="6b76d76b-af83-48e4-b2b1-438de9f71753" ? --> <!-- Version 3.0.0 -->
-  <!-- ?define ProductGuid="00a6fea8-fc34-43d1-a9ac-2876b1622fc8" ? --> <!-- Version 2.9.8 -->
-  <!-- ?define ProductGuid="f8224bce-0995-41f6-858b-324422b2fb9e" ? --> <!-- Version 2.9.6 -->
-  <!-- ?define ProductGuid="630b1a96-0247-4b1a-b3e0-c05cb651c0c3" ? --> <!-- Version 2.9.4 -->
-  <!-- ?define ProductGuid="684f8f1a-3e3b-45dd-81d6-f2b2bc125242" ? --> <!-- Version 2.9.2 -->
-  <!-- ?define ProductGuid="fdb7baa1-9a60-40f0-9361-f3920f8cb231" ? --> <!-- Version 2.9.0 -->
-  <!-- ?define ProductGuid="eb6100ce-ebc0-4de2-817c-5c9e985fab59" ? --> <!-- Version 2.8.7 -->
-  <!-- ?define ProductGuid="549fc538-e9ee-4e18-b3d2-2ca8e6cd98db" ? --> <!-- Version 2.8.6 -->
-  <!-- ?define ProductGuid="84022636-19ac-4e19-a0f2-375af4364c88" ? --> <!-- Version 2.8.4 -->
-  <!-- ?define ProductGuid="652e0b7e-d8ca-4278-aab3-2e806c119f5d" ? --> <!-- Version 2.8.2 -->
-  <!-- ?define ProductGuid="f0d19510-d46e-46ef-a26d-2a4d0e1d4e45" ? --> <!-- Version 2.8.0 -->
-  <!-- ?define ProductGuid="b4215094-12f4-4039-856e-bcc8358e4b8d" ? --> <!-- Version 2.7.8 -->
-  <!-- ?define ProductGuid="106808a7-2b6b-4c24-8bf7-110d63b7ef05" ? --> <!-- Version 2.7.6 -->
-  <!-- ?define ProductGuid="4689f9dc-5422-484b-a14a-7598c3906f81" ? --> <!-- Version 2.7.4 -->
-  <!-- ?define ProductGuid="447e99f2-f470-41c0-8a4d-865acfa0cbee" ? --> <!-- Version 2.7.2 -->
-  <!-- ?define ProductGuid="efda12ca-6423-4ae9-bfc4-b627b5bbf50d" ? --> <!-- Version 2.7.0 -->
-  <!-- ?define ProductGuid="edc49edd-3141-4825-826d-9b83df317fad" ? --> <!-- Version 2.6.8 -->
-  <!-- ?define ProductGuid="6bcbe6b2-82d0-4e8c-be91-f51b87c9065e" ? --> <!-- Version 2.6.6 -->
-  <!-- ?define ProductGuid="edc15144-d961-4f11-a540-430ff6013d2e" ? --> <!-- Version 2.6.4 -->
-  <!-- ?define ProductGuid="f3e25429-c0a2-45bb-b253-df5bd8fe255b" ? --> <!-- Version 2.6.2 -->
-  <!-- ?define ProductGuid="e49a8d6c-c636-44bb-8e80-94bc0a371438" ? --> <!-- Version 2.6.0 -->
-  <!-- ?define ProductGuid="3904b0f8-4e67-4937-a977-dd656b14aed3" ? --> <!-- Version 2.5.8 -->
-  <!-- ?define ProductGuid="dcd0f1b8-c50a-45f8-aee7-bffea2c4c312" ? --> <!-- Version 2.5.6 -->
-  <!-- ?define ProductGuid="ab04bfa7-8926-4b6f-821e-fa36b2758466" ? --> <!-- Version 2.5.4 -->
-  <!-- ?define ProductGuid="c04ae5bd-aa9d-4e0f-85d6-ded75ff732ab" ? --> <!-- Version 2.5.2 -->
-  <!-- ?define ProductGuid="f8caf234-fb8d-41aa-af08-6df285cf0b3a" ? --> <!-- Version 2.5.0 -->
-  <!-- ?define ProductGuid="3d37fa25-5af9-4b5e-b2a1-879720f73900" ? --> <!-- Version 2.4.4 -->
-  <!-- ?define ProductGuid="4a014996-2dac-4223-8007-6d951666f3cf" ? --> <!-- Version 2.4.3 -->
-  <!-- ?define ProductGuid="db1d86f8-2517-4760-abeb-be833c1d58bd" ? --> <!-- Version 2.4.2 -->
-  <!-- ?define ProductGuid="b3f05422-e3e2-48e6-b443-610759aecd9e" ? --> <!-- Version 2.4.0 -->
-  <!-- ?define ProductGuid="7725e54e-1cdf-4dff-8c0e-1ce382f7ac54" ? --> <!-- Version 2.3.8 -->
-  <!-- ?define ProductGuid="8db49a6b-72f0-41e7-a33d-0e9007b911a6" ? --> <!-- Version 2.3.6 -->
-  <!-- ?define ProductGuid="f55db611-0f6c-48bb-907e-429ad8d16931" ? --> <!-- Version 2.3.4 -->
-  <!-- ?define ProductGuid="7c3723b9-0cb6-4b47-b0b7-67b15097e92b" ? --> <!-- Version 2.3.2 -->
-  <!-- ?define ProductGuid="bad238a9-caf1-4a38-aeb1-fb9e3cfc4014" ? --> <!-- Version 2.3.0 -->
+  <!-- BERStudio Product Guid  -->
+  <?define ProductGuid="7ADF3B98-B0D5-4E21-8D99-BBB2427EE712" ?> <!-- Version 1.0.0 -->
 
-  <?define CurrentUpdateGuid="7c9bf1b0-53ff-4945-a480-5e5d82c24cea" ?>
-  <?define GuidOfCustomComponent="7c9bf1b0-53ff-4945-a480-5e5d82c24ce1" ?>
-  <?define GuidOfAutoStartComponent="7c9bf1b0-53ff-4945-a480-5e5d82c24ce2" ?>
-  <?define GuidOfStartMenuShortCutComponent="7c9bf1b0-53ff-4945-a480-5e5d82c24ce3" ?>
+  <?define CurrentUpdateGuid="84FCB273-3710-4776-B58F-27661B54A2FF" ?>
+  <?define GuidOfCustomComponent="84FCB273-3710-4776-B58F-27661B54A2FF" ?>
+  <?define GuidOfAutoStartComponent="84FCB273-3710-4776-B58F-27661B54A2FF" ?>
+  <?define GuidOfStartMenuShortCutComponent="84FCB273-3710-4776-B58F-27661B54A2FF" ?>
 </Include>

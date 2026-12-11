@@ -3,7 +3,7 @@ All rights reserved.
 
 1. Scope
 
-This license applies to the BerEditor source code and other materials owned
+This license applies to the BERStudio source code and other materials owned
 by the copyright holder and provided under this license (the "Software").
 Third-party components and materials are excluded and remain subject to
 their respective licenses, as described in Section 5.
@@ -22,7 +22,7 @@ source, modify it, create derivative works, incorporate it into another
 product, or distribute it, except as expressly permitted by Section 5 or
 by separate written permission from the copyright holder.
 
-Use of official BerEditor binaries is governed by the terms supplied with
+Use of official BERStudio binaries is governed by the terms supplied with
 those binaries and any applicable activation agreement. Access to source
 code does not grant an activation key, subscription, or entitlement to
 restricted features.
@@ -37,7 +37,7 @@ permission from the copyright holder, you must not:
     from the source code, whether for payment or free of charge;
 (b) remove, disable, bypass, circumvent, or alter any license validation,
     activation, subscription, expiration, feature restriction, file-size
-    limit, or other access control in BerEditor;
+    limit, or other access control in BERStudio;
 (c) generate, forge, share without authorization, or use unauthorized
     activation keys, license files, credentials, patches, or tools to
     enable restricted features;
@@ -45,7 +45,7 @@ permission from the copyright holder, you must not:
     to features without the authorization required by the copyright holder;
 (e) remove or misrepresent copyright, license, attribution, or ownership
     notices; or
-(f) use the BerEditor name, logos, or the names of the copyright holder or
+(f) use the BERStudio name, logos, or the names of the copyright holder or
     contributors to imply endorsement without prior written permission.
 
 4. Ownership and Separate Permission
@@ -60,7 +60,7 @@ jykim74@gmail.com
 
 5. Third-Party Components and Mandatory Rights
 
-BerEditor uses or includes third-party components, which may include
+BERStudio uses or includes third-party components, which may include
 OpenSSL, Qt, OpenLDAP, libltdl, Sparkle, WinSparkle, jsmn, sscep, OpenKMIP,
 XMLSec, libxml2, libxslt, QPDF, and dumpasn1, depending on the build and
 platform. This list is informational and may not be exhaustive.

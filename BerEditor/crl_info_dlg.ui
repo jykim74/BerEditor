@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>530</width>
-    <height>404</height>
+    <height>449</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -44,7 +44,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
+        <iconset resource="berstudio.qrc">
          <normaloff>:/images/crl.png</normaloff>:/images/crl.png</iconset>
        </property>
        <property name="flat">
@@ -306,7 +306,7 @@
   <tabstop>mCRLDetailText</tabstop>
  </tabstops>
  <resources>
-  <include location="bereditor.qrc"/>
+  <include location="berstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

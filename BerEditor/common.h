@@ -344,7 +344,7 @@ static QStringList kPBEList = {
 };
 
 static int kIterCnt = 1024;
-static QString kSalt = "BerEditor";
+static QString kSalt = "BERStudio";
 
 static const QString kSettingBer = "SettingBer";
 

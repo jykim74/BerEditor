@@ -38,7 +38,7 @@ BerTreeView::BerTreeView( QWidget *parent )
 
     connect( this, SIGNAL(customContextMenuRequested(QPoint)), this, SLOT(ShowContextMenu(QPoint)));
 
-    QFile qss(":/bereditor.qss");
+    QFile qss(":/berstudio.qss");
     qss.open( QFile::ReadOnly );
     setStyleSheet(qss.readAll());
     qss.close();

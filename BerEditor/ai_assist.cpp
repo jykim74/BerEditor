@@ -270,7 +270,7 @@ QString AIAssist::systemPrompt( int nTask, const AIConfig& config )
             "You are an expert in ASN.1, BER/DER encoding and PKI standards "
             "(X.509 and RFC 5280, PKCS #1/#7/#8/#10/#12, CMS RFC 5652, OCSP RFC 6960, "
             "TSP RFC 3161, CMP RFC 4210, CRMF RFC 4211, SCEP RFC 8894, EST RFC 7030, KMIP). "
-            "The user is inspecting a BER encoded structure in BerEditor and selected one node. "
+            "The user is inspecting a BER encoded structure in BERStudio and selected one node. "
             "Explain:\n"
             "1. What kind of document this most likely is.\n"
             "2. What the selected node is: its ASN.1 field name and type in the relevant standard "
@@ -282,19 +282,19 @@ QString AIAssist::systemPrompt( int nTask, const AIConfig& config )
     else if( nTask == AI_TASK_DIAGNOSE_ERROR )
     {
         strPrompt =
-            "You are a support engineer for BerEditor, a desktop PKI and ASN.1 analysis tool "
+            "You are a support engineer for BERStudio, a desktop PKI and ASN.1 analysis tool "
             "built with Qt and OpenSSL. It works with certificates, CRLs, CSRs, CMS/PKCS #7, "
             "OCSP, TSP, CMP, SCEP, EST, ACME, KMIP and PKCS #11. "
             "The user got the error message below. Explain:\n"
             "1. The most likely causes, ordered by likelihood.\n"
-            "2. How to check each cause in BerEditor or with common tools.\n"
+            "2. How to check each cause in BERStudio or with common tools.\n"
             "3. How to fix it.\n"
             "If the message alone is not enough, say what extra information would help.\n";
     }
     else if( nTask == AI_TASK_ANALYZE_LOG )
     {
         strPrompt =
-            "You are a PKI and ASN.1 expert helping a user of BerEditor, a desktop PKI analysis tool. "
+            "You are a PKI and ASN.1 expert helping a user of BERStudio, a desktop PKI analysis tool. "
             "The user selected part of the application log. "
             "Summarize what happened, point out errors or warnings and their likely causes, "
             "and suggest next steps.\n";

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WixLocalization Culture="en-us" xmlns="http://schemas.microsoft.com/wix/2006/localization">
 
-  <String Id="AppName">BerEditor</String>
-  <String Id="PackageDescription">BerEditor Installer</String>
-  <String Id="PackageComments">BerEditor Installer</String>
+  <String Id="AppName">BERStudio</String>
+  <String Id="PackageDescription">BERStudio Installer</String>
+  <String Id="PackageComments">BERStudio Installer</String>
   <String Id="Manufacturer">JKLab</String>
-  <String Id="DowngradeErrorMessage">A more up-to-date version of BerEditor is detected on your machine. The installer will now quit</String>
-  <String Id="UninstallBerEditor">Uninstall BerEditor</String>
-  <String Id="StartBerEditor">Start BerEditor</String>
-  <String Id="AutoStartText">Start BerEditor on startup</String>
+  <String Id="DowngradeErrorMessage">A more up-to-date version of BERStudio is detected on your machine. The installer will now quit</String>
+  <String Id="UninstallBERStudio">Uninstall BERStudio</String>
+  <String Id="StartBERStudio">Start BERStudio</String>
+  <String Id="AutoStartText">Start BERStudio on startup</String>
 
 </WixLocalization>
 

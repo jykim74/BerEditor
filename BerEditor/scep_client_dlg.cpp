@@ -667,6 +667,8 @@ void SCEPClientDlg::clickMakeIssue()
     QString strTransID = mTransIDText->text();
     QString strLink;
 
+    int nKeyType = -1;
+
     if( strURL.length() < 1 )
     {
         berApplet->warningBox( tr( "Enter SCEP URL"), this );
@@ -697,6 +699,13 @@ void SCEPClientDlg::clickMakeIssue()
     if( ret != 0 )
     {
         berApplet->warningBox( tr( "failed to get CA certificate" ), this );
+        goto end;
+    }
+
+    nKeyType = JS_PKI_getCertKeyType( &binCA );
+    if( nKeyType != JS_PKI_KEY_TYPE_RSA )
+    {
+        berApplet->warningBox( tr( "Only RSA CA certificates are supported." ), this );
         goto end;
     }
 
@@ -739,7 +748,7 @@ void SCEPClientDlg::clickMakeIssue()
     }
     else
     {
-        berApplet->warnLog( tr( "failed to make request: %1").arg(ret), this );
+        berApplet->warnLog( tr( "failed to make request: %1").arg(JERR(ret)), this );
     }
 
     strLink = strURL;
@@ -829,6 +838,8 @@ void SCEPClientDlg::clickMakeUpdate()
     QString strURL = mURLCombo->currentText();
     QString strLink;
 
+    int nKeyType = -1;
+
     if( strURL.length() < 1 )
     {
         berApplet->warningBox( tr( "Enter SCEP URL"), this );
@@ -861,6 +872,13 @@ void SCEPClientDlg::clickMakeUpdate()
     if( ret != 0 )
     {
         berApplet->warningBox( tr( "failed to get CA certificate" ), this );
+        goto end;
+    }
+
+    nKeyType = JS_PKI_getCertKeyType( &binCA );
+    if( nKeyType != JS_PKI_KEY_TYPE_RSA )
+    {
+        berApplet->warningBox( tr( "Only RSA CA certificates are supported." ), this );
         goto end;
     }
 

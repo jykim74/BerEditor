@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>427</width>
-    <height>390</height>
+    <width>473</width>
+    <height>501</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,7 +34,7 @@
         </font>
        </property>
        <property name="text">
-        <string>BerEditor License Information</string>
+        <string>BERStudio License Information</string>
        </property>
       </widget>
      </item>
@@ -56,7 +56,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
+        <iconset resource="berstudio.qrc">
          <normaloff>:/images/license.png</normaloff>:/images/license.png</iconset>
        </property>
        <property name="flat">
@@ -310,8 +310,8 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="bereditor.qrc">
-             <normaloff>:/images/bereditor.png</normaloff>:/images/bereditor.png</iconset>
+            <iconset resource="berstudio.qrc">
+             <normaloff>:/images/logo/BERStudio_128.png</normaloff>:/images/logo/BERStudio_128.png</iconset>
            </property>
            <property name="iconSize">
             <size>
@@ -517,7 +517,7 @@
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="bereditor.qrc"/>
+  <include location="berstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

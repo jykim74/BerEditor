@@ -25,8 +25,8 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="bereditor.qrc">
-         <normaloff>:/images/bereditor.png</normaloff>:/images/bereditor.png</iconset>
+        <iconset resource="berstudio.qrc">
+         <normaloff>:/images/logo/BERStudio_128.ico</normaloff>:/images/logo/BERStudio_128.ico</iconset>
        </property>
        <property name="iconSize">
         <size>
@@ -220,7 +220,7 @@
   <tabstop>mOKBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="bereditor.qrc"/>
+  <include location="berstudio.qrc"/>
  </resources>
  <connections/>
 </ui>

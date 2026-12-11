@@ -22,9 +22,9 @@ AboutDlg::AboutDlg(QWidget *parent) :
     initialize();
 
     if( berApplet->isLicense() )
-        version_label_ = tr( "%1 [Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_EDITOR_VERSION));
+        version_label_ = tr( "%1 [Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_STUDIO_VERSION));
     else
-        version_label_ = tr( "%1 [Unlicensed Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_EDITOR_VERSION));
+        version_label_ = tr( "%1 [Unlicensed Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_STUDIO_VERSION));
 
     mVersionLabel->setText( version_label_ );
 

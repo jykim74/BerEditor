@@ -11,9 +11,9 @@ greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 requires(qtConfig(filedialog))
 qtHaveModule(printsupport): QT += printsupport
 
-TARGET = BerEditor
+TARGET = BERStudio
 TEMPLATE = app
-PROJECT_VERSION = "3.0.2"
+PROJECT_VERSION = "1.0.0"
 
 QMAKE_CXXFLAGS += -std=c++17
 
@@ -22,7 +22,7 @@ QMAKE_CXXFLAGS += -std=c++17
 # depend on your compiler). Please consult the documentation of the
 # deprecated API in order to know how to port your code away from it.
 DEFINES += QT_DEPRECATED_WARNINGS
-DEFINES += BER_EDITOR_VERSION=$$PROJECT_VERSION
+DEFINES += BER_STUDIO_VERSION=$$PROJECT_VERSION
 #DEFINES += _AUTO_UPDATE
 DEFINES += USE_OCSP
 DEFINES += _USE_LCN_SRV
@@ -264,7 +264,7 @@ mac {
 
     QMAKE_INFO_PLIST = info.plist
 
-    ICON = bereditor.icns
+    ICON = BERStudio_64.icns
     QMAKE_LFLAGS += -Wl,-rpath,@loader_path/../Frameworks
     HEADERS += mac_sparkle_support.h
     OBJECTIVE_SOURCES += mac_sparkle_support.mm
@@ -279,12 +279,12 @@ mac {
 
     INCLUDEPATH += "/usr/local/include"
     CONFIG( debug, debug | release ) {
-        message( "BerEditor Debug" );
+        message( "BERStudio Debug" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Debug" -lPKILib
         LIBS += -L"../../lib/mac/debug/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/debug/$$OPENSSL/include"
     } else {
-        message( "BerEditor Release" );
+        message( "BERStudio Release" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Release" -lPKILib
         LIBS += -L"../../lib/mac/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/$$OPENSSL/include"
@@ -309,7 +309,7 @@ linux {
 
 win32 {
     DEFINES += _AUTO_UPDATE
-    RC_ICONS = bereditor.ico
+    RC_ICONS = BERStudio_64.ico
 
     message( "64bit" );
     INCLUDEPATH += "../../lib/win64/winsparkle/include"
@@ -414,13 +414,13 @@ FORMS += \
         make_dn_dlg.ui
 
 RESOURCES += \
-    bereditor.qrc
+    berstudio.qrc
 
-TRANSLATIONS += i18n/bereditor_ko_KR.ts
-TRANSLATIONS += i18n/bereditor_ja_JP.ts
-TRANSLATIONS += i18n/bereditor_zh_CN.ts
-TRANSLATIONS += i18n/bereditor_es_ES.ts
-TRANSLATIONS += i18n/bereditor_de_DE.ts
+TRANSLATIONS += i18n/berstudio_ko_KR.ts
+TRANSLATIONS += i18n/berstudio_ja_JP.ts
+TRANSLATIONS += i18n/berstudio_zh_CN.ts
+TRANSLATIONS += i18n/berstudio_es_ES.ts
+TRANSLATIONS += i18n/berstudio_de_DE.ts
 
 
 

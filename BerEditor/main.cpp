@@ -25,7 +25,7 @@ int g_nVerbose = 0;
 
 int main(int argc, char *argv[])
 {
-    Q_INIT_RESOURCE(bereditor);
+    Q_INIT_RESOURCE(berstudio);
 
 
 
@@ -33,9 +33,9 @@ int main(int argc, char *argv[])
 
     QCoreApplication::setOrganizationName( JS_ORG_NAME );
     QCoreApplication::setOrganizationDomain( JS_ORG_DOMAIN );
-    QCoreApplication::setApplicationName( JS_APP_NAME_BEREDITOR );
+    QCoreApplication::setApplicationName( JS_APP_NAME_BER_STUDIO );
 
-    QGuiApplication::setWindowIcon(QIcon(":/images/bereditor.png"));
+    QGuiApplication::setWindowIcon(QIcon(":/images/logo/BERStudio_128.png"));
 
     QCommandLineParser parser;
     parser.setApplicationDescription( QCoreApplication::applicationName());

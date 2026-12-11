@@ -99,7 +99,7 @@ void LCNInfoDlg::initialize()
 
     if( berApplet->isLicense() )
     {
-        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_BEREDITOR, SID_.toStdString().c_str(), time(NULL) );
+        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_BER_STUDIO, SID_.toStdString().c_str(), time(NULL) );
         if( ret == JSR_VALID )
         {
             mCurGroup->setEnabled( true );
@@ -114,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
         
-        mMessageLabel->setText( tr("This BerEditor is licensed version") );
+        mMessageLabel->setText( tr("This %1 is licensed version").arg( berApplet->getBrand() ) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This BerEditor is unlicensed version" );
+        QString strMsg = tr( "This %1 is unlicensed version" ).arg( berApplet->getBrand() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -276,7 +276,7 @@ void LCNInfoDlg::setNotifyTime( time_t time )
 QString LCNInfoDlg::getSysInfo()
 {
     QString strProduct = berApplet->getBrand();
-    QString strVersion = STRINGIZE(BER_EDITOR_VERSION);
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
 
     QSysInfo sysInfo;
     QString strInfo = QString( "%1_%2_%3_%4_%5_%6")
@@ -300,7 +300,7 @@ int LCNInfoDlg::getLCN( const QString& strEmail, const QString& strKey, BIN *pLC
     JCC_NameVal sNameVal;
 
     QString strProduct = berApplet->getBrand();
-    QString strVersion = STRINGIZE(BER_EDITOR_VERSION);
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -371,7 +371,7 @@ int LCNInfoDlg::getFreeLCN( const QString& strEmail, BIN *pLCN, QString& strErro
     JCC_NameVal sNameVal;
 
     QString strProduct = berApplet->getBrand();
-    QString strVersion = STRINGIZE(BER_EDITOR_VERSION);
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -445,7 +445,7 @@ int LCNInfoDlg::updateLCN( const QString strEmail, const QString strKey, BIN *pL
     char *pRsp = NULL;
     JCC_NameVal sNameVal;
     QString strProduct = berApplet->getBrand();
-    QString strVersion = STRINGIZE(BER_EDITOR_VERSION);
+    QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -581,7 +581,7 @@ void LCNInfoDlg::clickGet()
         goto end;
     }
 
-    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_BEREDITOR, SID_.toStdString().c_str(), time(NULL) );
+    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_BER_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
         strErr = tr("The license is not valid:%1").arg(ret);

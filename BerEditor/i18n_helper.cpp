@@ -113,9 +113,9 @@ bool I18NHelper::setLanguage(int langIndex) {
 
     if( lang != "English" )
     {
-        if( !my_translator_->load(locale, ":/i18n/bereditor_"))
+        if( !my_translator_->load(locale, ":/i18n/berstudio_"))
         {
-            my_translator_->load(QString(":/i18n/bereditor_%1.qm").arg(locale.name()));
+            my_translator_->load(QString(":/i18n/berstudio_%1.qm").arg(locale.name()));
         }
     }
 
