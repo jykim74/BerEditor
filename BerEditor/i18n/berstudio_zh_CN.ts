@@ -88,9 +88,8 @@
         <translation>证书 ID</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.ui" line="290"/>
         <source>Nonce automatic change</source>
-        <translation>自动更换 Nonce</translation>
+        <translation type="vanished">自动更换 Nonce</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.ui" line="300"/>
@@ -190,6 +189,11 @@
         <location filename="../acme_client_dlg.ui" line="1023"/>
         <source>View</source>
         <translation>查看</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.ui" line="290"/>
+        <source>Change nonce automatically</source>
+        <translation>自动更改 Nonce</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.ui" line="368"/>
@@ -307,9 +311,8 @@
         <translation>验证成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="931"/>
         <source>Verify fail: %1</source>
-        <translation>验证失败 : %1</translation>
+        <translation type="vanished">验证失败 : %1</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1146"/>
@@ -326,9 +329,8 @@
         <translation type="vanished">向 ACME 服务器发送请求失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1225"/>
         <source>Insert ACME URL</source>
-        <translation>请输入 ACME URL</translation>
+        <translation type="vanished">请输入 ACME URL</translation>
     </message>
     <message>
         <source>Enter a email</source>
@@ -357,9 +359,8 @@
         <translation>创建载荷失败: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2007"/>
         <source>Do you want to save the private key and certificate</source>
-        <translation>是否保存私钥和证书?</translation>
+        <translation type="vanished">是否保存私钥和证书?</translation>
     </message>
     <message>
         <source>failed to save private key and certificate</source>
@@ -516,9 +517,8 @@
         <translation>已添加 %1 命令 [%2]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="667"/>
         <source>Change Cert ID as %1?</source>
-        <translation>是否将证书 ID 更改为 %1?</translation>
+        <translation type="vanished">是否将证书 ID 更改为 %1?</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1168"/>
@@ -552,6 +552,11 @@
         <translation>从响应中获取公钥失败: %1</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="667"/>
+        <source>Change Cert ID to %1?</source>
+        <translation>是否将证书 ID 更改为 %1?</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="792"/>
         <source>%1 Parsing completed</source>
         <translation>%1 解析完成</translation>
@@ -560,6 +565,11 @@
         <location filename="../acme_client_dlg.cpp" line="794"/>
         <source>%1 failed to parse : %2</source>
         <translation>%1 解析失败: %2</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="931"/>
+        <source>Verify failed: %1</source>
+        <translation>验证失败: %1</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="993"/>
@@ -609,6 +619,11 @@
         <translation>向 ACME 服务器发送请求失败: %1</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="1225"/>
+        <source>Enter ACME URL</source>
+        <translation>请输入 ACME URL</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="1269"/>
         <source>Successfully retrieved directory message</source>
         <translation>获取目录消息成功</translation>
@@ -630,14 +645,42 @@
         <translation>仅支持 RSA ECDSA EDDSA 算法 [当前密钥算法: %1]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1444"/>
-        <source>There is no DNS</source>
-        <translation>没有 DNS</translation>
+        <location filename="../acme_client_dlg.cpp" line="1951"/>
+        <source>Change Nonce to %1?</source>
+        <translation>是否将 Nonce 更改为 %1?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="1966"/>
+        <source>Change KID to %1?</source>
+        <translation>是否将 KID 更改为 %1?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2007"/>
+        <source>Do you want to save the private key and certificate?</source>
+        <translation>是否保存私钥和证书?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2027"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>私钥和证书已成功保存</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2066"/>
+        <source>Click Directory first</source>
+        <translation>请先点击 Directory</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2098"/>
+        <source>Only one DNS name is supported</source>
+        <translation>仅支持一个 DNS 名称</translation>
+    </message>
+    <message>
+        <source>There is no DNS</source>
+        <translation type="vanished">没有 DNS</translation>
+    </message>
+    <message>
         <source>Only 1 DNS is supported</source>
-        <translation>仅支持一个 DNS</translation>
+        <translation type="vanished">仅支持一个 DNS</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2150"/>
@@ -655,6 +698,11 @@
         <translation>消息生成成功</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="1444"/>
+        <source>No DNS name</source>
+        <translation>没有 DNS 名称</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="1868"/>
         <source>Select %1 URL</source>
         <translation>请选择 %1 URL</translation>
@@ -670,14 +718,12 @@
         <translation>密钥对已更改</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1951"/>
         <source>Change Nonce as %1?</source>
-        <translation>是否将 Nonce 更改为 %1?</translation>
+        <translation type="vanished">是否将 Nonce 更改为 %1?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1966"/>
         <source>Change KID as %1?</source>
-        <translation>是否将 KID 更改为 %1?</translation>
+        <translation type="vanished">是否将 KID 更改为 %1?</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2029"/>
@@ -685,9 +731,8 @@
         <translation>保存私钥和证书失败</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2066"/>
         <source>Click the directory</source>
-        <translation>请点击目录</translation>
+        <translation type="vanished">请点击目录</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2073"/>
@@ -704,9 +749,8 @@
         <translation type="vanished">是否保存私钥和证书?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2027"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>私钥和证书已成功保存</translation>
+        <translation type="vanished">私钥和证书已成功保存</translation>
     </message>
     <message>
         <source>faied to save private key and certificate</source>
@@ -733,83 +777,83 @@
     <message>
         <location filename="../ai_assist.cpp" line="216"/>
         <source>OpenAI compatible (Ollama, LM Studio ...)</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenAI 兼容(Ollama、LM Studio ...)</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="218"/>
         <source>Claude API (Anthropic)</source>
-        <translation type="unfinished"></translation>
+        <translation>Claude API (Anthropic)</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="246"/>
         <source>Explain node with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 AI 解释节点</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="247"/>
         <source>Diagnose error with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 AI 诊断错误</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="248"/>
         <source>Analyze log with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 AI 分析日志</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="249"/>
         <source>AI connection test</source>
-        <translation type="unfinished"></translation>
+        <translation>AI 连接测试</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="252"/>
         <source>AI Assistant</source>
-        <translation type="unfinished"></translation>
+        <translation>AI 助手</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="653"/>
         <source>A request is already in progress.</source>
-        <translation type="unfinished"></translation>
+        <translation>已有请求正在进行中。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="659"/>
         <source>There is nothing to send.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有要发送的内容。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="668"/>
         <source>Invalid endpoint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的端点: %1</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="674"/>
         <source>API key is not set. Set it in AI settings or in the %1 environment variable.</source>
-        <translation type="unfinished"></translation>
+        <translation>未设置 API 密钥。请在 AI 设置或环境变量 %1 中设置。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="684"/>
         <source>Refusing to send the API key over unencrypted HTTP. Use an https endpoint.</source>
-        <translation type="unfinished"></translation>
+        <translation>拒绝通过未加密的 HTTP 发送 API 密钥。请使用 https 端点。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="769"/>
         <source>The request was canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation>请求已取消。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="775"/>
         <source>The request timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>请求超时。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="793"/>
         <source>The response has no answer.</source>
-        <translation type="unfinished"></translation>
+        <translation>响应中没有回答。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="843"/>
         <location filename="../ai_assist.cpp" line="856"/>
         <source>(The answer was cut off. Increase Max tokens in AI settings.)</source>
-        <translation type="unfinished"></translation>
+        <translation>(回答被截断。请在 AI 设置中增大最大令牌数。)</translation>
     </message>
 </context>
 <context>
@@ -817,97 +861,97 @@
     <message>
         <location filename="../ai_dlg.cpp" line="42"/>
         <source>AI is not set up yet. Click Settings to enter the API key or a local server.</source>
-        <translation type="unfinished"></translation>
+        <translation>尚未设置 AI。请点击“设置”输入 API 密钥或本地服务器。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="79"/>
         <source>Text to send (you can edit it)</source>
-        <translation type="unfinished"></translation>
+        <translation>要发送的文本(可编辑)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="96"/>
         <source>AI answer</source>
-        <translation type="unfinished"></translation>
+        <translation>AI 回答</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="101"/>
         <source>AI answers can be wrong. Check important results against the standards.</source>
-        <translation type="unfinished"></translation>
+        <translation>AI 的回答可能有误。请对照标准核实重要结果。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="118"/>
         <source>Settings</source>
-        <translation type="unfinished">设置</translation>
+        <translation>设置</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="119"/>
         <source>Copy answer</source>
-        <translation type="unfinished"></translation>
+        <translation>复制回答</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="120"/>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>停止</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="121"/>
         <source>Send</source>
-        <translation type="unfinished">发送</translation>
+        <translation>发送</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="122"/>
         <source>Close</source>
-        <translation type="unfinished">关闭</translation>
+        <translation>关闭</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="125"/>
         <source>Send (Ctrl+Enter)</source>
-        <translation type="unfinished"></translation>
+        <translation>发送 (Ctrl+Enter)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="157"/>
         <source>(not set)</source>
-        <translation type="unfinished"></translation>
+        <translation>(未设置)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="160"/>
         <source>When you press Send, the text below is sent to &lt;b&gt;%1&lt;/b&gt; (%2, model %3). Values that may be secret have already been removed.</source>
-        <translation type="unfinished"></translation>
+        <translation>按下“发送”后,以下文本将发送到 &lt;b&gt;%1&lt;/b&gt;(%2,模型 %3)。可能属于机密的值已被移除。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="190"/>
         <source>Waiting for the answer... %1 sec</source>
-        <translation type="unfinished"></translation>
+        <translation>正在等待回答... %1 秒</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="206"/>
         <source>There is nothing to send.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有要发送的内容。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="230"/>
         <source>Settings saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>设置已保存。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="230"/>
         <source>AI is not set up yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>尚未设置 AI。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="240"/>
         <source>The answer was copied to the clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>回答已复制到剪贴板。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="257"/>
         <source>Done (%1 sec)</source>
-        <translation type="unfinished"></translation>
+        <translation>完成(%1 秒)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="265"/>
         <source>Failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>失败: %1</translation>
     </message>
 </context>
 <context>
@@ -915,140 +959,144 @@
     <message>
         <location filename="../ai_settings_dlg.cpp" line="41"/>
         <source>AI Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>AI 设置</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="45"/>
         <source>Connection</source>
-        <translation type="unfinished"></translation>
+        <translation>连接</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="51"/>
         <source>Provider</source>
-        <translation type="unfinished"></translation>
+        <translation>提供商</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="55"/>
         <source>Endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>端点</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="59"/>
         <source>Model</source>
-        <translation type="unfinished"></translation>
+        <translation>模型</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="66"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>显示</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="69"/>
         <source>API key</source>
-        <translation type="unfinished"></translation>
+        <translation>API 密钥</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="77"/>
         <source>Answer</source>
-        <translation type="unfinished"></translation>
+        <translation>回答</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="81"/>
         <source>Automatic (system language)</source>
-        <translation type="unfinished"></translation>
+        <translation>自动(系统语言)</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="88"/>
         <source>Answer language</source>
-        <translation type="unfinished"></translation>
+        <translation>回答语言</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="93"/>
         <source>Max tokens</source>
-        <translation type="unfinished"></translation>
+        <translation>最大令牌数</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="97"/>
         <source> sec</source>
-        <translation type="unfinished"></translation>
+        <translation> 秒</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="98"/>
         <source>Timeout</source>
-        <translation type="unfinished"></translation>
+        <translation>超时</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="100"/>
         <source>Show &apos;Diagnose with AI&apos; button in error messages</source>
-        <translation type="unfinished"></translation>
+        <translation>在错误消息中显示“使用 AI 诊断”按钮</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="107"/>
         <source>Nothing is sent until you press Send in the AI window, and you can edit the text before sending. Private key values, long binary values and long hex or base64 strings are removed automatically. With a local server (Ollama, LM Studio) no data leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>在 AI 窗口中按下“发送”之前不会发送任何内容,发送前可以编辑文本。私钥值、较长的二进制值以及较长的十六进制或 Base64 字符串会被自动移除。使用本地服务器(Ollama、LM Studio)时,数据不会离开本计算机。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="115"/>
         <source>Test connection</source>
-        <translation type="unfinished"></translation>
+        <translation>测试连接</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="116"/>
         <source>Default values</source>
-        <translation type="unfinished"></translation>
+        <translation>默认值</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="220"/>
         <source>The key in the %1 environment variable is used.</source>
-        <translation type="unfinished"></translation>
+        <translation>将使用环境变量 %1 中的密钥。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="222"/>
         <source>Enter an API key or set the %1 environment variable.</source>
-        <translation type="unfinished"></translation>
+        <translation>请输入 API 密钥或设置环境变量 %1。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="224"/>
         <source>Local servers usually do not need a key.</source>
-        <translation type="unfinished"></translation>
+        <translation>本地服务器通常不需要密钥。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="228"/>
         <source>The key is saved in the application settings without encryption. Using the %1 environment variable is safer.</source>
-        <translation type="unfinished"></translation>
+        <translation>密钥将以未加密方式保存在应用程序设置中。使用环境变量 %1 更安全。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="237"/>
         <source>Warning: the endpoint is not encrypted (http). Use https for remote servers.</source>
-        <translation type="unfinished"></translation>
+        <translation>警告: 端点未加密 (http)。远程服务器请使用 https。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="257"/>
         <source>Testing...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在测试...</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="267"/>
         <source>Enter the endpoint, model and API key first.</source>
-        <translation type="unfinished"></translation>
+        <translation>请先输入端点、模型和 API 密钥。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="280"/>
         <source>Connected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已连接: %1</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="287"/>
         <source>Failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>失败: %1</translation>
     </message>
 </context>
 <context>
     <name>AboutDlg</name>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About BerViewer</source>
-        <translation>关于 BerViewer</translation>
+        <translation type="vanished">关于 BerViewer</translation>
+    </message>
+    <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About BERStudio</source>
+        <translation>关于 BERStudio</translation>
     </message>
     <message>
         <location filename="../about_dlg.ui" line="45"/>
@@ -1235,6 +1283,11 @@
         <translation>此源不是 %1 格式: %2:%3</translation>
     </message>
     <message>
+        <location filename="../ber_check_dlg.cpp" line="307"/>
+        <source>The data does not match the selected format or is invalid: %1</source>
+        <translation>数据与所选格式不匹配或无效: %1</translation>
+    </message>
+    <message>
         <location filename="../ber_check_dlg.cpp" line="421"/>
         <source>failed to decrypt private key: %1</source>
         <translation>私钥解密失败: %1</translation>
@@ -1245,9 +1298,8 @@
         <translation>BER 数据为 %1 格式</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="307"/>
         <source>The data is not in the format to be checked or is incorrect: %1</source>
-        <translation>此数据不是所设置的格式或为错误数据</translation>
+        <translation type="vanished">此数据不是所设置的格式或为错误数据</translation>
     </message>
     <message>
         <source>fail to decrypt private key: %1</source>
@@ -1262,9 +1314,8 @@
         <translation>BER 比较窗口</translation>
     </message>
     <message>
-        <location filename="../ber_compare_dlg.ui" line="35"/>
         <source>A BER and B BER compare</source>
-        <translation>比较 A BER 和 B BER</translation>
+        <translation type="vanished">比较 A BER 和 B BER</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.ui" line="42"/>
@@ -1286,6 +1337,11 @@
         <location filename="../ber_compare_dlg.ui" line="102"/>
         <source>B File</source>
         <translation>B 文件</translation>
+    </message>
+    <message>
+        <location filename="../ber_compare_dlg.ui" line="35"/>
+        <source>Compare BER A and BER B</source>
+        <translation>比较 BER A 和 BER B</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.ui" line="122"/>
@@ -1336,9 +1392,13 @@
         <translation>比较</translation>
     </message>
     <message>
-        <location filename="../ber_compare_dlg.cpp" line="91"/>
         <source>Both files A and B already exist</source>
-        <translation>A 文件和 B 文件已存在</translation>
+        <translation type="vanished">A 文件和 B 文件已存在</translation>
+    </message>
+    <message>
+        <location filename="../ber_compare_dlg.cpp" line="91"/>
+        <source>Files A and B are already loaded</source>
+        <translation>文件 A 和 B 已加载</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.cpp" line="231"/>
@@ -1718,9 +1778,8 @@
         <translation>请输入 M</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="620"/>
         <source>Insert A value</source>
-        <translation>请输入 A</translation>
+        <translation type="vanished">请输入 A</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="638"/>
@@ -1733,9 +1792,8 @@
         <translation>A 不是素数。</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="658"/>
         <source>Insert B value</source>
-        <translation>请输入 B</translation>
+        <translation type="vanished">请输入 B</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="676"/>
@@ -1748,19 +1806,16 @@
         <translation>B 不是素数。</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="270"/>
         <source>The A value have wrong character ( valid characters : %1 )</source>
-        <translation>A 值中有无效字符 (有效字符: %1)</translation>
+        <translation type="vanished">A 值中有无效字符 (有效字符: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="282"/>
         <source>The B value have wrong character ( valid characters : %1 )</source>
-        <translation>B 值中有无效字符 (有效字符: %1)</translation>
+        <translation type="vanished">B 值中有无效字符 (有效字符: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="294"/>
         <source>The M value have wrong character ( valid characters : %1 )</source>
-        <translation>M 值中有无效字符 (有效字符: %1)</translation>
+        <translation type="vanished">M 值中有无效字符 (有效字符: %1)</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="377"/>
@@ -1776,9 +1831,8 @@
         <translation>有效字符: %1</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="539"/>
         <source>GenPrime fail: %1</source>
-        <translation>生成素数失败: %1</translation>
+        <translation type="vanished">生成素数失败: %1</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="567"/>
@@ -1797,9 +1851,43 @@
         <translation>B 值中有无效字符 (有效字符: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="695"/>
         <source>Insert M value ( valid characters: %1 )</source>
-        <translation>M 值中有无效字符 (有效字符: %1)</translation>
+        <translation type="vanished">M 值中有无效字符 (有效字符: %1)</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="270"/>
+        <source>The A value contains an invalid character ( valid characters : %1 )</source>
+        <translation>A 值包含无效字符 ( 有效字符 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="282"/>
+        <source>The B value contains an invalid character ( valid characters : %1 )</source>
+        <translation>B 值包含无效字符 ( 有效字符 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="294"/>
+        <source>The M value contains an invalid character ( valid characters : %1 )</source>
+        <translation>M 值包含无效字符 ( 有效字符 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="539"/>
+        <source>GenPrime failed: %1</source>
+        <translation>生成素数失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="620"/>
+        <source>Enter A value</source>
+        <translation>请输入 A 值</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="658"/>
+        <source>Enter B value</source>
+        <translation>请输入 B 值</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="695"/>
+        <source>Enter M value ( valid characters: %1 )</source>
+        <translation>请输入 M 值 ( 有效字符: %1 )</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="702"/>
@@ -1817,6 +1905,12 @@
         <translation>M 不是素数</translation>
     </message>
     <message>
+        <location filename="../bn_calc_dlg.cpp" line="754"/>
+        <location filename="../bn_calc_dlg.cpp" line="830"/>
+        <source>Calc failed: %1</source>
+        <translation>计算失败: %1</translation>
+    </message>
+    <message>
         <location filename="../bn_calc_dlg.cpp" line="1757"/>
         <location filename="../bn_calc_dlg.cpp" line="1797"/>
         <location filename="../bn_calc_dlg.cpp" line="1837"/>
@@ -1832,8 +1926,6 @@
         <translation type="vanished">M 不是素数</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="754"/>
-        <location filename="../bn_calc_dlg.cpp" line="830"/>
         <location filename="../bn_calc_dlg.cpp" line="897"/>
         <location filename="../bn_calc_dlg.cpp" line="959"/>
         <location filename="../bn_calc_dlg.cpp" line="1034"/>
@@ -1873,7 +1965,7 @@
     <message>
         <location filename="../ber_applet.cpp" line="274"/>
         <source>Diagnose with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 AI 诊断</translation>
     </message>
     <message>
         <location filename="../ber_applet.cpp" line="353"/>
@@ -1930,9 +2022,13 @@
         <translation>BER 编辑</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1171"/>
         <source>Are you sure you want to change to definte length?</source>
-        <translation>确定要更改为定长(Definite)吗?</translation>
+        <translation type="vanished">确定要更改为定长(Definite)吗?</translation>
+    </message>
+    <message>
+        <location filename="../ber_model.cpp" line="1171"/>
+        <source>Are you sure you want to change to definite length?</source>
+        <translation>确定要更改为定长格式吗?</translation>
     </message>
     <message>
         <location filename="../ber_model.cpp" line="1184"/>
@@ -1965,13 +2061,17 @@
         <translation>私钥解密失败: %1</translation>
     </message>
     <message>
+        <location filename="../ber_model.cpp" line="1371"/>
+        <source>This node cannot be viewed: %1</source>
+        <translation>无法查看此节点: %1</translation>
+    </message>
+    <message>
         <source>fail to decrypt private key: %1</source>
         <translation type="vanished">私钥解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1371"/>
         <source>Node does not support view: %1</source>
-        <translation>此节点不支持查看: %1</translation>
+        <translation type="vanished">此节点不支持查看: %1</translation>
     </message>
     <message>
         <location filename="../ber_model.cpp" line="1391"/>
@@ -2058,7 +2158,7 @@
     <message>
         <location filename="../ber_tree_view.cpp" line="782"/>
         <source>Explain with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 AI 解释</translation>
     </message>
     <message>
         <location filename="../ber_tree_view.cpp" line="786"/>
@@ -2673,6 +2773,10 @@
         <location filename="../cavp_dlg.cpp" line="1056"/>
         <location filename="../cavp_dlg.cpp" line="1075"/>
         <location filename="../cavp_dlg.cpp" line="1094"/>
+        <source>ECC execution failed [%1]</source>
+        <translation>ECC 执行失败 [%1]</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg.cpp" line="1111"/>
         <location filename="../cavp_dlg.cpp" line="1130"/>
         <location filename="../cavp_dlg.cpp" line="1150"/>
@@ -2703,8 +2807,17 @@
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2063"/>
-        <source>Please enter  a IV</source>
+        <source>Please enter an IV</source>
         <translation>请输入 IV</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="2242"/>
+        <source>Enter an entropy input</source>
+        <translation>请输入熵输入</translation>
+    </message>
+    <message>
+        <source>Please enter  a IV</source>
+        <translation type="vanished">请输入 IV</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2073"/>
@@ -2738,9 +2851,8 @@
         <translation>Hash 用 MCT 执行失败 [%1]</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.cpp" line="2242"/>
         <source>Enter a entropy input</source>
-        <translation>请输入熵</translation>
+        <translation type="vanished">请输入熵</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2262"/>
@@ -2773,6 +2885,16 @@
         <translation>请输入总长度</translation>
     </message>
     <message>
+        <location filename="../cavp_dlg2.cpp" line="443"/>
+        <source>%1 file saved successfully</source>
+        <translation>%1 文件已成功保存</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="2240"/>
+        <source>Do you want to stop?</source>
+        <translation>是否停止?</translation>
+    </message>
+    <message>
         <source>Enter a contentn</source>
         <translation type="vanished">请输入内容</translation>
     </message>
@@ -2788,9 +2910,8 @@
         <translation>请输入内容</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="443"/>
         <source>%1 file save successfully</source>
-        <translation>已保存 %1 文件</translation>
+        <translation type="vanished">已保存 %1 文件</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="824"/>
@@ -2812,9 +2933,8 @@
         <translation>无效的测试类型: %1</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="2240"/>
         <source>Are you sure to stop?</source>
-        <translation>确定要停止吗?</translation>
+        <translation type="vanished">确定要停止吗?</translation>
     </message>
 </context>
 <context>
@@ -3087,9 +3207,8 @@
         <translation type="vanished">是否保存私钥和证书?</translation>
     </message>
     <message>
-        <location filename="../cmp_client_dlg.cpp" line="363"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>私钥和证书已成功保存</translation>
+        <translation type="vanished">私钥和证书已成功保存</translation>
     </message>
     <message>
         <source>faied to save private key and certificate</source>
@@ -3172,9 +3291,8 @@
         <translation>值已复制</translation>
     </message>
     <message>
-        <location filename="../cmp_client_dlg.cpp" line="343"/>
         <source>Do you want to save the private key and certificate</source>
-        <translation>是否保存私钥和证书?</translation>
+        <translation type="vanished">是否保存私钥和证书?</translation>
     </message>
     <message>
         <location filename="../cmp_client_dlg.cpp" line="786"/>
@@ -3201,6 +3319,16 @@
     <message>
         <source>failed to save private key and certificate</source>
         <translation type="vanished">保存私钥和证书失败</translation>
+    </message>
+    <message>
+        <location filename="../cmp_client_dlg.cpp" line="343"/>
+        <source>Do you want to save the private key and certificate?</source>
+        <translation>是否保存私钥和证书?</translation>
+    </message>
+    <message>
+        <location filename="../cmp_client_dlg.cpp" line="363"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>私钥和证书已成功保存</translation>
     </message>
     <message>
         <location filename="../cmp_client_dlg.cpp" line="365"/>
@@ -3664,6 +3792,9 @@
     </message>
     <message>
         <location filename="../cms_info_dlg.ui" line="385"/>
+        <location filename="../cms_info_dlg.cpp" line="525"/>
+        <location filename="../cms_info_dlg.cpp" line="607"/>
+        <location filename="../cms_info_dlg.cpp" line="726"/>
         <source>Certificate</source>
         <translation>证书</translation>
     </message>
@@ -4082,8 +4213,12 @@
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="186"/>
+        <source>The certificate is not the issuer of the CRL</source>
+        <translation>该证书不是 CRL 的颁发者</translation>
+    </message>
+    <message>
         <source>The certificate is not issuer of the CRL</source>
-        <translation>不是此 CRL 的颁发者证书</translation>
+        <translation type="vanished">不是此 CRL 的颁发者证书</translation>
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="201"/>
@@ -4606,9 +4741,8 @@
         <translation>证书</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.ui" line="269"/>
         <source>Path Validataion</source>
-        <translation>路径验证</translation>
+        <translation type="vanished">路径验证</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="275"/>
@@ -4624,6 +4758,11 @@
         <location filename="../cert_info_dlg.ui" line="446"/>
         <source>GetURL CA</source>
         <translation>获取 CA URL</translation>
+    </message>
+    <message>
+        <location filename="../cert_info_dlg.ui" line="473"/>
+        <source>Check certificate status with OCSP server</source>
+        <translation>通过 OCSP 服务器检查证书状态</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="483"/>
@@ -4661,9 +4800,8 @@
         <translation>证书验证</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.ui" line="473"/>
         <source>Ceritificattion valid check with OCSP Server</source>
-        <translation>通过 OCSP 服务器验证证书有效性</translation>
+        <translation type="vanished">通过 OCSP 服务器验证证书有效性</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="476"/>
@@ -4716,8 +4854,9 @@
         <translation>创建证书树</translation>
     </message>
     <message>
+        <location filename="../cert_info_dlg.ui" line="269"/>
         <source>Path Validation</source>
-        <translation type="vanished">路径验证</translation>
+        <translation>路径验证</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="453"/>
@@ -5588,9 +5727,8 @@
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2032"/>
         <source>Are you sure to delete the certificate</source>
-        <translation>确定要删除该证书吗?</translation>
+        <translation type="vanished">确定要删除该证书吗?</translation>
     </message>
     <message>
         <source>fail to read private key: %1</source>
@@ -5614,24 +5752,20 @@
         <translation type="vanished">私钥解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2172"/>
         <source>The private key and ceritificate are good</source>
-        <translation>私钥与证书匹配。</translation>
+        <translation type="vanished">私钥与证书匹配。</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2176"/>
         <source>The private key and certificate are bad</source>
-        <translation>私钥与证书不匹配</translation>
+        <translation type="vanished">私钥与证书不匹配</translation>
     </message>
     <message>
         <source>fail to decrypt PFX: %1</source>
         <translation type="vanished">PFX 解密失败: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2236"/>
-        <location filename="../cert_man_dlg.cpp" line="4214"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>私钥和证书已成功保存</translation>
+        <translation type="vanished">私钥和证书已成功保存</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2300"/>
@@ -5643,9 +5777,8 @@
         <translation type="vanished">读取 CA 证书失败</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2718"/>
         <source>This certificate is not CA certificate</source>
-        <translation>此证书不是 CA 证书</translation>
+        <translation type="vanished">此证书不是 CA 证书</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2732"/>
@@ -5760,6 +5893,26 @@
         <location filename="../cert_man_dlg.cpp" line="3824"/>
         <source>EncPrivateKey</source>
         <translation>加密私钥</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="481"/>
+        <source>Certificate and PrivateKey</source>
+        <translation>证书和私钥</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="1749"/>
+        <source>A certificate with the same DN already exists. Do you want to overwrite it?</source>
+        <translation>已存在相同 DN 的证书。是否覆盖?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="1798"/>
+        <source>A CRL with the same issuer DN already exists. Do you want to overwrite it?</source>
+        <translation>已存在相同颁发者 DN 的 CRL。是否覆盖?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2032"/>
+        <source>Do you want to delete the certificate?</source>
+        <translation>是否删除该证书?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2126"/>
@@ -5891,9 +6044,8 @@
         <translation type="vanished">写入 PFX 文件失败: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4041"/>
         <source>PFX encrypt successfully(%1)</source>
-        <translation>PFX 加密成功 (%1)</translation>
+        <translation type="vanished">PFX 加密成功 (%1)</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="4101"/>
@@ -5913,9 +6065,8 @@
         <translation type="vanished">写入证书文件失败: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4147"/>
         <source>PFX decrypt successfully</source>
-        <translation>PFX 解密成功</translation>
+        <translation type="vanished">PFX 解密成功</translation>
     </message>
     <message>
         <source>fail to encrypt private key: %1</source>
@@ -5927,9 +6078,8 @@
         <translation>仅证书</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="481"/>
         <source>Ceritifcate and PrivateKey</source>
-        <translation>证书及私钥</translation>
+        <translation type="vanished">证书及私钥</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="483"/>
@@ -6069,9 +6219,8 @@
         <translation type="vanished">读取证书信息失败: [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2425"/>
         <source>Do you want to change the original key to the changed key?</source>
-        <translation>是否用更改后的密钥替换原密钥?</translation>
+        <translation type="vanished">是否用更改后的密钥替换原密钥?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2432"/>
@@ -6137,14 +6286,12 @@
         <translation>为私钥和证书生成 PFX</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="1749"/>
         <source>The same DN certificate already exists. Do you want to overwrite it?</source>
-        <translation>存在相同 DN 的证书。是否覆盖?</translation>
+        <translation type="vanished">存在相同 DN 的证书。是否覆盖?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="1798"/>
         <source>The same issuer DN already exists. Do you want to overwrite it?</source>
-        <translation>存在相同的颁发者 DN。是否覆盖?</translation>
+        <translation type="vanished">存在相同的颁发者 DN。是否覆盖?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2130"/>
@@ -6153,14 +6300,40 @@
         <translation>私钥信息</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="2172"/>
+        <source>The private key and certificate match</source>
+        <translation>私钥与证书匹配</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2176"/>
+        <source>The private key and certificate do not match</source>
+        <translation>私钥与证书不匹配</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="2207"/>
         <source>The file(%1) cannot be read.</source>
         <translation>无法读取文件(%1)。</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="2236"/>
+        <location filename="../cert_man_dlg.cpp" line="4214"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>私钥和证书已成功保存</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="2240"/>
         <source>failed to write the private key and certificate: %1</source>
         <translation>写入私钥和证书失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2425"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>是否用修改后的密钥替换原始密钥?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2718"/>
+        <source>This certificate is not a CA certificate</source>
+        <translation>该证书不是 CA 证书</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="3651"/>
@@ -6195,6 +6368,11 @@
         <translation>写入 PFX 文件失败: %1</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="4041"/>
+        <source>PFX encrypted successfully (%1)</source>
+        <translation>PFX 已成功加密(%1)</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="4120"/>
         <source>failed to write encrypted private key: %1</source>
         <translation>写入加密私钥失败: %1</translation>
@@ -6208,6 +6386,11 @@
         <location filename="../cert_man_dlg.cpp" line="4139"/>
         <source>failed to write certificate: %1</source>
         <translation>写入证书文件失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="4147"/>
+        <source>PFX decrypted successfully</source>
+        <translation>PFX 已成功解密</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="4189"/>
@@ -6263,6 +6446,7 @@
     <name>CertPVDDlg</name>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="14"/>
+        <location filename="../cert_pvd_dlg.ui" line="52"/>
         <source>Certificate Path Validation</source>
         <translation>证书路径验证</translation>
     </message>
@@ -6329,9 +6513,8 @@
         <translation>CRL 验证</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.ui" line="452"/>
         <source>Path Clear</source>
-        <translation>清除路径</translation>
+        <translation type="vanished">清除路径</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="45"/>
@@ -6417,9 +6600,8 @@
         <translation>InhibitAny</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.ui" line="52"/>
         <source>Certificate Path Valication</source>
-        <translation>证书路径验证</translation>
+        <translation type="vanished">证书路径验证</translation>
     </message>
     <message>
         <source>UntrustedCert</source>
@@ -6475,6 +6657,11 @@
         <location filename="../cert_pvd_dlg.ui" line="153"/>
         <source>TrustCert</source>
         <translation>受信任的证书</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.ui" line="452"/>
+        <source>Clear Path</source>
+        <translation>清除路径</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="459"/>
@@ -6634,6 +6821,31 @@
         <translation>CRL 文件路径</translation>
     </message>
     <message>
+        <location filename="../cert_pvd_dlg.cpp" line="742"/>
+        <source>The CRL has been added.</source>
+        <translation>已添加 CRL。</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="999"/>
+        <source>Certificate verification by CA succeeded</source>
+        <translation>CA 证书验证成功</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1004"/>
+        <source>Certificate verification by CA failed: %1</source>
+        <translation>CA 证书验证失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1249"/>
+        <source>Validation failed: X509_V_FLAG_EXPLICIT_POLICY was requested but policy_oids is empty</source>
+        <translation>验证失败: 已请求 X509_V_FLAG_EXPLICIT_POLICY,但 policy_oids 为空</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1582"/>
+        <source>Select a trusted CA certificate</source>
+        <translation>请选择受信任的 CA 证书</translation>
+    </message>
+    <message>
         <source>Select CertMan certificate</source>
         <translation type="vanished">选择证书管理器的证书</translation>
     </message>
@@ -6680,9 +6892,8 @@
         <translation>全部发送到路径</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="742"/>
         <source>I have added the CRL.</source>
-        <translation>已添加 CRL</translation>
+        <translation type="vanished">已添加 CRL</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="746"/>
@@ -6705,14 +6916,12 @@
         <translation>信任 CA 列表</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="999"/>
         <source>The certificate verification (byCA) successful</source>
-        <translation>证书验证成功 (CA 验证)</translation>
+        <translation type="vanished">证书验证成功 (CA 验证)</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1004"/>
         <source>The certificate verification (byCA) failed: %1</source>
-        <translation>证书验证失败 (CA 验证) : %1</translation>
+        <translation type="vanished">证书验证失败 (CA 验证) : %1</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1411"/>
@@ -6720,9 +6929,8 @@
         <translation>使用信任列表时不支持信任值</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1582"/>
         <source>Select trust CA certificate</source>
-        <translation>请选择信任 CA 证书</translation>
+        <translation type="vanished">请选择信任 CA 证书</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1611"/>
@@ -6750,9 +6958,8 @@
         <translation>策略检查成功[显式策略: %1]</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1249"/>
         <source>Validation Fail because X509_V_FLAG_EXPLICIT_POLICY was requested But policy_oids is empty</source>
-        <translation>请求了 X509_V_FLAG_EXPLICIT_POLICY,但 policy_oids 为空,因此验证失败。</translation>
+        <translation type="vanished">请求了 X509_V_FLAG_EXPLICIT_POLICY,但 policy_oids 为空,因此验证失败。</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1251"/>
@@ -6788,7 +6995,7 @@
         <location filename="../cert_pvd_dlg.cpp" line="1866"/>
         <location filename="../cert_pvd_dlg.cpp" line="1891"/>
         <source>failed to read data</source>
-        <translation></translation>
+        <translation>读取数据失败</translation>
     </message>
     <message>
         <source>fail to read data</source>
@@ -6916,8 +7123,12 @@
     </message>
     <message>
         <location filename="../chall_test_dlg.cpp" line="398"/>
+        <source>Request message sent [status:%1]</source>
+        <translation>请求消息已发送 [状态:%1]</translation>
+    </message>
+    <message>
         <source>Request message sent complete [status:%1]</source>
-        <translation>响应消息发送完成 [状态: %1]</translation>
+        <translation type="vanished">响应消息发送完成 [状态: %1]</translation>
     </message>
     <message>
         <location filename="../chall_test_dlg.cpp" line="402"/>
@@ -8154,9 +8365,8 @@
         <translation>文件太大(最大 1M)</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="882"/>
         <source>Enter a CMS data</source>
-        <translation>请输入 CMS 数据</translation>
+        <translation type="vanished">请输入 CMS 数据</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1038"/>
@@ -8198,9 +8408,8 @@
         <translation>验证失败: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1587"/>
         <source>failed to develop data: %1(%2)</source>
-        <translation>DevelopData 失败: %1(%2)</translation>
+        <translation type="vanished">DevelopData 失败: %1(%2)</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1863"/>
@@ -8368,10 +8577,60 @@
         <translation>加密数据失败: %1</translation>
     </message>
     <message>
+        <location filename="../doc_signer_dlg.cpp" line="218"/>
+        <source>This file is not a JSON object</source>
+        <translation>该文件不是 JSON 对象</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="620"/>
+        <source>failed to get signer certificate: %1</source>
+        <translation>获取签名者证书失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="882"/>
+        <source>Enter CMS data</source>
+        <translation>请输入 CMS 数据</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="908"/>
+        <source>Unsupported CMS type[%1]</source>
+        <translation>不支持的 CMS 类型[%1]</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1356"/>
+        <source>Signed data created successfully</source>
+        <translation>签名数据已成功创建</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1548"/>
+        <source>This is not an enveloped data message:%1</source>
+        <translation>这不是 Enveloped 数据消息:%1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1583"/>
+        <source>Enveloped data decrypted</source>
+        <translation>已解密 Enveloped 数据</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1587"/>
+        <source>failed to decrypt enveloped data: %1(%2)</source>
+        <translation>解密 Enveloped 数据失败: %1(%2)</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1633"/>
+        <source>CMS data created successfully</source>
+        <translation>CMS 数据已成功创建</translation>
+    </message>
+    <message>
         <location filename="../doc_signer_dlg.cpp" line="1637"/>
         <location filename="../doc_signer_dlg.cpp" line="1691"/>
         <source>failed to make data: %1</source>
         <translation>创建数据失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1687"/>
+        <source>CMS digest created successfully</source>
+        <translation>CMS 摘要已成功创建</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1812"/>
@@ -8397,6 +8656,11 @@
         <location filename="../doc_signer_dlg.cpp" line="2549"/>
         <source>failed to encrypt: %1</source>
         <translation>加密失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="2598"/>
+        <source>Enter an XML body that contains a signature</source>
+        <translation>请输入包含签名的 XML 正文</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2731"/>
@@ -8530,7 +8794,6 @@
         <translation>请浏览源</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1356"/>
         <location filename="../doc_signer_dlg.cpp" line="1753"/>
         <source>Signed data creation success</source>
         <translation>SignedData 生成成功</translation>
@@ -8541,9 +8804,8 @@
         <translation>请浏览源 CMS</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="218"/>
         <source>This file is not object</source>
-        <translation>此文件不是对象</translation>
+        <translation type="vanished">此文件不是对象</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="229"/>
@@ -8575,9 +8837,8 @@
         <translation>此消息为 %1 数据</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="620"/>
         <source>failed to get signer certifificate: %1</source>
-        <translation>获取签名者证书失败: %1</translation>
+        <translation type="vanished">获取签名者证书失败: %1</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="653"/>
@@ -8621,9 +8882,8 @@
         <translation>没有 CMS</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="908"/>
         <source>not supported CMS type[%1]</source>
-        <translation>不支持的 CMS 类型[%1]</translation>
+        <translation type="vanished">不支持的 CMS 类型[%1]</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="613"/>
@@ -8645,28 +8905,24 @@
         <translation type="vanished">加密数据失败: %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1548"/>
         <source>This is not a enveloped data message:%1</source>
-        <translation>不是加密数据</translation>
+        <translation type="vanished">不是加密数据</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1583"/>
         <source>Developed data OK</source>
-        <translation>解密数据成功</translation>
+        <translation type="vanished">解密数据成功</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1633"/>
         <source>CMS data creation success</source>
-        <translation>CMS 数据生成成功</translation>
+        <translation type="vanished">CMS 数据生成成功</translation>
     </message>
     <message>
         <source>fail to make data: %1</source>
         <translation type="vanished">创建数据失败: %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1687"/>
         <source>CMS digest creation success</source>
-        <translation>CMS 摘要生成成功</translation>
+        <translation type="vanished">CMS 摘要生成成功</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1715"/>
@@ -8742,9 +8998,8 @@
         <translation>XML 加密成功</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="2598"/>
         <source>Enter a XML signature to body</source>
-        <translation>请在正文中输入 XML 签名数据</translation>
+        <translation type="vanished">请在正文中输入 XML 签名数据</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2625"/>
@@ -9269,9 +9524,13 @@
         <translation>编号</translation>
     </message>
     <message>
-        <location filename="../edit_value_dlg.cpp" line="239"/>
         <source>Are you sure you want to modify it?</source>
-        <translation>确定要更改吗?</translation>
+        <translation type="vanished">确定要更改吗?</translation>
+    </message>
+    <message>
+        <location filename="../edit_value_dlg.cpp" line="239"/>
+        <source>Do you want to modify it?</source>
+        <translation>是否修改?</translation>
     </message>
     <message>
         <location filename="../edit_value_dlg.cpp" line="247"/>
@@ -9351,7 +9610,7 @@
         <location filename="../enc_dec_dlg.ui" line="261"/>
         <location filename="../enc_dec_dlg.ui" line="899"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -9376,13 +9635,13 @@
         <location filename="../enc_dec_dlg.ui" line="248"/>
         <location filename="../enc_dec_dlg.ui" line="865"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.ui" line="274"/>
         <location filename="../enc_dec_dlg.ui" line="892"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <source>Run</source>
@@ -9597,24 +9856,20 @@ Do you want to delete the file and continue?</source>
         <translation>请输入 IV</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="350"/>
         <source>AE %1 success</source>
-        <translation>AE %1 成功</translation>
+        <translation type="vanished">AE %1 成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="354"/>
         <source>AE %1 encryption error: %2</source>
-        <translation>AE %1 加密错误: %2</translation>
+        <translation type="vanished">AE %1 加密错误: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="407"/>
         <source>AD %1 success</source>
-        <translation>AD %1 成功</translation>
+        <translation type="vanished">AD %1 成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="411"/>
         <source>AD %1 decryption error: %2</source>
-        <translation>AD %1 解密错误: %2</translation>
+        <translation type="vanished">AD %1 解密错误: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="452"/>
@@ -9632,9 +9887,8 @@ Do you want to delete the file and continue?</source>
         <translation>%1 解密成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="498"/>
         <source>%1 Decryption error: %1</source>
-        <translation>%1 AD 解密错误: %2</translation>
+        <translation type="vanished">%1 AD 解密错误: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="542"/>
@@ -9655,6 +9909,27 @@ Do you want to delete the file and continue?</source>
         <location filename="../enc_dec_dlg.cpp" line="828"/>
         <source>failed to get cipher name: %1</source>
         <translation>获取 Cipher 名称失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="350"/>
+        <location filename="../enc_dec_dlg.cpp" line="407"/>
+        <source>AEAD %1 success</source>
+        <translation>AEAD %1 成功</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="354"/>
+        <source>AEAD %1 encryption error: %2</source>
+        <translation>AEAD %1 加密错误: %2</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="411"/>
+        <source>AEAD %1 decryption error: %2</source>
+        <translation>AEAD %1 解密错误: %2</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="498"/>
+        <source>%1 Decryption error: %2</source>
+        <translation>%1 解密错误: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="578"/>
@@ -9699,9 +9974,8 @@ Use %2</source>
         <translation>%1 不支持 [Init-Update-Final] 形式\n请使用 %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="849"/>
         <source>Do you want the entire length of the data to be the length of the input value(%1)?</source>
-        <translation>是否将总长度设为当前输入值的长度(%1)?</translation>
+        <translation type="vanished">是否将总长度设为当前输入值的长度(%1)?</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="854"/>
@@ -9782,6 +10056,11 @@ Use %2</source>
         <location filename="../enc_dec_dlg.cpp" line="792"/>
         <source>Please enter a key value</source>
         <translation>请输入密钥值</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="849"/>
+        <source>Use the input length (%1) as the total data length?</source>
+        <translation>是否将输入长度(%1)用作数据总长度?</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="886"/>
@@ -9934,33 +10213,93 @@ Use %2</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="627"/>
-        <source>Public Key export successfully</source>
-        <translation>公钥导出成功</translation>
+        <source>Public Key exported successfully</source>
+        <translation>公钥已成功导出</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="661"/>
-        <source>Private Key export successfully</source>
-        <translation>私钥导出成功</translation>
+        <source>Private Key exported successfully</source>
+        <translation>私钥已成功导出</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="698"/>
-        <source>Certificate export successfully</source>
-        <translation>证书导出成功</translation>
+        <source>Certificate exported successfully</source>
+        <translation>证书已成功导出</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="726"/>
-        <source>CRL export successfully</source>
-        <translation>CRL 导出成功</translation>
+        <source>CRL exported successfully</source>
+        <translation>CRL 已成功导出</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="754"/>
+        <source>CSR exported successfully</source>
+        <translation>CSR 已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="838"/>
+        <source>Encrypted private key exported successfully</source>
+        <translation>加密私钥已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="874"/>
+        <source>PKCS8 Info exported successfully</source>
+        <translation>PKCS8 信息已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="904"/>
+        <source>DH Parameter exported successfully</source>
+        <translation>DH 参数已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="932"/>
+        <source>PKCS7 exported successfully</source>
+        <translation>PKCS7 已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="949"/>
+        <source>JSON exported successfully</source>
+        <translation>JSON 已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="966"/>
+        <source>XML exported successfully</source>
+        <translation>XML 已成功导出</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="983"/>
+        <source>Binary exported successfully</source>
+        <translation>二进制数据已成功导出</translation>
+    </message>
+    <message>
+        <source>Public Key export successfully</source>
+        <translation type="vanished">公钥导出成功</translation>
+    </message>
+    <message>
+        <source>Private Key export successfully</source>
+        <translation type="vanished">私钥导出成功</translation>
+    </message>
+    <message>
+        <source>Certificate export successfully</source>
+        <translation type="vanished">证书导出成功</translation>
+    </message>
+    <message>
+        <source>CRL export successfully</source>
+        <translation type="vanished">CRL 导出成功</translation>
+    </message>
+    <message>
         <source>CSR export successfully</source>
-        <translation>CSR 导出成功</translation>
+        <translation type="vanished">CSR 导出成功</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="785"/>
         <source>failed to encrypt PFX: %1</source>
         <translation>PFX 加密失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="792"/>
+        <source>PFX exported successfully</source>
+        <translation>PFX 已成功导出</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="827"/>
@@ -9972,48 +10311,40 @@ Use %2</source>
         <translation type="vanished">PFX 加密失败: %1</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="792"/>
         <source>PFX export successfully</source>
-        <translation>PFX 导出成功</translation>
+        <translation type="vanished">PFX 导出成功</translation>
     </message>
     <message>
         <source>fail to encrypt private key: %1</source>
         <translation type="vanished">私钥加密失败: %1</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="838"/>
         <source>Encrypted privateKey export successfully</source>
-        <translation>加密私钥导出成功</translation>
+        <translation type="vanished">加密私钥导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="874"/>
         <source>PKCS8 Info export successfully</source>
-        <translation>PKCS8 信息导出成功</translation>
+        <translation type="vanished">PKCS8 信息导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="904"/>
         <source>DH Parameter export successfully</source>
-        <translation>DH 参数导出成功</translation>
+        <translation type="vanished">DH 参数导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="932"/>
         <source>PKCS7 export successfully</source>
-        <translation>PKCS7 导出成功</translation>
+        <translation type="vanished">PKCS7 导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="949"/>
         <source>JSON export successfully</source>
-        <translation>JSON 导出成功</translation>
+        <translation type="vanished">JSON 导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="966"/>
         <source>XML export successfully</source>
-        <translation>XML 导出成功</translation>
+        <translation type="vanished">XML 导出成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="983"/>
         <source>Binary export successfully</source>
-        <translation>二进制导出成功</translation>
+        <translation type="vanished">二进制导出成功</translation>
     </message>
 </context>
 <context>
@@ -10147,8 +10478,12 @@ Use %2</source>
         <location filename="../find_dlg.cpp" line="332"/>
         <location filename="../find_dlg.cpp" line="483"/>
         <location filename="../find_dlg.cpp" line="530"/>
+        <source>No matching node found</source>
+        <translation>未找到匹配的节点</translation>
+    </message>
+    <message>
         <source>There is no node to find</source>
-        <translation>未找到节点</translation>
+        <translation type="vanished">未找到节点</translation>
     </message>
     <message>
         <location filename="../find_dlg.cpp" line="371"/>
@@ -10267,7 +10602,7 @@ Use %2</source>
         <location filename="../gen_hash_dlg.ui" line="200"/>
         <location filename="../gen_hash_dlg.ui" line="633"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <location filename="../gen_hash_dlg.ui" line="179"/>
@@ -10323,13 +10658,13 @@ Use %2</source>
         <location filename="../gen_hash_dlg.ui" line="220"/>
         <location filename="../gen_hash_dlg.ui" line="700"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../gen_hash_dlg.ui" line="227"/>
         <location filename="../gen_hash_dlg.ui" line="693"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <source>You have to find src file</source>
@@ -10426,7 +10761,7 @@ Use %2</source>
     <message>
         <location filename="../gen_key_pair_dlg.ui" line="123"/>
         <source>DSA</source>
-        <translation></translation>
+        <translation>DSA</translation>
     </message>
     <message>
         <location filename="../gen_key_pair_dlg.ui" line="28"/>
@@ -10563,7 +10898,7 @@ Use %2</source>
         <location filename="../gen_mac_dlg.ui" line="224"/>
         <location filename="../gen_mac_dlg.ui" line="842"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="189"/>
@@ -10575,13 +10910,13 @@ Use %2</source>
         <location filename="../gen_mac_dlg.ui" line="217"/>
         <location filename="../gen_mac_dlg.ui" line="835"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="210"/>
         <location filename="../gen_mac_dlg.ui" line="849"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>HMAC</source>
@@ -11127,13 +11462,21 @@ Use %2</source>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="230"/>
-        <source>failed to connnect LDAP server</source>
+        <source>failed to connect to LDAP server</source>
         <translation>连接 LDAP 服务器失败</translation>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="237"/>
-        <source>failed to bind LDAP server</source>
+        <source>failed to bind to LDAP server</source>
         <translation>绑定 LDAP 服务器失败</translation>
+    </message>
+    <message>
+        <source>failed to connnect LDAP server</source>
+        <translation type="vanished">连接 LDAP 服务器失败</translation>
+    </message>
+    <message>
+        <source>failed to bind LDAP server</source>
+        <translation type="vanished">绑定 LDAP 服务器失败</translation>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="244"/>
@@ -11820,6 +12163,11 @@ Use %2</source>
         <translation>长度</translation>
     </message>
     <message>
+        <location filename="../key_list_dlg.cpp" line="357"/>
+        <source>Do you want to delete the key?</source>
+        <translation>是否删除该密钥?</translation>
+    </message>
+    <message>
         <source>fail to write key: %1</source>
         <translation type="vanished">写入密钥文件失败: %1</translation>
     </message>
@@ -11843,9 +12191,8 @@ Use %2</source>
         <translation>没有选中的密钥</translation>
     </message>
     <message>
-        <location filename="../key_list_dlg.cpp" line="357"/>
         <source>Are you sure to delete the key</source>
-        <translation>确定要删除该密钥吗?</translation>
+        <translation type="vanished">确定要删除该密钥吗?</translation>
     </message>
     <message>
         <location filename="../key_list_dlg.cpp" line="382"/>
@@ -12407,7 +12754,7 @@ Use %2</source>
     <message>
         <location filename="../key_man_dlg.cpp" line="1205"/>
         <source>Public key</source>
-        <translation></translation>
+        <translation>公钥</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1209"/>
@@ -12416,8 +12763,17 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1216"/>
-        <source>Key encapsulate</source>
+        <source>Key Encapsulation</source>
         <translation>密钥封装</translation>
+    </message>
+    <message>
+        <location filename="../key_man_dlg.cpp" line="1231"/>
+        <source>Key Decapsulation</source>
+        <translation>密钥解封装</translation>
+    </message>
+    <message>
+        <source>Key encapsulate</source>
+        <translation type="vanished">密钥封装</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1217"/>
@@ -12430,9 +12786,8 @@ Use %2</source>
         <translation>执行时生成</translation>
     </message>
     <message>
-        <location filename="../key_man_dlg.cpp" line="1231"/>
         <source>Key decapsulate</source>
-        <translation>密钥解封装</translation>
+        <translation type="vanished">密钥解封装</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1240"/>
@@ -12653,8 +13008,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.ui" line="1057"/>
+        <source>Store private keys unencrypted (for testing only)</source>
+        <translation>以未加密方式存储私钥(仅用于测试)</translation>
+    </message>
+    <message>
         <source>Private keys are not encrypted for testing purposes</source>
-        <translation>测试用途,私钥不会被加密</translation>
+        <translation type="vanished">测试用途,私钥不会被加密</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.ui" line="637"/>
@@ -12851,9 +13210,8 @@ Use %2</source>
         <translation>管理</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="208"/>
         <source>Check if the private key and public key pair are correct</source>
-        <translation>检查私钥与公钥是否为一对</translation>
+        <translation type="vanished">检查私钥与公钥是否为一对</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="209"/>
@@ -12871,9 +13229,8 @@ Use %2</source>
         <translation>加密私钥文件</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="212"/>
         <source>Decrypting an encrypted private key</source>
-        <translation>解密已加密的私钥</translation>
+        <translation type="vanished">解密已加密的私钥</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="214"/>
@@ -12940,9 +13297,8 @@ Use %2</source>
         <translation>请浏览公钥</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="232"/>
         <source>Find a encrypted private key</source>
-        <translation>请浏览加密的私钥</translation>
+        <translation type="vanished">请浏览加密的私钥</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="233"/>
@@ -13039,19 +13395,16 @@ Use %2</source>
         <translation type="vanished">删除失败 [%1:%2]</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="700"/>
         <source>Enter the name you want to change</source>
-        <translation>请输入新名称</translation>
+        <translation type="vanished">请输入新名称</translation>
     </message>
     <message>
         <source>fail to rename</source>
         <translation type="vanished">重命名失败</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="813"/>
-        <location filename="../key_pair_man_dlg.cpp" line="858"/>
         <source>Do you want to change the original key to the changed key?</source>
-        <translation>是否用更改后的密钥替换原密钥?</translation>
+        <translation type="vanished">是否用更改后的密钥替换原密钥?</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="817"/>
@@ -13082,6 +13435,32 @@ Use %2</source>
     <message>
         <source>fail to write: %1</source>
         <translation type="vanished">写入文件失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="208"/>
+        <source>Check whether the private key and public key match</source>
+        <translation>检查私钥与公钥是否匹配</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="212"/>
+        <source>Decrypt an encrypted private key</source>
+        <translation>解密加密的私钥</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="232"/>
+        <source>Find an encrypted private key</source>
+        <translation>查找加密私钥</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="700"/>
+        <source>Enter a new name</source>
+        <translation>请输入新名称</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="813"/>
+        <location filename="../key_pair_man_dlg.cpp" line="858"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>是否用修改后的密钥替换原始密钥?</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="1153"/>
@@ -13156,7 +13535,7 @@ Use %2</source>
     <message>
         <location filename="../lcn_info_dlg.ui" line="37"/>
         <source>BERStudio License Information</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudio 许可证信息</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="102"/>
@@ -13195,7 +13574,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="332"/>
-        <source>Don't show this message again for now</source>
+        <source>Don&apos;t show this message again for now</source>
         <translation>暂时不再显示此消息</translation>
     </message>
     <message>
@@ -13215,7 +13594,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="770"/>
+        <location filename="../lcn_info_dlg.cpp" line="767"/>
         <source>Get</source>
         <translation>获取</translation>
     </message>
@@ -13262,17 +13641,17 @@ Use %2</source>
         <translation type="vanished">请输入电子邮件</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="559"/>
+        <location filename="../lcn_info_dlg.cpp" line="556"/>
         <source>Please enter a license key</source>
         <translation>请输入许可证密钥</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="568"/>
+        <location filename="../lcn_info_dlg.cpp" line="565"/>
         <source>failed to get license %1 : %2</source>
         <translation>获取许可证失败 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="704"/>
+        <location filename="../lcn_info_dlg.cpp" line="701"/>
         <source>failed to renew license %1 : %2</source>
         <translation>更新许可证失败 %1 : %2</translation>
     </message>
@@ -13281,54 +13660,59 @@ Use %2</source>
         <translation type="vanished">BerEditor 为未授权版本</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="131"/>
+        <location filename="../lcn_info_dlg.cpp" line="114"/>
+        <source>This %1 is a licensed version</source>
+        <translation>此 %1 为授权版本</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="128"/>
         <source>[Expired:%1]</source>
         <translation>[到期日期: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="139"/>
+        <location filename="../lcn_info_dlg.cpp" line="136"/>
         <source>[No license]</source>
         <translation>[无许可证]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="223"/>
+        <location filename="../lcn_info_dlg.cpp" line="220"/>
         <source>Notice: </source>
         <translation>通知:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="552"/>
+        <location filename="../lcn_info_dlg.cpp" line="549"/>
         <source>Please enter an email</source>
         <translation>请输入电子邮件</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="579"/>
+        <location filename="../lcn_info_dlg.cpp" line="576"/>
         <source>failed to parse license [%1]</source>
         <translation>解析许可证失败: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="587"/>
+        <location filename="../lcn_info_dlg.cpp" line="584"/>
         <source>The license is not valid:%1</source>
         <translation>许可证无效: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="599"/>
-        <location filename="../lcn_info_dlg.cpp" line="715"/>
+        <location filename="../lcn_info_dlg.cpp" line="596"/>
+        <location filename="../lcn_info_dlg.cpp" line="712"/>
         <source>Your current license has a longer usage period.</source>
         <translation>当前许可证的有效期更长。</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="617"/>
-        <location filename="../lcn_info_dlg.cpp" line="740"/>
+        <location filename="../lcn_info_dlg.cpp" line="614"/>
+        <location filename="../lcn_info_dlg.cpp" line="737"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>许可证已更改。是否重新启动以应用?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="638"/>
+        <location filename="../lcn_info_dlg.cpp" line="635"/>
         <source>An email address is required to issue a free license.</source>
         <translation>申请免费许可证需要电子邮件地址</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="643"/>
+        <location filename="../lcn_info_dlg.cpp" line="640"/>
         <source>Would you like to request a free license?</source>
         <translation>是否申请免费许可证?</translation>
     </message>
@@ -13337,54 +13721,49 @@ Use %2</source>
         <translation type="vanished">请输入邮件</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="650"/>
+        <location filename="../lcn_info_dlg.cpp" line="647"/>
         <source>failed to get free license %1 : %2</source>
         <translation>获取免费许可证失败 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="663"/>
+        <location filename="../lcn_info_dlg.cpp" line="660"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>免费许可证已签发。是否重新启动?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="692"/>
+        <location filename="../lcn_info_dlg.cpp" line="689"/>
         <source>There is currently no license.</source>
         <translation>当前没有许可证</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="766"/>
+        <location filename="../lcn_info_dlg.cpp" line="763"/>
         <source>Find</source>
         <translation>浏览</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="728"/>
+        <location filename="../lcn_info_dlg.cpp" line="725"/>
         <source>License is invalid : %1</source>
         <translation>许可证无效: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
-        <source>This %1 is licensed version</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
+        <location filename="../lcn_info_dlg.cpp" line="119"/>
         <source>This %1 is an unlicensed version</source>
-        <translation type="unfinished"></translation>
+        <translation>此 %1 为未授权版本</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="749"/>
+        <location filename="../lcn_info_dlg.cpp" line="746"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>是否移除无效的许可证?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="756"/>
+        <location filename="../lcn_info_dlg.cpp" line="753"/>
         <source>Remove invalid license settings</source>
         <translation>移除无效的许可证设置</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="453"/>
-        <location filename="../lcn_info_dlg.cpp" line="543"/>
-        <location filename="../lcn_info_dlg.cpp" line="684"/>
+        <location filename="../lcn_info_dlg.cpp" line="450"/>
+        <location filename="../lcn_info_dlg.cpp" line="540"/>
+        <location filename="../lcn_info_dlg.cpp" line="681"/>
         <source>This service is not yet supported.</source>
         <translation>尚不支持此服务</translation>
     </message>
@@ -13469,6 +13848,21 @@ Use %2</source>
         <translation>请输入 URI</translation>
     </message>
     <message>
+        <location filename="../link_man_dlg.cpp" line="94"/>
+        <source>URI is not an HTTP link</source>
+        <translation>URI 不是 HTTP 链接</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.cpp" line="121"/>
+        <source>Do you want to remove it?</source>
+        <translation>是否移除?</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.cpp" line="129"/>
+        <source>Do you want to clear all items?</source>
+        <translation>是否清除所有项目?</translation>
+    </message>
+    <message>
         <location filename="../link_man_dlg.cpp" line="80"/>
         <source>Enter a name</source>
         <translation>请输入名称</translation>
@@ -13479,9 +13873,8 @@ Use %2</source>
         <translation>类型</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="94"/>
         <source>URI is not http link</source>
-        <translation>URI 不是 http 或 https</translation>
+        <translation type="vanished">URI 不是 http 或 https</translation>
     </message>
     <message>
         <location filename="../link_man_dlg.cpp" line="117"/>
@@ -13489,14 +13882,12 @@ Use %2</source>
         <translation>请选择 URI</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="121"/>
         <source>Are you sure to remove?</source>
-        <translation>确定要移除吗?</translation>
+        <translation type="vanished">确定要移除吗?</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="129"/>
         <source>Are you sure to clear all?</source>
-        <translation>确定要全部删除吗?</translation>
+        <translation type="vanished">确定要全部删除吗?</translation>
     </message>
 </context>
 <context>
@@ -13832,9 +14223,8 @@ Use %2</source>
         <translation>清除日志</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="774"/>
         <source>Halt Log</source>
-        <translation>停止日志</translation>
+        <translation type="vanished">停止日志</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="788"/>
@@ -13924,7 +14314,7 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="926"/>
         <source>Quit BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>退出 BERStudio</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="947"/>
@@ -14022,6 +14412,11 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="718"/>
         <source>ACME client</source>
         <translation>ACME 客户端</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="774"/>
+        <source>Pause Log</source>
+        <translation>暂停日志</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="825"/>
@@ -14272,9 +14667,8 @@ Use %2</source>
         <translation>对称密钥列表及管理</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1337"/>
         <source>Cryptography Algorithm Valication Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1300"/>
@@ -14282,12 +14676,10 @@ Use %2</source>
         <translation>SSL 检查(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1931"/>
         <source>This file is Public Key. Open it as Public Key?</source>
-        <translation>此文件是公钥。是否以公钥打开?</translation>
+        <translation type="vanished">此文件是公钥。是否以公钥打开?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1945"/>
         <location filename="../mainwindow.cpp" line="1975"/>
         <location filename="../mainwindow.cpp" line="2022"/>
         <location filename="../mainwindow.cpp" line="2052"/>
@@ -14308,9 +14700,8 @@ Use %2</source>
         <translation>无效的私钥</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2008"/>
         <source>This file is Private Key. Open it as Private Key?</source>
-        <translation>此文件是私钥。是否以私钥打开?</translation>
+        <translation type="vanished">此文件是私钥。是否以私钥打开?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2036"/>
@@ -14332,9 +14723,8 @@ Use %2</source>
         <translation>是否恢复为初始工具栏状态?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4150"/>
         <source>You have changed toolbar settings. Restart to apply it?</source>
-        <translation>工具栏设置已更改。是否重新启动?</translation>
+        <translation type="vanished">工具栏设置已更改。是否重新启动?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4183"/>
@@ -14349,9 +14739,8 @@ Use %2</source>
         <translation>保存文件失败: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4215"/>
         <source>Do you want to overwrite %1 file?</source>
-        <translation>是否覆盖文件(%1)?</translation>
+        <translation type="vanished">是否覆盖文件(%1)?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4262"/>
@@ -14413,12 +14802,11 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="1521"/>
         <source>BERStudio manual</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudio 手册</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1526"/>
         <source>Bug or Issue Report</source>
-        <translation>报告错误或问题</translation>
+        <translation type="vanished">报告错误或问题</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1532"/>
@@ -14433,12 +14821,12 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="1538"/>
         <source>&amp;About BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>关于 BERStudio(&amp;A)</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1541"/>
         <source>About BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>关于 BERStudio</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2083"/>
@@ -14446,9 +14834,8 @@ Use %2</source>
         <translation>此消息不是 CMS</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2229"/>
         <source>The BER is TTLV format. Do you open as TTLV format?</source>
-        <translation>此 BER 为 TTLV 格式。是否以 TTLV 格式打开?</translation>
+        <translation type="vanished">此 BER 为 TTLV 格式。是否以 TTLV 格式打开?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2238"/>
@@ -14566,6 +14953,11 @@ Use %2</source>
         <translation>PDF 签名(&amp;P)</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="1337"/>
+        <source>Cryptography Algorithm Validation Program</source>
+        <translation>Cryptography Algorithm Validation Program</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="1368"/>
         <source>OCSP Client Tool</source>
         <translation>OCSP 客户端工具</translation>
@@ -14646,9 +15038,8 @@ Use %2</source>
         <translation>日志(&amp;L)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1498"/>
         <source>Halt logging in the log tab</source>
-        <translation>停止日志标签页的日志</translation>
+        <translation type="vanished">停止日志标签页的日志</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1506"/>
@@ -14699,6 +15090,26 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="1906"/>
         <source>Invalid CSR file</source>
         <translation>错误的 CSR 文件</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1931"/>
+        <source>This file is a Public Key. Open it as Public Key?</source>
+        <translation>该文件为公钥。是否以公钥打开?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1945"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>是否用修改后的密钥替换原始密钥?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2008"/>
+        <source>This file is a Private Key. Open it as Private Key?</source>
+        <translation>该文件为私钥。是否以私钥打开?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2229"/>
+        <source>This data is in TTLV format. Open it as TTLV?</source>
+        <translation>该数据为 TTLV 格式。是否以 TTLV 打开?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3090"/>
@@ -14805,6 +15216,26 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="1480"/>
         <source>&amp;Settings</source>
         <translation>设置(&amp;S)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1498"/>
+        <source>Pause logging in the log tab</source>
+        <translation>暂停日志选项卡中的日志记录</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1526"/>
+        <source>Report a Bug or Issue</source>
+        <translation>报告错误或问题</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="4150"/>
+        <source>Toolbar settings changed. Restart now to apply it?</source>
+        <translation>工具栏设置已更改。是否立即重新启动以应用?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="4215"/>
+        <source>Do you want to overwrite %1?</source>
+        <translation>是否覆盖 %1?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4399"/>
@@ -15107,14 +15538,18 @@ Use %2</source>
         <translation>创建 BER</translation>
     </message>
     <message>
+        <location filename="../make_ber_dlg.ui" line="38"/>
+        <source>More Types</source>
+        <translation>更多类型</translation>
+    </message>
+    <message>
         <location filename="../make_ber_dlg.ui" line="45"/>
         <source>Basic Encoding Rules Encode</source>
         <translation>Basic Encoding Rule 编码器</translation>
     </message>
     <message>
-        <location filename="../make_ber_dlg.ui" line="38"/>
         <source>More Type</source>
-        <translation>附加类型</translation>
+        <translation type="vanished">附加类型</translation>
     </message>
     <message>
         <location filename="../make_ber_dlg.ui" line="89"/>
@@ -15380,8 +15815,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="418"/>
-        <source>Insert DN</source>
+        <source>Enter DN</source>
         <translation>请输入 DN</translation>
+    </message>
+    <message>
+        <source>Insert DN</source>
+        <translation type="vanished">请输入 DN</translation>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="469"/>
@@ -15975,13 +16414,21 @@ Use %2</source>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="44"/>
-        <source>Enter a confirm password</source>
-        <translation>必须输入确认密码</translation>
+        <source>Confirm the password</source>
+        <translation>请确认密码</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="50"/>
+        <source>Passwords do not match</source>
+        <translation>密码不匹配</translation>
+    </message>
+    <message>
+        <source>Enter a confirm password</source>
+        <translation type="vanished">必须输入确认密码</translation>
+    </message>
+    <message>
         <source>Password and Confirm are different</source>
-        <translation>密码与确认密码不一致</translation>
+        <translation type="vanished">密码与确认密码不一致</translation>
     </message>
 </context>
 <context>
@@ -16396,7 +16843,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.cpp" line="878"/>
         <location filename="../ocsp_client_dlg.cpp" line="1100"/>
         <source>No request available</source>
-        <translation></translation>
+        <translation>没有可用的请求</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1048"/>
@@ -16404,9 +16851,8 @@ Use %2</source>
         <translation>获取 CA 失败 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
         <source>failed to request : %1)</source>
-        <translation>请求失败: %1</translation>
+        <translation type="vanished">请求失败: %1</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1255"/>
@@ -16458,6 +16904,16 @@ Use %2</source>
         <translation>请求编码失败: %1</translation>
     </message>
     <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
+        <source>Enter OCSP URL</source>
+        <translation>请输入 OCSP URL</translation>
+    </message>
+    <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
+        <source>failed to request : %1</source>
+        <translation>请求失败: %1</translation>
+    </message>
+    <message>
         <location filename="../ocsp_client_dlg.cpp" line="1120"/>
         <source>OCSP message sent</source>
         <translation>已发送 OCSP 消息</translation>
@@ -16466,6 +16922,11 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.cpp" line="1124"/>
         <source>failed to send a request to OCSP server: %1</source>
         <translation>向 OCSP 服务器发送请求失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
+        <source>find an OCSP server certificate</source>
+        <translation>查找 OCSP 服务器证书</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1243"/>
@@ -16536,9 +16997,8 @@ Use %2</source>
         <translation type="vanished">请求编码失败: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
         <source>Insert OCSP URL</source>
-        <translation>请输入 OCSP URL</translation>
+        <translation type="vanished">请输入 OCSP URL</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -16554,9 +17014,8 @@ Use %2</source>
         <translation>请浏览 OCSP 服务器证书</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
         <source>find a OCSP server certificate</source>
-        <translation>请浏览 OCSP 服务器证书</translation>
+        <translation type="vanished">请浏览 OCSP 服务器证书</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="899"/>
@@ -16787,7 +17246,7 @@ Use %2</source>
     <message>
         <location filename="../oid_info_dlg.cpp" line="59"/>
         <location filename="../oid_info_dlg.cpp" line="61"/>
-        <location filename="../oid_info_dlg.cpp" line="247"/>
+        <location filename="../oid_info_dlg.cpp" line="246"/>
         <source>Object Identifier</source>
         <translation>对象标识符</translation>
     </message>
@@ -16807,47 +17266,55 @@ Use %2</source>
         <translation>数字标识符</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="185"/>
+        <location filename="../oid_info_dlg.cpp" line="184"/>
         <source>OID config file not set</source>
         <translation>未设置 OID 配置文件</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="191"/>
-        <source>Enter a OID value</source>
+        <location filename="../oid_info_dlg.cpp" line="190"/>
+        <source>Enter an OID value</source>
         <translation>请输入 OID 值</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="198"/>
+        <location filename="../oid_info_dlg.cpp" line="223"/>
+        <source>OID(%1) has been added successfully</source>
+        <translation>OID(%1) 已成功添加</translation>
+    </message>
+    <message>
+        <source>Enter a OID value</source>
+        <translation type="vanished">请输入 OID 值</translation>
+    </message>
+    <message>
+        <location filename="../oid_info_dlg.cpp" line="197"/>
         <source>Enter a short name</source>
         <translation>请输入短名称(Short Name)</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="207"/>
+        <location filename="../oid_info_dlg.cpp" line="206"/>
         <source>OID %1 has already been created</source>
         <translation>OID %1 已创建</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="213"/>
+        <location filename="../oid_info_dlg.cpp" line="212"/>
         <source>SN %1 has already been used</source>
         <translation>短名称 %1 已被使用</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="220"/>
+        <location filename="../oid_info_dlg.cpp" line="219"/>
         <source>failed to create OID</source>
         <translation>创建 OID 失败</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="224"/>
         <source>OID(%1) has beed added successfully</source>
-        <translation>OID(%1) 创建成功</translation>
+        <translation type="vanished">OID(%1) 创建成功</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="249"/>
+        <location filename="../oid_info_dlg.cpp" line="248"/>
         <source>Hex value</source>
         <translation>十六进制值</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="251"/>
+        <location filename="../oid_info_dlg.cpp" line="250"/>
         <source>String value</source>
         <translation>字符值</translation>
     </message>
@@ -17498,11 +17965,31 @@ Use %2</source>
         <translation>CMS 验证失败: %1(%2)</translation>
     </message>
     <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2030"/>
+        <source>The PDF is already encrypted</source>
+        <translation>该 PDF 已加密</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2036"/>
+        <source>This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?</source>
+        <translation>此 PDF 已签名。加密将使签名失效。是否继续?</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2133"/>
+        <source>The PDF is not encrypted</source>
+        <translation>该 PDF 未加密</translation>
+    </message>
+    <message>
         <location filename="../pdf_signer_dlg.cpp" line="2433"/>
         <location filename="../pdf_signer_dlg.cpp" line="2506"/>
         <location filename="../pdf_signer_dlg.cpp" line="2652"/>
         <source>Select a PDF file</source>
         <translation>请选择 PDF 文件</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2685"/>
+        <source>DocTSP appended successfully</source>
+        <translation>DocTSP 已成功追加</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2805"/>
@@ -17523,14 +18010,12 @@ Use %2</source>
         <translation>获取 PDF 信息失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2030"/>
         <source>It&apos;s already encrypted</source>
-        <translation>已加密</translation>
+        <translation type="vanished">已加密</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2036"/>
         <source>There is an electronic signature. Encryption will result in a signature mismatch. Would you like to continue?</source>
-        <translation>存在电子签名。加密将导致签名值不匹配。是否继续?</translation>
+        <translation type="vanished">存在电子签名。加密将导致签名值不匹配。是否继续?</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2064"/>
@@ -17543,9 +18028,8 @@ Use %2</source>
         <translation>PDF 加密失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2133"/>
         <source>It is not encrypted</source>
-        <translation>未加密</translation>
+        <translation type="vanished">未加密</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2139"/>
@@ -17604,9 +18088,8 @@ Use %2</source>
         <translation>获取 CMS 内容失败: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2685"/>
         <source>append DocTSP successfully</source>
-        <translation>添加文档时间戳成功</translation>
+        <translation type="vanished">添加文档时间戳成功</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2736"/>
@@ -17986,6 +18469,11 @@ Use %2</source>
         <translation>EnvelopedData 生成失败 [%1]</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="622"/>
+        <source>This message is not of SignedData type[Type:%1]</source>
+        <translation>该消息不是 SignedData 类型[类型:%1]</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="695"/>
         <source>VerifyData Success</source>
         <translation>VerifyData 成功</translation>
@@ -18035,9 +18523,8 @@ Use %2</source>
         <translation>请选择接收者用证书</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="806"/>
         <source>failed to develop data: %1(%2)</source>
-        <translation>DevelopData 失败: %1(%2)</translation>
+        <translation type="vanished">DevelopData 失败: %1(%2)</translation>
     </message>
     <message>
         <source>This message is not SignedData type[Type:%1]</source>
@@ -18053,9 +18540,8 @@ Use %2</source>
         <translation>错误的私钥</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="802"/>
         <source>DevelopedData Success</source>
-        <translation>DevelopedData 成功</translation>
+        <translation type="vanished">DevelopedData 成功</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="526"/>
@@ -18070,9 +18556,8 @@ Only RSA is supported.</source>
         <translation>不支持此密钥算法(%1)。仅支持 RSA</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="622"/>
         <source>This message is not signed data type[Type:%1]</source>
-        <translation>此消息不是 SignedData 类型[类型:%1]</translation>
+        <translation type="vanished">此消息不是 SignedData 类型[类型:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="699"/>
@@ -18080,9 +18565,8 @@ Only RSA is supported.</source>
         <translation>SignedData 验证失败: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="741"/>
         <source>This message is not enveloped data type[Type:%1]</source>
-        <translation>此消息不是 EnvelopedData 类型[类型:%1]</translation>
+        <translation type="vanished">此消息不是 EnvelopedData 类型[类型:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="836"/>
@@ -18137,6 +18621,21 @@ Only RSA is supported.</source>
         <translation>是否在不指定证书的情况下继续?</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="741"/>
+        <source>This message is not of EnvelopedData type[Type:%1]</source>
+        <translation>该消息不是 EnvelopedData 类型[类型:%1]</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="802"/>
+        <source>Enveloped data decrypted</source>
+        <translation>已解密 Enveloped 数据</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="806"/>
+        <source>failed to decrypt enveloped data: %1(%2)</source>
+        <translation>解密 Enveloped 数据失败: %1(%2)</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="1035"/>
         <source>Private key type is %1</source>
         <translation>私钥类型为 %1</translation>
@@ -18152,6 +18651,11 @@ Only RSA is supported.</source>
         <translation>没有数据</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="1685"/>
+        <source>Unsupported CMS type[%1]</source>
+        <translation>不支持的 CMS 类型[%1]</translation>
+    </message>
+    <message>
         <source>fail to write file: %1</source>
         <translation type="vanished">写入文件失败: %1</translation>
     </message>
@@ -18160,9 +18664,8 @@ Only RSA is supported.</source>
         <translation type="vanished">数据文件[%1]已保存</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1474"/>
         <source>This message is not data type[Type:%1]</source>
-        <translation>此消息不是 Data 类型[类型:%1]</translation>
+        <translation type="vanished">此消息不是 Data 类型[类型:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="1497"/>
@@ -18171,9 +18674,8 @@ Only RSA is supported.</source>
         <translation>%1 成功</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1536"/>
         <source>This message is not digest type[Type:%1]</source>
-        <translation>此消息不是 Digest 类型[类型:%1]</translation>
+        <translation type="vanished">此消息不是 Digest 类型[类型:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="1094"/>
@@ -18206,14 +18708,23 @@ Only RSA is supported.</source>
         <translation>生成数据失败 [%1]</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="1474"/>
+        <source>This message is not of Data type[Type:%1]</source>
+        <translation>该消息不是 Data 类型[类型:%1]</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="1536"/>
+        <source>This message is not of DigestData type[Type:%1]</source>
+        <translation>该消息不是 DigestData 类型[类型:%1]</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="1543"/>
         <source>Failed to get digest [%1]</source>
         <translation>获取摘要失败 [%1]</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1685"/>
         <source>not supported CMS type[%1]</source>
-        <translation>不支持的 CMS 类型[%1]</translation>
+        <translation type="vanished">不支持的 CMS 类型[%1]</translation>
     </message>
 </context>
 <context>
@@ -19546,7 +20057,7 @@ Only RSA is supported.</source>
         <location filename="../scep_client_dlg.cpp" line="708"/>
         <location filename="../scep_client_dlg.cpp" line="881"/>
         <source>Only RSA CA certificates are supported.</source>
-        <translation type="unfinished"></translation>
+        <translation>仅支持 RSA CA 证书。</translation>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="751"/>
@@ -19556,8 +20067,12 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="1119"/>
+        <source>failed to make GetCRL request: %1</source>
+        <translation>创建 GetCRL 请求失败: %1</translation>
+    </message>
+    <message>
         <source>failed to make to get crl: %1</source>
-        <translation>读取 CRL 信息失败: %1</translation>
+        <translation type="vanished">读取 CRL 信息失败: %1</translation>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="1234"/>
@@ -20068,9 +20583,8 @@ Only RSA is supported.</source>
         <translation>请浏览受信任的 CA 证书</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="345"/>
         <source>Enter a URL (ex https://www.google.com, www.naver.com)</source>
-        <translation>请输入 URL(例 https://www.google.com, www.naver.com)</translation>
+        <translation type="vanished">请输入 URL(例 https://www.google.com, www.naver.com)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="487"/>
@@ -20083,9 +20597,8 @@ Only RSA is supported.</source>
         <translation>请选择客户端证书</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="854"/>
         <source>Insert URL</source>
-        <translation>请输入 URL</translation>
+        <translation type="vanished">请输入 URL</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="872"/>
@@ -20147,9 +20660,8 @@ Only RSA is supported.</source>
         <translation type="vanished">获取根 CA 失败 : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="968"/>
         <source>This ceriticate is not root( DN: %1)</source>
-        <translation>此证书不是根证书(DN: %1)</translation>
+        <translation type="vanished">此证书不是根证书(DN: %1)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="977"/>
@@ -20201,6 +20713,21 @@ Only RSA is supported.</source>
     <message>
         <source>fail to mkdir:%1</source>
         <translation type="vanished">创建路径失败: %1</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="345"/>
+        <source>Enter a URL (e.g. https://www.google.com, www.naver.com)</source>
+        <translation>请输入 URL(例如 https://www.google.com, www.naver.com)</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="854"/>
+        <source>Enter URL</source>
+        <translation>请输入 URL</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="968"/>
+        <source>This certificate is not a root certificate (DN: %1)</source>
+        <translation>该证书不是根证书(DN: %1)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="1320"/>
@@ -20778,9 +21305,8 @@ Only RSA is supported.</source>
         <translation>请输入共享密钥</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="217"/>
         <source>Enter a shared number</source>
-        <translation>请输入拆分数量</translation>
+        <translation type="vanished">请输入拆分数量</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="224"/>
@@ -20799,9 +21325,23 @@ Only RSA is supported.</source>
         <translation>没有输入值或输入类型不正确</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="264"/>
         <source>Prime value must be greater to the source value</source>
-        <translation>素数必须大于输入值</translation>
+        <translation type="vanished">素数必须大于输入值</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="188"/>
+        <source>%1 has already been added</source>
+        <translation>%1 已添加</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="217"/>
+        <source>Enter the number of shares</source>
+        <translation>请输入份额数量</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="264"/>
+        <source>Prime value must be greater than the source value</source>
+        <translation>素数值必须大于源值</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="272"/>
@@ -20835,8 +21375,12 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="486"/>
+        <source>Enter a prime value</source>
+        <translation>请输入素数值</translation>
+    </message>
+    <message>
         <source>Insert a prime value</source>
-        <translation>请输入素数</translation>
+        <translation type="vanished">请输入素数</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="502"/>
@@ -20882,9 +21426,8 @@ Only RSA is supported.</source>
         <translation type="vanished">请输入共享密钥</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="188"/>
         <source>%1 is already added</source>
-        <translation>%1 已添加</translation>
+        <translation type="vanished">%1 已添加</translation>
     </message>
     <message>
         <source>Insert source value</source>
@@ -20967,6 +21510,11 @@ Only RSA is supported.</source>
         <translation>启动时使用日志标签页</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="199"/>
+        <source>Expand OCTET STRING and BIT STRING automatically</source>
+        <translation>自动展开 OCTET STRING 和 BIT STRING</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="264"/>
         <source>Advanced</source>
         <translation>高级</translation>
@@ -20993,6 +21541,16 @@ Only RSA is supported.</source>
         <translation>语言(需要重启)</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="487"/>
+        <source>Allow changing the original key pair</source>
+        <translation>允许更改原始密钥对</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="504"/>
+        <source>Use fixed hex and bit value area</source>
+        <translation>使用固定的十六进制和位值区域</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="364"/>
         <source>The size of the file to be read at one time</source>
         <translation>一次可读取的文件大小</translation>
@@ -21013,9 +21571,8 @@ Only RSA is supported.</source>
         <translation>默认勾选使用 CertMan</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="199"/>
         <source>OCTET STRING and BIT STRING automatic expansion</source>
-        <translation>自动展开 OCTET STRING 和 BIT STRING</translation>
+        <translation type="vanished">自动展开 OCTET STRING 和 BIT STRING</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="235"/>
@@ -21028,9 +21585,8 @@ Only RSA is supported.</source>
         <translation>文件读取大小</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="504"/>
         <source>Use fixed hex  and bit value area</source>
-        <translation>固定十六进制及位串信息宽度</translation>
+        <translation type="vanished">固定十六进制及位串信息宽度</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="511"/>
@@ -21038,9 +21594,8 @@ Only RSA is supported.</source>
         <translation>字符</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="487"/>
         <source>Support for changing original keypair</source>
-        <translation>支持更改原始密钥对</translation>
+        <translation type="vanished">支持更改原始密钥对</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="533"/>
@@ -21063,9 +21618,13 @@ Only RSA is supported.</source>
         <translation>确定</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="133"/>
         <source>You have changed language. Restart to apply it?</source>
-        <translation>语言已更改。是否重新启动以应用?</translation>
+        <translation type="vanished">语言已更改。是否重新启动以应用?</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.cpp" line="133"/>
+        <source>Language changed. Restart now to apply it?</source>
+        <translation>语言已更改。是否立即重新启动以应用?</translation>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="144"/>
@@ -21236,7 +21795,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="269"/>
         <location filename="../sign_verify_dlg.ui" line="751"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="25"/>
@@ -21303,7 +21862,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="256"/>
         <location filename="../sign_verify_dlg.ui" line="926"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>Base64</source>
@@ -21313,7 +21872,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="282"/>
         <location filename="../sign_verify_dlg.ui" line="807"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="1353"/>
@@ -21496,8 +22055,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="912"/>
-        <source>You have to find src file</source>
+        <source>Select a source file</source>
         <translation>请选择源文件</translation>
+    </message>
+    <message>
+        <source>You have to find src file</source>
+        <translation type="vanished">请选择源文件</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="954"/>
@@ -21734,7 +22297,7 @@ Use %2</source>
     <message>
         <location filename="../tsp_client_dlg.ui" line="627"/>
         <source>PKCS#7</source>
-        <translation type="unfinished"></translation>
+        <translation>PKCS#7</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.ui" line="760"/>
@@ -21820,9 +22383,8 @@ Use %2</source>
         <translation>没有输入值</translation>
     </message>
     <message>
-        <location filename="../tsp_client_dlg.cpp" line="315"/>
         <source>Insert TSP URL</source>
-        <translation>请输入 TSP URL</translation>
+        <translation type="vanished">请输入 TSP URL</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -21860,6 +22422,11 @@ Use %2</source>
         <translation>TSP 消息已编码</translation>
     </message>
     <message>
+        <location filename="../tsp_client_dlg.cpp" line="315"/>
+        <source>Enter TSP URL</source>
+        <translation>请输入 TSP URL</translation>
+    </message>
+    <message>
         <location filename="../tsp_client_dlg.cpp" line="335"/>
         <source>Enter a username</source>
         <translation>请输入名称</translation>
@@ -21878,6 +22445,11 @@ Use %2</source>
         <location filename="../tsp_client_dlg.cpp" line="373"/>
         <source>failed to send a request to TSP server: %1 (STATUS: %2)</source>
         <translation>向 TSP 服务器发送请求失败: %1 (状态: %2)</translation>
+    </message>
+    <message>
+        <location filename="../tsp_client_dlg.cpp" line="448"/>
+        <source>Response verified successfully</source>
+        <translation>响应验证成功</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="452"/>
@@ -21925,9 +22497,8 @@ Use %2</source>
         <translation type="obsolete">请浏览 OCSP 服务器证书</translation>
     </message>
     <message>
-        <location filename="../tsp_client_dlg.cpp" line="448"/>
         <source>verify reponse successfully</source>
-        <translation>验证成功</translation>
+        <translation type="vanished">验证成功</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="509"/>
@@ -22199,14 +22770,18 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="275"/>
-        <source>Insert KMIP URL</source>
+        <source>Enter KMIP URL</source>
         <translation>请输入 KMIP URL</translation>
+    </message>
+    <message>
+        <source>Insert KMIP URL</source>
+        <translation type="vanished">请输入 KMIP URL</translation>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="282"/>
         <location filename="../ttlv_client_dlg.cpp" line="655"/>
         <source>No request available</source>
-        <translation></translation>
+        <translation>没有可用的请求</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -22622,6 +23197,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_encoder_dlg.cpp" line="735"/>
+        <location filename="../ttlv_encoder_dlg.cpp" line="892"/>
+        <location filename="../ttlv_encoder_dlg.cpp" line="992"/>
         <location filename="../ttlv_encoder_dlg.cpp" line="1376"/>
         <source>Invalid algorithm: %1</source>
         <translation>无效的算法: %1</translation>
@@ -22678,9 +23255,13 @@ Use %2</source>
         <translation>没有选中的节点。</translation>
     </message>
     <message>
-        <location filename="../ttlv_tree_model.cpp" line="755"/>
         <source>The item is not structured</source>
-        <translation>该项目不是结构类型</translation>
+        <translation type="vanished">该项目不是结构类型</translation>
+    </message>
+    <message>
+        <location filename="../ttlv_tree_model.cpp" line="755"/>
+        <source>The item is not a Structure</source>
+        <translation>该项不是 Structure</translation>
     </message>
     <message>
         <location filename="../ttlv_tree_model.cpp" line="760"/>
@@ -23168,9 +23749,13 @@ Use %2</source>
         <translation>全部清除</translation>
     </message>
     <message>
-        <location filename="../vid_dlg.cpp" line="58"/>
         <source>Enter a identity value</source>
-        <translation>请输入身份确认值</translation>
+        <translation type="vanished">请输入身份确认值</translation>
+    </message>
+    <message>
+        <location filename="../vid_dlg.cpp" line="58"/>
+        <source>Enter an identity value</source>
+        <translation>请输入身份值</translation>
     </message>
     <message>
         <location filename="../vid_dlg.cpp" line="59"/>
@@ -23249,6 +23834,11 @@ Use %2</source>
         <translation>比较对象</translation>
     </message>
     <message>
+        <location filename="../x509_compare_dlg.ui" line="303"/>
+        <source>Auto detection X509 type( Certificate, CRL, CSR )</source>
+        <translation>自动检测 X509 类型 ( 证书, CRL, CSR )</translation>
+    </message>
+    <message>
         <location filename="../x509_compare_dlg.ui" line="448"/>
         <source>Show Value</source>
         <translation>显示值</translation>
@@ -23259,9 +23849,8 @@ Use %2</source>
         <translation>比较 BER</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.ui" line="303"/>
         <source>Auto dectection X509 type( Certificate, CRL, CSR )</source>
-        <translation>自动识别 X509 格式( Certificate, CRL,CSR )</translation>
+        <translation type="vanished">自动识别 X509 格式( Certificate, CRL,CSR )</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.ui" line="145"/>
@@ -23322,9 +23911,8 @@ Use %2</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="132"/>
         <source>%1 comparision</source>
-        <translation>%1 比较</translation>
+        <translation type="vanished">%1 比较</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="134"/>
@@ -23444,9 +24032,18 @@ Use %2</source>
         <translation>颁发者名称</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="103"/>
         <source>Both files A and B already exist</source>
-        <translation>A 文件和 B 文件已存在</translation>
+        <translation type="vanished">A 文件和 B 文件已存在</translation>
+    </message>
+    <message>
+        <location filename="../x509_compare_dlg.cpp" line="103"/>
+        <source>Files A and B are already loaded</source>
+        <translation>文件 A 和 B 已加载</translation>
+    </message>
+    <message>
+        <location filename="../x509_compare_dlg.cpp" line="132"/>
+        <source>%1 comparison</source>
+        <translation>%1 比较</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="486"/>
@@ -23552,8 +24149,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="1324"/>
+        <source>File A is not a %1</source>
+        <translation>文件 A 不是 %1</translation>
+    </message>
+    <message>
         <source>This A file is not %1</source>
-        <translation>此 A 文件不是 %1</translation>
+        <translation type="vanished">此 A 文件不是 %1</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="1337"/>

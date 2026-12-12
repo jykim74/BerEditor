@@ -88,9 +88,8 @@
         <translation>証明書ID</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.ui" line="290"/>
         <source>Nonce automatic change</source>
-        <translation>Nonce自動変更</translation>
+        <translation type="vanished">Nonce自動変更</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.ui" line="300"/>
@@ -190,6 +189,11 @@
         <location filename="../acme_client_dlg.ui" line="1023"/>
         <source>View</source>
         <translation>表示</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.ui" line="290"/>
+        <source>Change nonce automatically</source>
+        <translation>Nonceを自動で変更</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.ui" line="368"/>
@@ -307,9 +311,8 @@
         <translation>検証成功</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="931"/>
         <source>Verify fail: %1</source>
-        <translation>検証失敗 : %1</translation>
+        <translation type="vanished">検証失敗 : %1</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1146"/>
@@ -326,9 +329,8 @@
         <translation type="vanished">ACMEサーバーへのリクエスト送信に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1225"/>
         <source>Insert ACME URL</source>
-        <translation>ACME URLを入力してください</translation>
+        <translation type="vanished">ACME URLを入力してください</translation>
     </message>
     <message>
         <source>Enter a email</source>
@@ -357,9 +359,8 @@
         <translation>ペイロードの作成に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2007"/>
         <source>Do you want to save the private key and certificate</source>
-        <translation>秘密鍵と証明書を保存しますか?</translation>
+        <translation type="vanished">秘密鍵と証明書を保存しますか?</translation>
     </message>
     <message>
         <source>failed to save private key and certificate</source>
@@ -516,9 +517,8 @@
         <translation>%1 コマンドを追加しました [%2]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="667"/>
         <source>Change Cert ID as %1?</source>
-        <translation>証明書IDを%1に変更しますか?</translation>
+        <translation type="vanished">証明書IDを%1に変更しますか?</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="1168"/>
@@ -552,6 +552,11 @@
         <translation>レスポンスから公開鍵の取得に失敗しました: %1</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="667"/>
+        <source>Change Cert ID to %1?</source>
+        <translation>証明書IDを %1 に変更しますか?</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="792"/>
         <source>%1 Parsing completed</source>
         <translation>%1 パース完了</translation>
@@ -560,6 +565,11 @@
         <location filename="../acme_client_dlg.cpp" line="794"/>
         <source>%1 failed to parse : %2</source>
         <translation>%1 パース失敗: %2</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="931"/>
+        <source>Verify failed: %1</source>
+        <translation>検証に失敗しました: %1</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="993"/>
@@ -609,6 +619,11 @@
         <translation>ACMEサーバーへのリクエスト送信に失敗しました: %1</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="1225"/>
+        <source>Enter ACME URL</source>
+        <translation>ACME URLを入力してください</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="1269"/>
         <source>Successfully retrieved directory message</source>
         <translation>ディレクトリメッセージの取得に成功しました</translation>
@@ -630,14 +645,42 @@
         <translation>RSA ECDSA EDDSAアルゴリズムのみサポートしています [現在の鍵アルゴリズム: %1]</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1444"/>
-        <source>There is no DNS</source>
-        <translation>DNSがありません</translation>
+        <location filename="../acme_client_dlg.cpp" line="1951"/>
+        <source>Change Nonce to %1?</source>
+        <translation>Nonceを %1 に変更しますか?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="1966"/>
+        <source>Change KID to %1?</source>
+        <translation>KIDを %1 に変更しますか?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2007"/>
+        <source>Do you want to save the private key and certificate?</source>
+        <translation>秘密鍵と証明書を保存しますか?</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2027"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>秘密鍵と証明書を正常に保存しました</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="2066"/>
+        <source>Click Directory first</source>
+        <translation>先に Directory をクリックしてください</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2098"/>
+        <source>Only one DNS name is supported</source>
+        <translation>DNS名は1つのみサポートされています</translation>
+    </message>
+    <message>
+        <source>There is no DNS</source>
+        <translation type="vanished">DNSがありません</translation>
+    </message>
+    <message>
         <source>Only 1 DNS is supported</source>
-        <translation>DNSは1つのみサポートしています</translation>
+        <translation type="vanished">DNSは1つのみサポートしています</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2150"/>
@@ -655,6 +698,11 @@
         <translation>メッセージの生成に成功しました</translation>
     </message>
     <message>
+        <location filename="../acme_client_dlg.cpp" line="1444"/>
+        <source>No DNS name</source>
+        <translation>DNS名がありません</translation>
+    </message>
+    <message>
         <location filename="../acme_client_dlg.cpp" line="1868"/>
         <source>Select %1 URL</source>
         <translation>%1 URLを選択してください</translation>
@@ -670,14 +718,12 @@
         <translation>鍵ペアが変更されました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1951"/>
         <source>Change Nonce as %1?</source>
-        <translation>Nonceを%1に変更しますか?</translation>
+        <translation type="vanished">Nonceを%1に変更しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="1966"/>
         <source>Change KID as %1?</source>
-        <translation>KIDを%1に変更しますか?</translation>
+        <translation type="vanished">KIDを%1に変更しますか?</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2029"/>
@@ -685,9 +731,8 @@
         <translation>秘密鍵と証明書の保存に失敗しました</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2066"/>
         <source>Click the directory</source>
-        <translation>ディレクトリをクリックしてください</translation>
+        <translation type="vanished">ディレクトリをクリックしてください</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="2073"/>
@@ -704,9 +749,8 @@
         <translation type="vanished">秘密鍵と証明書を保存しますか?</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="2027"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>秘密鍵と証明書を正常に保存しました</translation>
+        <translation type="vanished">秘密鍵と証明書を正常に保存しました</translation>
     </message>
     <message>
         <source>faied to save private key and certificate</source>
@@ -733,83 +777,83 @@
     <message>
         <location filename="../ai_assist.cpp" line="216"/>
         <source>OpenAI compatible (Ollama, LM Studio ...)</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenAI互換 (Ollama、LM Studio ...)</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="218"/>
         <source>Claude API (Anthropic)</source>
-        <translation type="unfinished"></translation>
+        <translation>Claude API (Anthropic)</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="246"/>
         <source>Explain node with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AIでノードを説明</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="247"/>
         <source>Diagnose error with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AIでエラーを診断</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="248"/>
         <source>Analyze log with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AIでログを分析</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="249"/>
         <source>AI connection test</source>
-        <translation type="unfinished"></translation>
+        <translation>AI接続テスト</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="252"/>
         <source>AI Assistant</source>
-        <translation type="unfinished"></translation>
+        <translation>AIアシスタント</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="653"/>
         <source>A request is already in progress.</source>
-        <translation type="unfinished"></translation>
+        <translation>既にリクエストを処理中です。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="659"/>
         <source>There is nothing to send.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信する内容がありません。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="668"/>
         <source>Invalid endpoint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なエンドポイント: %1</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="674"/>
         <source>API key is not set. Set it in AI settings or in the %1 environment variable.</source>
-        <translation type="unfinished"></translation>
+        <translation>APIキーが設定されていません。AI設定または環境変数 %1 で設定してください。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="684"/>
         <source>Refusing to send the API key over unencrypted HTTP. Use an https endpoint.</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化されていないHTTPではAPIキーを送信しません。httpsエンドポイントを使用してください。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="769"/>
         <source>The request was canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation>リクエストがキャンセルされました。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="775"/>
         <source>The request timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>リクエストがタイムアウトしました。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="793"/>
         <source>The response has no answer.</source>
-        <translation type="unfinished"></translation>
+        <translation>レスポンスに回答が含まれていません。</translation>
     </message>
     <message>
         <location filename="../ai_assist.cpp" line="843"/>
         <location filename="../ai_assist.cpp" line="856"/>
         <source>(The answer was cut off. Increase Max tokens in AI settings.)</source>
-        <translation type="unfinished"></translation>
+        <translation>(回答が途中で切れました。AI設定で最大トークン数を増やしてください。)</translation>
     </message>
 </context>
 <context>
@@ -817,97 +861,97 @@
     <message>
         <location filename="../ai_dlg.cpp" line="42"/>
         <source>AI is not set up yet. Click Settings to enter the API key or a local server.</source>
-        <translation type="unfinished"></translation>
+        <translation>AIはまだ設定されていません。[設定]をクリックしてAPIキーまたはローカルサーバーを入力してください。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="79"/>
         <source>Text to send (you can edit it)</source>
-        <translation type="unfinished"></translation>
+        <translation>送信するテキスト (編集できます)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="96"/>
         <source>AI answer</source>
-        <translation type="unfinished"></translation>
+        <translation>AIの回答</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="101"/>
         <source>AI answers can be wrong. Check important results against the standards.</source>
-        <translation type="unfinished"></translation>
+        <translation>AIの回答は誤っている場合があります。重要な結果は標準規格と照合してください。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="118"/>
         <source>Settings</source>
-        <translation type="unfinished">設定</translation>
+        <translation>設定</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="119"/>
         <source>Copy answer</source>
-        <translation type="unfinished"></translation>
+        <translation>回答をコピー</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="120"/>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>停止</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="121"/>
         <source>Send</source>
-        <translation type="unfinished">送信</translation>
+        <translation>送信</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="122"/>
         <source>Close</source>
-        <translation type="unfinished">閉じる</translation>
+        <translation>閉じる</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="125"/>
         <source>Send (Ctrl+Enter)</source>
-        <translation type="unfinished"></translation>
+        <translation>送信 (Ctrl+Enter)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="157"/>
         <source>(not set)</source>
-        <translation type="unfinished"></translation>
+        <translation>(未設定)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="160"/>
         <source>When you press Send, the text below is sent to &lt;b&gt;%1&lt;/b&gt; (%2, model %3). Values that may be secret have already been removed.</source>
-        <translation type="unfinished"></translation>
+        <translation>[送信]を押すと、以下のテキストが &lt;b&gt;%1&lt;/b&gt; (%2、モデル %3) に送信されます。機密の可能性がある値は既に削除されています。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="190"/>
         <source>Waiting for the answer... %1 sec</source>
-        <translation type="unfinished"></translation>
+        <translation>回答を待っています... %1 秒</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="206"/>
         <source>There is nothing to send.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信する内容がありません。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="230"/>
         <source>Settings saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>設定を保存しました。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="230"/>
         <source>AI is not set up yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>AIはまだ設定されていません。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="240"/>
         <source>The answer was copied to the clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>回答をクリップボードにコピーしました。</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="257"/>
         <source>Done (%1 sec)</source>
-        <translation type="unfinished"></translation>
+        <translation>完了 (%1 秒)</translation>
     </message>
     <message>
         <location filename="../ai_dlg.cpp" line="265"/>
         <source>Failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>失敗しました: %1</translation>
     </message>
 </context>
 <context>
@@ -915,140 +959,144 @@
     <message>
         <location filename="../ai_settings_dlg.cpp" line="41"/>
         <source>AI Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>AI設定</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="45"/>
         <source>Connection</source>
-        <translation type="unfinished"></translation>
+        <translation>接続</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="51"/>
         <source>Provider</source>
-        <translation type="unfinished"></translation>
+        <translation>プロバイダー</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="55"/>
         <source>Endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>エンドポイント</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="59"/>
         <source>Model</source>
-        <translation type="unfinished"></translation>
+        <translation>モデル</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="66"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>表示</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="69"/>
         <source>API key</source>
-        <translation type="unfinished"></translation>
+        <translation>APIキー</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="77"/>
         <source>Answer</source>
-        <translation type="unfinished"></translation>
+        <translation>回答</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="81"/>
         <source>Automatic (system language)</source>
-        <translation type="unfinished"></translation>
+        <translation>自動 (システム言語)</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="88"/>
         <source>Answer language</source>
-        <translation type="unfinished"></translation>
+        <translation>回答言語</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="93"/>
         <source>Max tokens</source>
-        <translation type="unfinished"></translation>
+        <translation>最大トークン数</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="97"/>
         <source> sec</source>
-        <translation type="unfinished"></translation>
+        <translation> 秒</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="98"/>
         <source>Timeout</source>
-        <translation type="unfinished"></translation>
+        <translation>タイムアウト</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="100"/>
         <source>Show &apos;Diagnose with AI&apos; button in error messages</source>
-        <translation type="unfinished"></translation>
+        <translation>エラーメッセージに[AIで診断]ボタンを表示</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="107"/>
         <source>Nothing is sent until you press Send in the AI window, and you can edit the text before sending. Private key values, long binary values and long hex or base64 strings are removed automatically. With a local server (Ollama, LM Studio) no data leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>AIウィンドウで[送信]を押すまで何も送信されず、送信前にテキストを編集できます。秘密鍵の値、長いバイナリ値、長い16進数やBase64の文字列は自動的に削除されます。ローカルサーバー (Ollama、LM Studio) を使用する場合、データはこのコンピューターの外に送信されません。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="115"/>
         <source>Test connection</source>
-        <translation type="unfinished"></translation>
+        <translation>接続テスト</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="116"/>
         <source>Default values</source>
-        <translation type="unfinished"></translation>
+        <translation>既定値</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="220"/>
         <source>The key in the %1 environment variable is used.</source>
-        <translation type="unfinished"></translation>
+        <translation>環境変数 %1 のキーを使用します。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="222"/>
         <source>Enter an API key or set the %1 environment variable.</source>
-        <translation type="unfinished"></translation>
+        <translation>APIキーを入力するか、環境変数 %1 を設定してください。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="224"/>
         <source>Local servers usually do not need a key.</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルサーバーでは通常キーは不要です。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="228"/>
         <source>The key is saved in the application settings without encryption. Using the %1 environment variable is safer.</source>
-        <translation type="unfinished"></translation>
+        <translation>キーは暗号化されずにアプリケーション設定に保存されます。環境変数 %1 を使用する方が安全です。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="237"/>
         <source>Warning: the endpoint is not encrypted (http). Use https for remote servers.</source>
-        <translation type="unfinished"></translation>
+        <translation>警告: エンドポイントが暗号化されていません (http)。リモートサーバーにはhttpsを使用してください。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="257"/>
         <source>Testing...</source>
-        <translation type="unfinished"></translation>
+        <translation>テスト中...</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="267"/>
         <source>Enter the endpoint, model and API key first.</source>
-        <translation type="unfinished"></translation>
+        <translation>先にエンドポイント、モデル、APIキーを入力してください。</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="280"/>
         <source>Connected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>接続しました: %1</translation>
     </message>
     <message>
         <location filename="../ai_settings_dlg.cpp" line="287"/>
         <source>Failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>失敗しました: %1</translation>
     </message>
 </context>
 <context>
     <name>AboutDlg</name>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About BerViewer</source>
-        <translation>BerViewerについて</translation>
+        <translation type="vanished">BerViewerについて</translation>
+    </message>
+    <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About BERStudio</source>
+        <translation>BERStudioについて</translation>
     </message>
     <message>
         <location filename="../about_dlg.ui" line="45"/>
@@ -1235,6 +1283,11 @@
         <translation>このソースは%1形式ではありません: %2:%3</translation>
     </message>
     <message>
+        <location filename="../ber_check_dlg.cpp" line="307"/>
+        <source>The data does not match the selected format or is invalid: %1</source>
+        <translation>データが選択した形式と一致しないか、無効です: %1</translation>
+    </message>
+    <message>
         <location filename="../ber_check_dlg.cpp" line="421"/>
         <source>failed to decrypt private key: %1</source>
         <translation>秘密鍵の復号失敗: %1</translation>
@@ -1245,9 +1298,8 @@
         <translation>BERデータは%1形式です</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="307"/>
         <source>The data is not in the format to be checked or is incorrect: %1</source>
-        <translation>このデータは設定された形式ではないか、不正なデータです</translation>
+        <translation type="vanished">このデータは設定された形式ではないか、不正なデータです</translation>
     </message>
     <message>
         <source>fail to decrypt private key: %1</source>
@@ -1262,9 +1314,8 @@
         <translation>BER比較ウィンドウ</translation>
     </message>
     <message>
-        <location filename="../ber_compare_dlg.ui" line="35"/>
         <source>A BER and B BER compare</source>
-        <translation>A BERとB BERの比較</translation>
+        <translation type="vanished">A BERとB BERの比較</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.ui" line="42"/>
@@ -1286,6 +1337,11 @@
         <location filename="../ber_compare_dlg.ui" line="102"/>
         <source>B File</source>
         <translation>Bファイル</translation>
+    </message>
+    <message>
+        <location filename="../ber_compare_dlg.ui" line="35"/>
+        <source>Compare BER A and BER B</source>
+        <translation>BER A と BER B を比較</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.ui" line="122"/>
@@ -1336,9 +1392,13 @@
         <translation>比較</translation>
     </message>
     <message>
-        <location filename="../ber_compare_dlg.cpp" line="91"/>
         <source>Both files A and B already exist</source>
-        <translation>AファイルとBファイルは既に存在します</translation>
+        <translation type="vanished">AファイルとBファイルは既に存在します</translation>
+    </message>
+    <message>
+        <location filename="../ber_compare_dlg.cpp" line="91"/>
+        <source>Files A and B are already loaded</source>
+        <translation>ファイルAとBは既に読み込まれています</translation>
     </message>
     <message>
         <location filename="../ber_compare_dlg.cpp" line="231"/>
@@ -1718,9 +1778,8 @@
         <translation>Mを入力してください</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="620"/>
         <source>Insert A value</source>
-        <translation>Aを入力してください</translation>
+        <translation type="vanished">Aを入力してください</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="638"/>
@@ -1733,9 +1792,8 @@
         <translation>Aは素数ではありません。</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="658"/>
         <source>Insert B value</source>
-        <translation>Bを入力してください</translation>
+        <translation type="vanished">Bを入力してください</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="676"/>
@@ -1748,19 +1806,16 @@
         <translation>Bは素数ではありません。</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="270"/>
         <source>The A value have wrong character ( valid characters : %1 )</source>
-        <translation>Aの値に不正な文字があります (有効な文字: %1)</translation>
+        <translation type="vanished">Aの値に不正な文字があります (有効な文字: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="282"/>
         <source>The B value have wrong character ( valid characters : %1 )</source>
-        <translation>Bの値に不正な文字があります (有効な文字: %1)</translation>
+        <translation type="vanished">Bの値に不正な文字があります (有効な文字: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="294"/>
         <source>The M value have wrong character ( valid characters : %1 )</source>
-        <translation>Mの値に不正な文字があります (有効な文字: %1)</translation>
+        <translation type="vanished">Mの値に不正な文字があります (有効な文字: %1)</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="377"/>
@@ -1776,9 +1831,8 @@
         <translation>有効な文字: %1</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="539"/>
         <source>GenPrime fail: %1</source>
-        <translation>素数生成失敗: %1</translation>
+        <translation type="vanished">素数生成失敗: %1</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="567"/>
@@ -1797,9 +1851,43 @@
         <translation>Bの値に不正な文字があります (有効な文字: %1)</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="695"/>
         <source>Insert M value ( valid characters: %1 )</source>
-        <translation>Mの値に不正な文字があります (有効な文字: %1)</translation>
+        <translation type="vanished">Mの値に不正な文字があります (有効な文字: %1)</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="270"/>
+        <source>The A value contains an invalid character ( valid characters : %1 )</source>
+        <translation>A値に無効な文字が含まれています ( 有効な文字 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="282"/>
+        <source>The B value contains an invalid character ( valid characters : %1 )</source>
+        <translation>B値に無効な文字が含まれています ( 有効な文字 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="294"/>
+        <source>The M value contains an invalid character ( valid characters : %1 )</source>
+        <translation>M値に無効な文字が含まれています ( 有効な文字 : %1 )</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="539"/>
+        <source>GenPrime failed: %1</source>
+        <translation>素数生成に失敗しました: %1</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="620"/>
+        <source>Enter A value</source>
+        <translation>A値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="658"/>
+        <source>Enter B value</source>
+        <translation>B値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../bn_calc_dlg.cpp" line="695"/>
+        <source>Enter M value ( valid characters: %1 )</source>
+        <translation>M値を入力してください ( 有効な文字: %1 )</translation>
     </message>
     <message>
         <location filename="../bn_calc_dlg.cpp" line="702"/>
@@ -1817,6 +1905,12 @@
         <translation>Mは素数ではありません</translation>
     </message>
     <message>
+        <location filename="../bn_calc_dlg.cpp" line="754"/>
+        <location filename="../bn_calc_dlg.cpp" line="830"/>
+        <source>Calc failed: %1</source>
+        <translation>計算に失敗しました: %1</translation>
+    </message>
+    <message>
         <location filename="../bn_calc_dlg.cpp" line="1757"/>
         <location filename="../bn_calc_dlg.cpp" line="1797"/>
         <location filename="../bn_calc_dlg.cpp" line="1837"/>
@@ -1832,8 +1926,6 @@
         <translation type="vanished">Mは素数ではありません</translation>
     </message>
     <message>
-        <location filename="../bn_calc_dlg.cpp" line="754"/>
-        <location filename="../bn_calc_dlg.cpp" line="830"/>
         <location filename="../bn_calc_dlg.cpp" line="897"/>
         <location filename="../bn_calc_dlg.cpp" line="959"/>
         <location filename="../bn_calc_dlg.cpp" line="1034"/>
@@ -1873,7 +1965,7 @@
     <message>
         <location filename="../ber_applet.cpp" line="274"/>
         <source>Diagnose with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AIで診断</translation>
     </message>
     <message>
         <location filename="../ber_applet.cpp" line="353"/>
@@ -1930,9 +2022,13 @@
         <translation>BER編集</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1171"/>
         <source>Are you sure you want to change to definte length?</source>
-        <translation>本当に確定(Definite)長に変更しますか?</translation>
+        <translation type="vanished">本当に確定(Definite)長に変更しますか?</translation>
+    </message>
+    <message>
+        <location filename="../ber_model.cpp" line="1171"/>
+        <source>Are you sure you want to change to definite length?</source>
+        <translation>確定長形式に変更してもよろしいですか?</translation>
     </message>
     <message>
         <location filename="../ber_model.cpp" line="1184"/>
@@ -1965,13 +2061,17 @@
         <translation>秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
+        <location filename="../ber_model.cpp" line="1371"/>
+        <source>This node cannot be viewed: %1</source>
+        <translation>このノードは表示できません: %1</translation>
+    </message>
+    <message>
         <source>fail to decrypt private key: %1</source>
         <translation type="vanished">秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ber_model.cpp" line="1371"/>
         <source>Node does not support view: %1</source>
-        <translation>このノードは表示をサポートしていません: %1</translation>
+        <translation type="vanished">このノードは表示をサポートしていません: %1</translation>
     </message>
     <message>
         <location filename="../ber_model.cpp" line="1391"/>
@@ -2058,7 +2158,7 @@
     <message>
         <location filename="../ber_tree_view.cpp" line="782"/>
         <source>Explain with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AIで説明</translation>
     </message>
     <message>
         <location filename="../ber_tree_view.cpp" line="786"/>
@@ -2673,6 +2773,10 @@
         <location filename="../cavp_dlg.cpp" line="1056"/>
         <location filename="../cavp_dlg.cpp" line="1075"/>
         <location filename="../cavp_dlg.cpp" line="1094"/>
+        <source>ECC execution failed [%1]</source>
+        <translation>ECCの実行に失敗しました [%1]</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg.cpp" line="1111"/>
         <location filename="../cavp_dlg.cpp" line="1130"/>
         <location filename="../cavp_dlg.cpp" line="1150"/>
@@ -2703,8 +2807,17 @@
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2063"/>
-        <source>Please enter  a IV</source>
+        <source>Please enter an IV</source>
         <translation>IVを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="2242"/>
+        <source>Enter an entropy input</source>
+        <translation>エントロピー入力を入力してください</translation>
+    </message>
+    <message>
+        <source>Please enter  a IV</source>
+        <translation type="vanished">IVを入力してください</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2073"/>
@@ -2738,9 +2851,8 @@
         <translation>Hash用MCT実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.cpp" line="2242"/>
         <source>Enter a entropy input</source>
-        <translation>エントロピーを入力してください</translation>
+        <translation type="vanished">エントロピーを入力してください</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="2262"/>
@@ -2773,6 +2885,16 @@
         <translation>全体長を入力してください</translation>
     </message>
     <message>
+        <location filename="../cavp_dlg2.cpp" line="443"/>
+        <source>%1 file saved successfully</source>
+        <translation>%1 ファイルを正常に保存しました</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="2240"/>
+        <source>Do you want to stop?</source>
+        <translation>停止しますか?</translation>
+    </message>
+    <message>
         <source>Enter a contentn</source>
         <translation type="vanished">内容を入力してください</translation>
     </message>
@@ -2788,9 +2910,8 @@
         <translation>内容を入力してください</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="443"/>
         <source>%1 file save successfully</source>
-        <translation>%1 ファイルを保存しました</translation>
+        <translation type="vanished">%1 ファイルを保存しました</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="824"/>
@@ -2812,9 +2933,8 @@
         <translation>無効なテストタイプ: %1</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="2240"/>
         <source>Are you sure to stop?</source>
-        <translation>本当に停止しますか?</translation>
+        <translation type="vanished">本当に停止しますか?</translation>
     </message>
 </context>
 <context>
@@ -3087,9 +3207,8 @@
         <translation type="vanished">秘密鍵と証明書を保存しますか?</translation>
     </message>
     <message>
-        <location filename="../cmp_client_dlg.cpp" line="363"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>秘密鍵と証明書を正常に保存しました</translation>
+        <translation type="vanished">秘密鍵と証明書を正常に保存しました</translation>
     </message>
     <message>
         <source>faied to save private key and certificate</source>
@@ -3172,9 +3291,8 @@
         <translation>値がコピーされました</translation>
     </message>
     <message>
-        <location filename="../cmp_client_dlg.cpp" line="343"/>
         <source>Do you want to save the private key and certificate</source>
-        <translation>秘密鍵と証明書を保存しますか?</translation>
+        <translation type="vanished">秘密鍵と証明書を保存しますか?</translation>
     </message>
     <message>
         <location filename="../cmp_client_dlg.cpp" line="786"/>
@@ -3201,6 +3319,16 @@
     <message>
         <source>failed to save private key and certificate</source>
         <translation type="vanished">秘密鍵と証明書の保存に失敗しました</translation>
+    </message>
+    <message>
+        <location filename="../cmp_client_dlg.cpp" line="343"/>
+        <source>Do you want to save the private key and certificate?</source>
+        <translation>秘密鍵と証明書を保存しますか?</translation>
+    </message>
+    <message>
+        <location filename="../cmp_client_dlg.cpp" line="363"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>秘密鍵と証明書を正常に保存しました</translation>
     </message>
     <message>
         <location filename="../cmp_client_dlg.cpp" line="365"/>
@@ -3664,6 +3792,9 @@
     </message>
     <message>
         <location filename="../cms_info_dlg.ui" line="385"/>
+        <location filename="../cms_info_dlg.cpp" line="525"/>
+        <location filename="../cms_info_dlg.cpp" line="607"/>
+        <location filename="../cms_info_dlg.cpp" line="726"/>
         <source>Certificate</source>
         <translation>証明書</translation>
     </message>
@@ -4082,8 +4213,12 @@
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="186"/>
+        <source>The certificate is not the issuer of the CRL</source>
+        <translation>この証明書はCRLの発行者ではありません</translation>
+    </message>
+    <message>
         <source>The certificate is not issuer of the CRL</source>
-        <translation>このCRLの発行者証明書ではありません</translation>
+        <translation type="vanished">このCRLの発行者証明書ではありません</translation>
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="201"/>
@@ -4606,9 +4741,8 @@
         <translation>証明書</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.ui" line="269"/>
         <source>Path Validataion</source>
-        <translation>パス検証</translation>
+        <translation type="vanished">パス検証</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="275"/>
@@ -4624,6 +4758,11 @@
         <location filename="../cert_info_dlg.ui" line="446"/>
         <source>GetURL CA</source>
         <translation>CA URL取得</translation>
+    </message>
+    <message>
+        <location filename="../cert_info_dlg.ui" line="473"/>
+        <source>Check certificate status with OCSP server</source>
+        <translation>OCSPサーバーで証明書の状態を確認</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="483"/>
@@ -4661,9 +4800,8 @@
         <translation>証明書検証</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.ui" line="473"/>
         <source>Ceritificattion valid check with OCSP Server</source>
-        <translation>OCSPサーバーで証明書の有効性を検証</translation>
+        <translation type="vanished">OCSPサーバーで証明書の有効性を検証</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="476"/>
@@ -4716,8 +4854,9 @@
         <translation>認証ツリー作成</translation>
     </message>
     <message>
+        <location filename="../cert_info_dlg.ui" line="269"/>
         <source>Path Validation</source>
-        <translation type="vanished">パス検証</translation>
+        <translation>パス検証</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="453"/>
@@ -5588,9 +5727,8 @@
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2032"/>
         <source>Are you sure to delete the certificate</source>
-        <translation>本当にこの証明書を削除しますか?</translation>
+        <translation type="vanished">本当にこの証明書を削除しますか?</translation>
     </message>
     <message>
         <source>fail to read private key: %1</source>
@@ -5614,24 +5752,20 @@
         <translation type="vanished">秘密鍵の復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2172"/>
         <source>The private key and ceritificate are good</source>
-        <translation>秘密鍵と証明書が一致します。</translation>
+        <translation type="vanished">秘密鍵と証明書が一致します。</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2176"/>
         <source>The private key and certificate are bad</source>
-        <translation>秘密鍵と証明書が一致しません</translation>
+        <translation type="vanished">秘密鍵と証明書が一致しません</translation>
     </message>
     <message>
         <source>fail to decrypt PFX: %1</source>
         <translation type="vanished">PFX復号失敗: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2236"/>
-        <location filename="../cert_man_dlg.cpp" line="4214"/>
         <source>The private key and certificate are saved successfully</source>
-        <translation>秘密鍵と証明書を正常に保存しました</translation>
+        <translation type="vanished">秘密鍵と証明書を正常に保存しました</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2300"/>
@@ -5643,9 +5777,8 @@
         <translation type="vanished">CA証明書の読み込み失敗</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2718"/>
         <source>This certificate is not CA certificate</source>
-        <translation>この証明書はCA用証明書ではありません</translation>
+        <translation type="vanished">この証明書はCA用証明書ではありません</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2732"/>
@@ -5760,6 +5893,26 @@
         <location filename="../cert_man_dlg.cpp" line="3824"/>
         <source>EncPrivateKey</source>
         <translation>暗号化秘密鍵</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="481"/>
+        <source>Certificate and PrivateKey</source>
+        <translation>証明書と秘密鍵</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="1749"/>
+        <source>A certificate with the same DN already exists. Do you want to overwrite it?</source>
+        <translation>同じDNの証明書が既に存在します。上書きしますか?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="1798"/>
+        <source>A CRL with the same issuer DN already exists. Do you want to overwrite it?</source>
+        <translation>同じ発行者DNのCRLが既に存在します。上書きしますか?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2032"/>
+        <source>Do you want to delete the certificate?</source>
+        <translation>証明書を削除しますか?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2126"/>
@@ -5891,9 +6044,8 @@
         <translation type="vanished">PFXファイルの書き込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4041"/>
         <source>PFX encrypt successfully(%1)</source>
-        <translation>PFX暗号化に成功しました (%1)</translation>
+        <translation type="vanished">PFX暗号化に成功しました (%1)</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="4101"/>
@@ -5913,9 +6065,8 @@
         <translation type="vanished">証明書ファイルの書き込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4147"/>
         <source>PFX decrypt successfully</source>
-        <translation>PFX復号に成功しました</translation>
+        <translation type="vanished">PFX復号に成功しました</translation>
     </message>
     <message>
         <source>fail to encrypt private key: %1</source>
@@ -5927,9 +6078,8 @@
         <translation>証明書のみ</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="481"/>
         <source>Ceritifcate and PrivateKey</source>
-        <translation>証明書と秘密鍵</translation>
+        <translation type="vanished">証明書と秘密鍵</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="483"/>
@@ -6069,9 +6219,8 @@
         <translation type="vanished">証明書情報の読み込み失敗: [%1]</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2425"/>
         <source>Do you want to change the original key to the changed key?</source>
-        <translation>元の鍵を変更後の鍵に置き換えますか?</translation>
+        <translation type="vanished">元の鍵を変更後の鍵に置き換えますか?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2432"/>
@@ -6137,14 +6286,12 @@
         <translation>秘密鍵と証明書からPFXを生成</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="1749"/>
         <source>The same DN certificate already exists. Do you want to overwrite it?</source>
-        <translation>同じDNの証明書が存在します。上書きしますか?</translation>
+        <translation type="vanished">同じDNの証明書が存在します。上書きしますか?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="1798"/>
         <source>The same issuer DN already exists. Do you want to overwrite it?</source>
-        <translation>同じ発行者DNが存在します。上書きしますか?</translation>
+        <translation type="vanished">同じ発行者DNが存在します。上書きしますか?</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2130"/>
@@ -6153,14 +6300,40 @@
         <translation>秘密鍵情報</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="2172"/>
+        <source>The private key and certificate match</source>
+        <translation>秘密鍵と証明書が一致します</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2176"/>
+        <source>The private key and certificate do not match</source>
+        <translation>秘密鍵と証明書が一致しません</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="2207"/>
         <source>The file(%1) cannot be read.</source>
         <translation>ファイル(%1)を読み込めません。</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="2236"/>
+        <location filename="../cert_man_dlg.cpp" line="4214"/>
+        <source>The private key and certificate were saved successfully</source>
+        <translation>秘密鍵と証明書を正常に保存しました</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="2240"/>
         <source>failed to write the private key and certificate: %1</source>
         <translation>秘密鍵と証明書の書き込み失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2425"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>元の鍵を変更後の鍵で置き換えますか?</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2718"/>
+        <source>This certificate is not a CA certificate</source>
+        <translation>この証明書はCA証明書ではありません</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="3651"/>
@@ -6195,6 +6368,11 @@
         <translation>PFXファイルの書き込み失敗: %1</translation>
     </message>
     <message>
+        <location filename="../cert_man_dlg.cpp" line="4041"/>
+        <source>PFX encrypted successfully (%1)</source>
+        <translation>PFXを正常に暗号化しました (%1)</translation>
+    </message>
+    <message>
         <location filename="../cert_man_dlg.cpp" line="4120"/>
         <source>failed to write encrypted private key: %1</source>
         <translation>暗号化された秘密鍵の書き込み失敗: %1</translation>
@@ -6208,6 +6386,11 @@
         <location filename="../cert_man_dlg.cpp" line="4139"/>
         <source>failed to write certificate: %1</source>
         <translation>証明書ファイルの書き込み失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="4147"/>
+        <source>PFX decrypted successfully</source>
+        <translation>PFXを正常に復号しました</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="4189"/>
@@ -6263,6 +6446,7 @@
     <name>CertPVDDlg</name>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="14"/>
+        <location filename="../cert_pvd_dlg.ui" line="52"/>
         <source>Certificate Path Validation</source>
         <translation>証明書パス検証</translation>
     </message>
@@ -6329,9 +6513,8 @@
         <translation>CRL検証</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.ui" line="452"/>
         <source>Path Clear</source>
-        <translation>パスをクリア</translation>
+        <translation type="vanished">パスをクリア</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="45"/>
@@ -6417,9 +6600,8 @@
         <translation>InhibitAny</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.ui" line="52"/>
         <source>Certificate Path Valication</source>
-        <translation>証明書パス検証</translation>
+        <translation type="vanished">証明書パス検証</translation>
     </message>
     <message>
         <source>UntrustedCert</source>
@@ -6475,6 +6657,11 @@
         <location filename="../cert_pvd_dlg.ui" line="153"/>
         <source>TrustCert</source>
         <translation>信頼証明書</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.ui" line="452"/>
+        <source>Clear Path</source>
+        <translation>パスをクリア</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.ui" line="459"/>
@@ -6634,6 +6821,31 @@
         <translation>CRLファイルパス</translation>
     </message>
     <message>
+        <location filename="../cert_pvd_dlg.cpp" line="742"/>
+        <source>The CRL has been added.</source>
+        <translation>CRLを追加しました。</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="999"/>
+        <source>Certificate verification by CA succeeded</source>
+        <translation>CAによる証明書検証に成功しました</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1004"/>
+        <source>Certificate verification by CA failed: %1</source>
+        <translation>CAによる証明書検証に失敗しました: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1249"/>
+        <source>Validation failed: X509_V_FLAG_EXPLICIT_POLICY was requested but policy_oids is empty</source>
+        <translation>検証に失敗しました: X509_V_FLAG_EXPLICIT_POLICY が指定されましたが policy_oids が空です</translation>
+    </message>
+    <message>
+        <location filename="../cert_pvd_dlg.cpp" line="1582"/>
+        <source>Select a trusted CA certificate</source>
+        <translation>信頼されたCA証明書を選択してください</translation>
+    </message>
+    <message>
         <source>Select CertMan certificate</source>
         <translation type="vanished">証明書管理者の証明書を選択</translation>
     </message>
@@ -6680,9 +6892,8 @@
         <translation>すべてパスへ送る</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="742"/>
         <source>I have added the CRL.</source>
-        <translation>CRLを追加しました</translation>
+        <translation type="vanished">CRLを追加しました</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="746"/>
@@ -6705,14 +6916,12 @@
         <translation>信頼CA一覧</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="999"/>
         <source>The certificate verification (byCA) successful</source>
-        <translation>証明書の検証に成功しました (CA検証)</translation>
+        <translation type="vanished">証明書の検証に成功しました (CA検証)</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1004"/>
         <source>The certificate verification (byCA) failed: %1</source>
-        <translation>証明書の検証に失敗しました (CA検証) : %1</translation>
+        <translation type="vanished">証明書の検証に失敗しました (CA検証) : %1</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1411"/>
@@ -6720,9 +6929,8 @@
         <translation>信頼リスト使用時は信頼値はサポートしていません</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1582"/>
         <source>Select trust CA certificate</source>
-        <translation>信頼CA証明書を選択してください</translation>
+        <translation type="vanished">信頼CA証明書を選択してください</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1611"/>
@@ -6750,9 +6958,8 @@
         <translation>ポリシー確認成功[明示的ポリシー: %1]</translation>
     </message>
     <message>
-        <location filename="../cert_pvd_dlg.cpp" line="1249"/>
         <source>Validation Fail because X509_V_FLAG_EXPLICIT_POLICY was requested But policy_oids is empty</source>
-        <translation>X509_V_FLAG_EXPLICIT_POLICYが要求されましたが、policy_oidsが空のため検証に失敗しました。</translation>
+        <translation type="vanished">X509_V_FLAG_EXPLICIT_POLICYが要求されましたが、policy_oidsが空のため検証に失敗しました。</translation>
     </message>
     <message>
         <location filename="../cert_pvd_dlg.cpp" line="1251"/>
@@ -6788,7 +6995,7 @@
         <location filename="../cert_pvd_dlg.cpp" line="1866"/>
         <location filename="../cert_pvd_dlg.cpp" line="1891"/>
         <source>failed to read data</source>
-        <translation></translation>
+        <translation>データの読み取りに失敗しました</translation>
     </message>
     <message>
         <source>fail to read data</source>
@@ -6916,8 +7123,12 @@
     </message>
     <message>
         <location filename="../chall_test_dlg.cpp" line="398"/>
+        <source>Request message sent [status:%1]</source>
+        <translation>リクエストメッセージを送信しました [ステータス:%1]</translation>
+    </message>
+    <message>
         <source>Request message sent complete [status:%1]</source>
-        <translation>レスポンスメッセージ送信完了 [ステータス: %1]</translation>
+        <translation type="vanished">レスポンスメッセージ送信完了 [ステータス: %1]</translation>
     </message>
     <message>
         <location filename="../chall_test_dlg.cpp" line="402"/>
@@ -8154,9 +8365,8 @@
         <translation>ファイルサイズが大きすぎます(最大1M)</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="882"/>
         <source>Enter a CMS data</source>
-        <translation>CMSデータを入力してください</translation>
+        <translation type="vanished">CMSデータを入力してください</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1038"/>
@@ -8198,9 +8408,8 @@
         <translation>検証失敗: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1587"/>
         <source>failed to develop data: %1(%2)</source>
-        <translation>DevelopData失敗: %1(%2)</translation>
+        <translation type="vanished">DevelopData失敗: %1(%2)</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1863"/>
@@ -8368,10 +8577,60 @@
         <translation>暗号化データ失敗: %1</translation>
     </message>
     <message>
+        <location filename="../doc_signer_dlg.cpp" line="218"/>
+        <source>This file is not a JSON object</source>
+        <translation>このファイルはJSONオブジェクトではありません</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="620"/>
+        <source>failed to get signer certificate: %1</source>
+        <translation>署名者証明書の取得に失敗しました: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="882"/>
+        <source>Enter CMS data</source>
+        <translation>CMSデータを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="908"/>
+        <source>Unsupported CMS type[%1]</source>
+        <translation>サポートされていないCMSタイプ[%1]</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1356"/>
+        <source>Signed data created successfully</source>
+        <translation>署名データを正常に作成しました</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1548"/>
+        <source>This is not an enveloped data message:%1</source>
+        <translation>これはEnvelopedDataメッセージではありません:%1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1583"/>
+        <source>Enveloped data decrypted</source>
+        <translation>EnvelopedDataを復号しました</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1587"/>
+        <source>failed to decrypt enveloped data: %1(%2)</source>
+        <translation>EnvelopedDataの復号に失敗しました: %1(%2)</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1633"/>
+        <source>CMS data created successfully</source>
+        <translation>CMSデータを正常に作成しました</translation>
+    </message>
+    <message>
         <location filename="../doc_signer_dlg.cpp" line="1637"/>
         <location filename="../doc_signer_dlg.cpp" line="1691"/>
         <source>failed to make data: %1</source>
         <translation>データ作成失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1687"/>
+        <source>CMS digest created successfully</source>
+        <translation>CMSダイジェストを正常に作成しました</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1812"/>
@@ -8397,6 +8656,11 @@
         <location filename="../doc_signer_dlg.cpp" line="2549"/>
         <source>failed to encrypt: %1</source>
         <translation>暗号化失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="2598"/>
+        <source>Enter an XML body that contains a signature</source>
+        <translation>署名を含むXML本文を入力してください</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2731"/>
@@ -8530,7 +8794,6 @@
         <translation>ソースを参照してください</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1356"/>
         <location filename="../doc_signer_dlg.cpp" line="1753"/>
         <source>Signed data creation success</source>
         <translation>SignedData生成成功</translation>
@@ -8541,9 +8804,8 @@
         <translation>ソースCMSを参照してください</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="218"/>
         <source>This file is not object</source>
-        <translation>このファイルはオブジェクトではありません</translation>
+        <translation type="vanished">このファイルはオブジェクトではありません</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="229"/>
@@ -8575,9 +8837,8 @@
         <translation>このメッセージは%1データです</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="620"/>
         <source>failed to get signer certifificate: %1</source>
-        <translation>署名者証明書の取得失敗: %1</translation>
+        <translation type="vanished">署名者証明書の取得失敗: %1</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="653"/>
@@ -8621,9 +8882,8 @@
         <translation>CMSがありません</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="908"/>
         <source>not supported CMS type[%1]</source>
-        <translation>サポートされていないCMSタイプ[%1]</translation>
+        <translation type="vanished">サポートされていないCMSタイプ[%1]</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="613"/>
@@ -8645,28 +8905,24 @@
         <translation type="vanished">暗号化データ失敗: %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1548"/>
         <source>This is not a enveloped data message:%1</source>
-        <translation>暗号化データではありません</translation>
+        <translation type="vanished">暗号化データではありません</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1583"/>
         <source>Developed data OK</source>
-        <translation>復号データ成功</translation>
+        <translation type="vanished">復号データ成功</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1633"/>
         <source>CMS data creation success</source>
-        <translation>CMSデータ生成成功</translation>
+        <translation type="vanished">CMSデータ生成成功</translation>
     </message>
     <message>
         <source>fail to make data: %1</source>
         <translation type="vanished">データ作成失敗: %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1687"/>
         <source>CMS digest creation success</source>
-        <translation>CMSダイジェスト生成成功</translation>
+        <translation type="vanished">CMSダイジェスト生成成功</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1715"/>
@@ -8742,9 +8998,8 @@
         <translation>XML暗号化成功</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="2598"/>
         <source>Enter a XML signature to body</source>
-        <translation>本文にXML署名データを入力してください</translation>
+        <translation type="vanished">本文にXML署名データを入力してください</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2625"/>
@@ -9269,9 +9524,13 @@
         <translation>番号</translation>
     </message>
     <message>
-        <location filename="../edit_value_dlg.cpp" line="239"/>
         <source>Are you sure you want to modify it?</source>
-        <translation>本当に変更しますか?</translation>
+        <translation type="vanished">本当に変更しますか?</translation>
+    </message>
+    <message>
+        <location filename="../edit_value_dlg.cpp" line="239"/>
+        <source>Do you want to modify it?</source>
+        <translation>変更しますか?</translation>
     </message>
     <message>
         <location filename="../edit_value_dlg.cpp" line="247"/>
@@ -9351,7 +9610,7 @@
         <location filename="../enc_dec_dlg.ui" line="261"/>
         <location filename="../enc_dec_dlg.ui" line="899"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>Clear</source>
@@ -9376,13 +9635,13 @@
         <location filename="../enc_dec_dlg.ui" line="248"/>
         <location filename="../enc_dec_dlg.ui" line="865"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.ui" line="274"/>
         <location filename="../enc_dec_dlg.ui" line="892"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <source>Run</source>
@@ -9597,24 +9856,20 @@ Do you want to delete the file and continue?</source>
         <translation>IVを入力してください</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="350"/>
         <source>AE %1 success</source>
-        <translation>AE %1 成功</translation>
+        <translation type="vanished">AE %1 成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="354"/>
         <source>AE %1 encryption error: %2</source>
-        <translation>AE %1 暗号化エラー: %2</translation>
+        <translation type="vanished">AE %1 暗号化エラー: %2</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="407"/>
         <source>AD %1 success</source>
-        <translation>AD %1 成功</translation>
+        <translation type="vanished">AD %1 成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="411"/>
         <source>AD %1 decryption error: %2</source>
-        <translation>AD %1 復号エラー: %2</translation>
+        <translation type="vanished">AD %1 復号エラー: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="452"/>
@@ -9632,9 +9887,8 @@ Do you want to delete the file and continue?</source>
         <translation>%1 復号成功</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="498"/>
         <source>%1 Decryption error: %1</source>
-        <translation>%1 AD 復号エラー: %2</translation>
+        <translation type="vanished">%1 AD 復号エラー: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="542"/>
@@ -9655,6 +9909,27 @@ Do you want to delete the file and continue?</source>
         <location filename="../enc_dec_dlg.cpp" line="828"/>
         <source>failed to get cipher name: %1</source>
         <translation>Cipher名の取得失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="350"/>
+        <location filename="../enc_dec_dlg.cpp" line="407"/>
+        <source>AEAD %1 success</source>
+        <translation>AEAD %1 成功</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="354"/>
+        <source>AEAD %1 encryption error: %2</source>
+        <translation>AEAD %1 暗号化エラー: %2</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="411"/>
+        <source>AEAD %1 decryption error: %2</source>
+        <translation>AEAD %1 復号エラー: %2</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="498"/>
+        <source>%1 Decryption error: %2</source>
+        <translation>%1 復号エラー: %2</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="578"/>
@@ -9699,9 +9974,8 @@ Use %2</source>
         <translation>%1 は [Init-Update-Final] 形式をサポートしていません\n%2を使用してください</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="849"/>
         <source>Do you want the entire length of the data to be the length of the input value(%1)?</source>
-        <translation>全体長の値を現在の入力値の長さ(%1)にしますか?</translation>
+        <translation type="vanished">全体長の値を現在の入力値の長さ(%1)にしますか?</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="854"/>
@@ -9782,6 +10056,11 @@ Use %2</source>
         <location filename="../enc_dec_dlg.cpp" line="792"/>
         <source>Please enter a key value</source>
         <translation>鍵の値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../enc_dec_dlg.cpp" line="849"/>
+        <source>Use the input length (%1) as the total data length?</source>
+        <translation>入力長 (%1) を全データ長として使用しますか?</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="886"/>
@@ -9934,33 +10213,93 @@ Use %2</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="627"/>
-        <source>Public Key export successfully</source>
-        <translation>公開鍵エクスポート成功</translation>
+        <source>Public Key exported successfully</source>
+        <translation>公開鍵を正常にエクスポートしました</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="661"/>
-        <source>Private Key export successfully</source>
-        <translation>秘密鍵エクスポート成功</translation>
+        <source>Private Key exported successfully</source>
+        <translation>秘密鍵を正常にエクスポートしました</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="698"/>
-        <source>Certificate export successfully</source>
-        <translation>証明書エクスポート成功</translation>
+        <source>Certificate exported successfully</source>
+        <translation>証明書を正常にエクスポートしました</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="726"/>
-        <source>CRL export successfully</source>
-        <translation>CRLエクスポート成功</translation>
+        <source>CRL exported successfully</source>
+        <translation>CRLを正常にエクスポートしました</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="754"/>
+        <source>CSR exported successfully</source>
+        <translation>CSRを正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="838"/>
+        <source>Encrypted private key exported successfully</source>
+        <translation>暗号化秘密鍵を正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="874"/>
+        <source>PKCS8 Info exported successfully</source>
+        <translation>PKCS8情報を正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="904"/>
+        <source>DH Parameter exported successfully</source>
+        <translation>DHパラメータを正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="932"/>
+        <source>PKCS7 exported successfully</source>
+        <translation>PKCS7を正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="949"/>
+        <source>JSON exported successfully</source>
+        <translation>JSONを正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="966"/>
+        <source>XML exported successfully</source>
+        <translation>XMLを正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="983"/>
+        <source>Binary exported successfully</source>
+        <translation>バイナリを正常にエクスポートしました</translation>
+    </message>
+    <message>
+        <source>Public Key export successfully</source>
+        <translation type="vanished">公開鍵エクスポート成功</translation>
+    </message>
+    <message>
+        <source>Private Key export successfully</source>
+        <translation type="vanished">秘密鍵エクスポート成功</translation>
+    </message>
+    <message>
+        <source>Certificate export successfully</source>
+        <translation type="vanished">証明書エクスポート成功</translation>
+    </message>
+    <message>
+        <source>CRL export successfully</source>
+        <translation type="vanished">CRLエクスポート成功</translation>
+    </message>
+    <message>
         <source>CSR export successfully</source>
-        <translation>CSRエクスポート成功</translation>
+        <translation type="vanished">CSRエクスポート成功</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="785"/>
         <source>failed to encrypt PFX: %1</source>
         <translation>PFX暗号化失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="792"/>
+        <source>PFX exported successfully</source>
+        <translation>PFXを正常にエクスポートしました</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="827"/>
@@ -9972,48 +10311,40 @@ Use %2</source>
         <translation type="vanished">PFX暗号化失敗: %1</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="792"/>
         <source>PFX export successfully</source>
-        <translation>PFXエクスポート成功</translation>
+        <translation type="vanished">PFXエクスポート成功</translation>
     </message>
     <message>
         <source>fail to encrypt private key: %1</source>
         <translation type="vanished">秘密鍵の暗号化失敗: %1</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="838"/>
         <source>Encrypted privateKey export successfully</source>
-        <translation>暗号化された秘密鍵エクスポート成功</translation>
+        <translation type="vanished">暗号化された秘密鍵エクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="874"/>
         <source>PKCS8 Info export successfully</source>
-        <translation>PKCS8情報エクスポート成功</translation>
+        <translation type="vanished">PKCS8情報エクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="904"/>
         <source>DH Parameter export successfully</source>
-        <translation>DHパラメータエクスポート成功</translation>
+        <translation type="vanished">DHパラメータエクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="932"/>
         <source>PKCS7 export successfully</source>
-        <translation>PKCS7エクスポート成功</translation>
+        <translation type="vanished">PKCS7エクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="949"/>
         <source>JSON export successfully</source>
-        <translation>JSONエクスポート成功</translation>
+        <translation type="vanished">JSONエクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="966"/>
         <source>XML export successfully</source>
-        <translation>XMLエクスポート成功</translation>
+        <translation type="vanished">XMLエクスポート成功</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="983"/>
         <source>Binary export successfully</source>
-        <translation>バイナリエクスポート成功</translation>
+        <translation type="vanished">バイナリエクスポート成功</translation>
     </message>
 </context>
 <context>
@@ -10147,8 +10478,12 @@ Use %2</source>
         <location filename="../find_dlg.cpp" line="332"/>
         <location filename="../find_dlg.cpp" line="483"/>
         <location filename="../find_dlg.cpp" line="530"/>
+        <source>No matching node found</source>
+        <translation>一致するノードが見つかりません</translation>
+    </message>
+    <message>
         <source>There is no node to find</source>
-        <translation>見つかったノードがありません</translation>
+        <translation type="vanished">見つかったノードがありません</translation>
     </message>
     <message>
         <location filename="../find_dlg.cpp" line="371"/>
@@ -10267,7 +10602,7 @@ Use %2</source>
         <location filename="../gen_hash_dlg.ui" line="200"/>
         <location filename="../gen_hash_dlg.ui" line="633"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <location filename="../gen_hash_dlg.ui" line="179"/>
@@ -10323,13 +10658,13 @@ Use %2</source>
         <location filename="../gen_hash_dlg.ui" line="220"/>
         <location filename="../gen_hash_dlg.ui" line="700"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../gen_hash_dlg.ui" line="227"/>
         <location filename="../gen_hash_dlg.ui" line="693"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <source>You have to find src file</source>
@@ -10426,7 +10761,7 @@ Use %2</source>
     <message>
         <location filename="../gen_key_pair_dlg.ui" line="123"/>
         <source>DSA</source>
-        <translation></translation>
+        <translation>DSA</translation>
     </message>
     <message>
         <location filename="../gen_key_pair_dlg.ui" line="28"/>
@@ -10563,7 +10898,7 @@ Use %2</source>
         <location filename="../gen_mac_dlg.ui" line="224"/>
         <location filename="../gen_mac_dlg.ui" line="842"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="189"/>
@@ -10575,13 +10910,13 @@ Use %2</source>
         <location filename="../gen_mac_dlg.ui" line="217"/>
         <location filename="../gen_mac_dlg.ui" line="835"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../gen_mac_dlg.ui" line="210"/>
         <location filename="../gen_mac_dlg.ui" line="849"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>HMAC</source>
@@ -11127,13 +11462,21 @@ Use %2</source>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="230"/>
-        <source>failed to connnect LDAP server</source>
-        <translation>LDAPサーバーへの接続失敗</translation>
+        <source>failed to connect to LDAP server</source>
+        <translation>LDAPサーバーへの接続に失敗しました</translation>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="237"/>
+        <source>failed to bind to LDAP server</source>
+        <translation>LDAPサーバーへのバインドに失敗しました</translation>
+    </message>
+    <message>
+        <source>failed to connnect LDAP server</source>
+        <translation type="vanished">LDAPサーバーへの接続失敗</translation>
+    </message>
+    <message>
         <source>failed to bind LDAP server</source>
-        <translation>LDAPサーバーへのバインド失敗</translation>
+        <translation type="vanished">LDAPサーバーへのバインド失敗</translation>
     </message>
     <message>
         <location filename="../get_uri_dlg.cpp" line="244"/>
@@ -11820,6 +12163,11 @@ Use %2</source>
         <translation>長さ</translation>
     </message>
     <message>
+        <location filename="../key_list_dlg.cpp" line="357"/>
+        <source>Do you want to delete the key?</source>
+        <translation>鍵を削除しますか?</translation>
+    </message>
+    <message>
         <source>fail to write key: %1</source>
         <translation type="vanished">鍵ファイルの書き込み失敗: %1</translation>
     </message>
@@ -11843,9 +12191,8 @@ Use %2</source>
         <translation>選択された鍵がありません</translation>
     </message>
     <message>
-        <location filename="../key_list_dlg.cpp" line="357"/>
         <source>Are you sure to delete the key</source>
-        <translation>本当にこの鍵を削除しますか?</translation>
+        <translation type="vanished">本当にこの鍵を削除しますか?</translation>
     </message>
     <message>
         <location filename="../key_list_dlg.cpp" line="382"/>
@@ -12407,7 +12754,7 @@ Use %2</source>
     <message>
         <location filename="../key_man_dlg.cpp" line="1205"/>
         <source>Public key</source>
-        <translation></translation>
+        <translation>公開鍵</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1209"/>
@@ -12416,8 +12763,17 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1216"/>
-        <source>Key encapsulate</source>
+        <source>Key Encapsulation</source>
         <translation>鍵カプセル化</translation>
+    </message>
+    <message>
+        <location filename="../key_man_dlg.cpp" line="1231"/>
+        <source>Key Decapsulation</source>
+        <translation>鍵デカプセル化</translation>
+    </message>
+    <message>
+        <source>Key encapsulate</source>
+        <translation type="vanished">鍵カプセル化</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1217"/>
@@ -12430,9 +12786,8 @@ Use %2</source>
         <translation>実行時に生成</translation>
     </message>
     <message>
-        <location filename="../key_man_dlg.cpp" line="1231"/>
         <source>Key decapsulate</source>
-        <translation>鍵カプセル化解除</translation>
+        <translation type="vanished">鍵カプセル化解除</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="1240"/>
@@ -12653,8 +13008,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.ui" line="1057"/>
+        <source>Store private keys unencrypted (for testing only)</source>
+        <translation>秘密鍵を暗号化せずに保存 (テスト専用)</translation>
+    </message>
+    <message>
         <source>Private keys are not encrypted for testing purposes</source>
-        <translation>テスト用のため秘密鍵は暗号化されません</translation>
+        <translation type="vanished">テスト用のため秘密鍵は暗号化されません</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.ui" line="637"/>
@@ -12851,9 +13210,8 @@ Use %2</source>
         <translation>管理</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="208"/>
         <source>Check if the private key and public key pair are correct</source>
-        <translation>秘密鍵と公開鍵のペアが一致するかチェック</translation>
+        <translation type="vanished">秘密鍵と公開鍵のペアが一致するかチェック</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="209"/>
@@ -12871,9 +13229,8 @@ Use %2</source>
         <translation>秘密鍵ファイルを暗号化</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="212"/>
         <source>Decrypting an encrypted private key</source>
-        <translation>暗号化された秘密鍵を復号</translation>
+        <translation type="vanished">暗号化された秘密鍵を復号</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="214"/>
@@ -12940,9 +13297,8 @@ Use %2</source>
         <translation>公開鍵を参照してください</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="232"/>
         <source>Find a encrypted private key</source>
-        <translation>暗号化された秘密鍵を参照してください</translation>
+        <translation type="vanished">暗号化された秘密鍵を参照してください</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="233"/>
@@ -13039,19 +13395,16 @@ Use %2</source>
         <translation type="vanished">削除に失敗しました [%1:%2]</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="700"/>
         <source>Enter the name you want to change</source>
-        <translation>変更する名前を入力してください</translation>
+        <translation type="vanished">変更する名前を入力してください</translation>
     </message>
     <message>
         <source>fail to rename</source>
         <translation type="vanished">名前の変更に失敗しました</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="813"/>
-        <location filename="../key_pair_man_dlg.cpp" line="858"/>
         <source>Do you want to change the original key to the changed key?</source>
-        <translation>元の鍵を変更後の鍵に置き換えますか?</translation>
+        <translation type="vanished">元の鍵を変更後の鍵に置き換えますか?</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="817"/>
@@ -13082,6 +13435,32 @@ Use %2</source>
     <message>
         <source>fail to write: %1</source>
         <translation type="vanished">ファイルの書き込み失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="208"/>
+        <source>Check whether the private key and public key match</source>
+        <translation>秘密鍵と公開鍵が一致するか確認</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="212"/>
+        <source>Decrypt an encrypted private key</source>
+        <translation>暗号化された秘密鍵を復号</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="232"/>
+        <source>Find an encrypted private key</source>
+        <translation>暗号化秘密鍵を検索</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="700"/>
+        <source>Enter a new name</source>
+        <translation>新しい名前を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="813"/>
+        <location filename="../key_pair_man_dlg.cpp" line="858"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>元の鍵を変更後の鍵で置き換えますか?</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="1153"/>
@@ -13156,7 +13535,7 @@ Use %2</source>
     <message>
         <location filename="../lcn_info_dlg.ui" line="37"/>
         <source>BERStudio License Information</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudio ライセンス情報</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="102"/>
@@ -13195,7 +13574,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="332"/>
-        <source>Don't show this message again for now</source>
+        <source>Don&apos;t show this message again for now</source>
         <translation>しばらくこのメッセージを表示しない</translation>
     </message>
     <message>
@@ -13215,7 +13594,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="770"/>
+        <location filename="../lcn_info_dlg.cpp" line="767"/>
         <source>Get</source>
         <translation>取得</translation>
     </message>
@@ -13262,17 +13641,17 @@ Use %2</source>
         <translation type="vanished">メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="559"/>
+        <location filename="../lcn_info_dlg.cpp" line="556"/>
         <source>Please enter a license key</source>
         <translation>ライセンスキーを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="568"/>
+        <location filename="../lcn_info_dlg.cpp" line="565"/>
         <source>failed to get license %1 : %2</source>
         <translation>ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="704"/>
+        <location filename="../lcn_info_dlg.cpp" line="701"/>
         <source>failed to renew license %1 : %2</source>
         <translation>ライセンス更新失敗 %1 : %2</translation>
     </message>
@@ -13281,54 +13660,59 @@ Use %2</source>
         <translation type="vanished">BerEditorはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="131"/>
+        <location filename="../lcn_info_dlg.cpp" line="114"/>
+        <source>This %1 is a licensed version</source>
+        <translation>この %1 はライセンス版です</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="128"/>
         <source>[Expired:%1]</source>
         <translation>[有効期限: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="139"/>
+        <location filename="../lcn_info_dlg.cpp" line="136"/>
         <source>[No license]</source>
         <translation>[ライセンスなし]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="223"/>
+        <location filename="../lcn_info_dlg.cpp" line="220"/>
         <source>Notice: </source>
         <translation>お知らせ:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="552"/>
+        <location filename="../lcn_info_dlg.cpp" line="549"/>
         <source>Please enter an email</source>
         <translation>メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="579"/>
+        <location filename="../lcn_info_dlg.cpp" line="576"/>
         <source>failed to parse license [%1]</source>
         <translation>ライセンスのパース失敗: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="587"/>
+        <location filename="../lcn_info_dlg.cpp" line="584"/>
         <source>The license is not valid:%1</source>
         <translation>ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="599"/>
-        <location filename="../lcn_info_dlg.cpp" line="715"/>
+        <location filename="../lcn_info_dlg.cpp" line="596"/>
+        <location filename="../lcn_info_dlg.cpp" line="712"/>
         <source>Your current license has a longer usage period.</source>
         <translation>現在のライセンスの方が期間が長いです。</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="617"/>
-        <location filename="../lcn_info_dlg.cpp" line="740"/>
+        <location filename="../lcn_info_dlg.cpp" line="614"/>
+        <location filename="../lcn_info_dlg.cpp" line="737"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="638"/>
+        <location filename="../lcn_info_dlg.cpp" line="635"/>
         <source>An email address is required to issue a free license.</source>
         <translation>無料ライセンスの発行にはメールアドレスが必要です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="643"/>
+        <location filename="../lcn_info_dlg.cpp" line="640"/>
         <source>Would you like to request a free license?</source>
         <translation>無料ライセンスを要求しますか?</translation>
     </message>
@@ -13337,54 +13721,49 @@ Use %2</source>
         <translation type="vanished">メールを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="650"/>
+        <location filename="../lcn_info_dlg.cpp" line="647"/>
         <source>failed to get free license %1 : %2</source>
         <translation>無料ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="663"/>
+        <location filename="../lcn_info_dlg.cpp" line="660"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>無料ライセンスが発行されました。再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="692"/>
+        <location filename="../lcn_info_dlg.cpp" line="689"/>
         <source>There is currently no license.</source>
         <translation>現在ライセンスがありません</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="766"/>
+        <location filename="../lcn_info_dlg.cpp" line="763"/>
         <source>Find</source>
         <translation>参照</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="728"/>
+        <location filename="../lcn_info_dlg.cpp" line="725"/>
         <source>License is invalid : %1</source>
         <translation>ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
-        <source>This %1 is licensed version</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
+        <location filename="../lcn_info_dlg.cpp" line="119"/>
         <source>This %1 is an unlicensed version</source>
-        <translation type="unfinished"></translation>
+        <translation>この %1 は未ライセンス版です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="749"/>
+        <location filename="../lcn_info_dlg.cpp" line="746"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>無効なライセンスを削除しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="756"/>
+        <location filename="../lcn_info_dlg.cpp" line="753"/>
         <source>Remove invalid license settings</source>
         <translation>無効なライセンス設定を削除</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="453"/>
-        <location filename="../lcn_info_dlg.cpp" line="543"/>
-        <location filename="../lcn_info_dlg.cpp" line="684"/>
+        <location filename="../lcn_info_dlg.cpp" line="450"/>
+        <location filename="../lcn_info_dlg.cpp" line="540"/>
+        <location filename="../lcn_info_dlg.cpp" line="681"/>
         <source>This service is not yet supported.</source>
         <translation>まだサポートしていないサービスです</translation>
     </message>
@@ -13469,6 +13848,21 @@ Use %2</source>
         <translation>URIを入力してください</translation>
     </message>
     <message>
+        <location filename="../link_man_dlg.cpp" line="94"/>
+        <source>URI is not an HTTP link</source>
+        <translation>URIはHTTPリンクではありません</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.cpp" line="121"/>
+        <source>Do you want to remove it?</source>
+        <translation>削除しますか?</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.cpp" line="129"/>
+        <source>Do you want to clear all items?</source>
+        <translation>すべての項目をクリアしますか?</translation>
+    </message>
+    <message>
         <location filename="../link_man_dlg.cpp" line="80"/>
         <source>Enter a name</source>
         <translation>名前を入力してください</translation>
@@ -13479,9 +13873,8 @@ Use %2</source>
         <translation>タイプ</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="94"/>
         <source>URI is not http link</source>
-        <translation>URIがhttpまたはhttpsではありません</translation>
+        <translation type="vanished">URIがhttpまたはhttpsではありません</translation>
     </message>
     <message>
         <location filename="../link_man_dlg.cpp" line="117"/>
@@ -13489,14 +13882,12 @@ Use %2</source>
         <translation>URIを選択してください</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="121"/>
         <source>Are you sure to remove?</source>
-        <translation>本当に削除しますか?</translation>
+        <translation type="vanished">本当に削除しますか?</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.cpp" line="129"/>
         <source>Are you sure to clear all?</source>
-        <translation>本当にすべて削除しますか?</translation>
+        <translation type="vanished">本当にすべて削除しますか?</translation>
     </message>
 </context>
 <context>
@@ -13832,9 +14223,8 @@ Use %2</source>
         <translation>ログクリア</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="774"/>
         <source>Halt Log</source>
-        <translation>ログ停止</translation>
+        <translation type="vanished">ログ停止</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="788"/>
@@ -13924,7 +14314,7 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="926"/>
         <source>Quit BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudioを終了</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="947"/>
@@ -14022,6 +14412,11 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="718"/>
         <source>ACME client</source>
         <translation>ACMEクライアント</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="774"/>
+        <source>Pause Log</source>
+        <translation>ログを一時停止</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="825"/>
@@ -14272,9 +14667,8 @@ Use %2</source>
         <translation>共通鍵の一覧と管理</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1337"/>
         <source>Cryptography Algorithm Valication Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1300"/>
@@ -14282,12 +14676,10 @@ Use %2</source>
         <translation>SSLチェック(&amp;S)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1931"/>
         <source>This file is Public Key. Open it as Public Key?</source>
-        <translation>このファイルは公開鍵です。公開鍵として開きますか?</translation>
+        <translation type="vanished">このファイルは公開鍵です。公開鍵として開きますか?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1945"/>
         <location filename="../mainwindow.cpp" line="1975"/>
         <location filename="../mainwindow.cpp" line="2022"/>
         <location filename="../mainwindow.cpp" line="2052"/>
@@ -14308,9 +14700,8 @@ Use %2</source>
         <translation>無効な秘密鍵</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2008"/>
         <source>This file is Private Key. Open it as Private Key?</source>
-        <translation>このファイルは秘密鍵です。秘密鍵として開きますか?</translation>
+        <translation type="vanished">このファイルは秘密鍵です。秘密鍵として開きますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2036"/>
@@ -14332,9 +14723,8 @@ Use %2</source>
         <translation>ツールバーを初期状態に戻しますか?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4150"/>
         <source>You have changed toolbar settings. Restart to apply it?</source>
-        <translation>ツールバー設定を変更しました。再起動しますか?</translation>
+        <translation type="vanished">ツールバー設定を変更しました。再起動しますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4183"/>
@@ -14349,9 +14739,8 @@ Use %2</source>
         <translation>ファイルの保存に失敗しました: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4215"/>
         <source>Do you want to overwrite %1 file?</source>
-        <translation>ファイル(%1)を上書きしますか?</translation>
+        <translation type="vanished">ファイル(%1)を上書きしますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4262"/>
@@ -14413,12 +14802,11 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="1521"/>
         <source>BERStudio manual</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudio マニュアル</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1526"/>
         <source>Bug or Issue Report</source>
-        <translation>バグまたは問題の報告</translation>
+        <translation type="vanished">バグまたは問題の報告</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1532"/>
@@ -14433,12 +14821,12 @@ Use %2</source>
     <message>
         <location filename="../mainwindow.cpp" line="1538"/>
         <source>&amp;About BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudioについて(&amp;A)</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1541"/>
         <source>About BERStudio</source>
-        <translation type="unfinished"></translation>
+        <translation>BERStudioについて</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2083"/>
@@ -14446,9 +14834,8 @@ Use %2</source>
         <translation>このメッセージはCMSではありません</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2229"/>
         <source>The BER is TTLV format. Do you open as TTLV format?</source>
-        <translation>このBERはTTLV形式です。TTLV形式で開きますか?</translation>
+        <translation type="vanished">このBERはTTLV形式です。TTLV形式で開きますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2238"/>
@@ -14566,6 +14953,11 @@ Use %2</source>
         <translation>PDF署名(&amp;P)</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="1337"/>
+        <source>Cryptography Algorithm Validation Program</source>
+        <translation>Cryptography Algorithm Validation Program</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="1368"/>
         <source>OCSP Client Tool</source>
         <translation>OCSPクライアントツール</translation>
@@ -14646,9 +15038,8 @@ Use %2</source>
         <translation>ログ(&amp;L)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1498"/>
         <source>Halt logging in the log tab</source>
-        <translation>ログタブのログを停止</translation>
+        <translation type="vanished">ログタブのログを停止</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1506"/>
@@ -14699,6 +15090,26 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="1906"/>
         <source>Invalid CSR file</source>
         <translation>不正なCSRファイル</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1931"/>
+        <source>This file is a Public Key. Open it as Public Key?</source>
+        <translation>このファイルは公開鍵です。公開鍵として開きますか?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1945"/>
+        <source>Replace the original key with the modified key?</source>
+        <translation>元の鍵を変更後の鍵で置き換えますか?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2008"/>
+        <source>This file is a Private Key. Open it as Private Key?</source>
+        <translation>このファイルは秘密鍵です。秘密鍵として開きますか?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2229"/>
+        <source>This data is in TTLV format. Open it as TTLV?</source>
+        <translation>このデータはTTLV形式です。TTLVとして開きますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3090"/>
@@ -14805,6 +15216,26 @@ Use %2</source>
         <location filename="../mainwindow.cpp" line="1480"/>
         <source>&amp;Settings</source>
         <translation>設定(&amp;S)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1498"/>
+        <source>Pause logging in the log tab</source>
+        <translation>ログタブのログ出力を一時停止</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1526"/>
+        <source>Report a Bug or Issue</source>
+        <translation>バグや問題を報告</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="4150"/>
+        <source>Toolbar settings changed. Restart now to apply it?</source>
+        <translation>ツールバーの設定が変更されました。適用するために今すぐ再起動しますか?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="4215"/>
+        <source>Do you want to overwrite %1?</source>
+        <translation>%1 を上書きしますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="4399"/>
@@ -15107,14 +15538,18 @@ Use %2</source>
         <translation>BER作成</translation>
     </message>
     <message>
+        <location filename="../make_ber_dlg.ui" line="38"/>
+        <source>More Types</source>
+        <translation>その他のタイプ</translation>
+    </message>
+    <message>
         <location filename="../make_ber_dlg.ui" line="45"/>
         <source>Basic Encoding Rules Encode</source>
         <translation>Basic Encoding Ruleエンコーダー</translation>
     </message>
     <message>
-        <location filename="../make_ber_dlg.ui" line="38"/>
         <source>More Type</source>
-        <translation>追加タイプ</translation>
+        <translation type="vanished">追加タイプ</translation>
     </message>
     <message>
         <location filename="../make_ber_dlg.ui" line="89"/>
@@ -15380,8 +15815,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="418"/>
-        <source>Insert DN</source>
+        <source>Enter DN</source>
         <translation>DNを入力してください</translation>
+    </message>
+    <message>
+        <source>Insert DN</source>
+        <translation type="vanished">DNを入力してください</translation>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="469"/>
@@ -15975,13 +16414,21 @@ Use %2</source>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="44"/>
-        <source>Enter a confirm password</source>
-        <translation>確認用パスワードを入力する必要があります</translation>
+        <source>Confirm the password</source>
+        <translation>パスワードを確認してください</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="50"/>
+        <source>Passwords do not match</source>
+        <translation>パスワードが一致しません</translation>
+    </message>
+    <message>
+        <source>Enter a confirm password</source>
+        <translation type="vanished">確認用パスワードを入力する必要があります</translation>
+    </message>
+    <message>
         <source>Password and Confirm are different</source>
-        <translation>パスワードと確認用パスワードが異なります</translation>
+        <translation type="vanished">パスワードと確認用パスワードが異なります</translation>
     </message>
 </context>
 <context>
@@ -16396,7 +16843,7 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.cpp" line="878"/>
         <location filename="../ocsp_client_dlg.cpp" line="1100"/>
         <source>No request available</source>
-        <translation></translation>
+        <translation>リクエストがありません</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1048"/>
@@ -16404,9 +16851,8 @@ Use %2</source>
         <translation>CA取得失敗 :%1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
         <source>failed to request : %1)</source>
-        <translation>リクエストに失敗しました: %1</translation>
+        <translation type="vanished">リクエストに失敗しました: %1</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1255"/>
@@ -16458,6 +16904,16 @@ Use %2</source>
         <translation>リクエストのエンコード失敗: %1</translation>
     </message>
     <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
+        <source>Enter OCSP URL</source>
+        <translation>OCSP URLを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1111"/>
+        <source>failed to request : %1</source>
+        <translation>リクエストに失敗しました: %1</translation>
+    </message>
+    <message>
         <location filename="../ocsp_client_dlg.cpp" line="1120"/>
         <source>OCSP message sent</source>
         <translation>OCSPメッセージを送信しました</translation>
@@ -16466,6 +16922,11 @@ Use %2</source>
         <location filename="../ocsp_client_dlg.cpp" line="1124"/>
         <source>failed to send a request to OCSP server: %1</source>
         <translation>OCSPサーバーへのリクエスト送信失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
+        <source>find an OCSP server certificate</source>
+        <translation>OCSPサーバー証明書を検索</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="1243"/>
@@ -16536,9 +16997,8 @@ Use %2</source>
         <translation type="vanished">リクエストのエンコード失敗: %1</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1093"/>
         <source>Insert OCSP URL</source>
-        <translation>OCSP URLを入力してください</translation>
+        <translation type="vanished">OCSP URLを入力してください</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -16554,9 +17014,8 @@ Use %2</source>
         <translation>OCSPサーバー証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1227"/>
         <source>find a OCSP server certificate</source>
-        <translation>OCSPサーバー証明書を参照してください</translation>
+        <translation type="vanished">OCSPサーバー証明書を参照してください</translation>
     </message>
     <message>
         <location filename="../ocsp_client_dlg.cpp" line="899"/>
@@ -16787,7 +17246,7 @@ Use %2</source>
     <message>
         <location filename="../oid_info_dlg.cpp" line="59"/>
         <location filename="../oid_info_dlg.cpp" line="61"/>
-        <location filename="../oid_info_dlg.cpp" line="247"/>
+        <location filename="../oid_info_dlg.cpp" line="246"/>
         <source>Object Identifier</source>
         <translation>オブジェクト識別子</translation>
     </message>
@@ -16807,47 +17266,55 @@ Use %2</source>
         <translation>数値識別子</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="185"/>
+        <location filename="../oid_info_dlg.cpp" line="184"/>
         <source>OID config file not set</source>
         <translation>OID設定ファイルが設定されていません</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="191"/>
-        <source>Enter a OID value</source>
+        <location filename="../oid_info_dlg.cpp" line="190"/>
+        <source>Enter an OID value</source>
         <translation>OID値を入力してください</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="198"/>
+        <location filename="../oid_info_dlg.cpp" line="223"/>
+        <source>OID(%1) has been added successfully</source>
+        <translation>OID(%1)を正常に追加しました</translation>
+    </message>
+    <message>
+        <source>Enter a OID value</source>
+        <translation type="vanished">OID値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../oid_info_dlg.cpp" line="197"/>
         <source>Enter a short name</source>
         <translation>短い名前(Short Name)を入力してください</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="207"/>
+        <location filename="../oid_info_dlg.cpp" line="206"/>
         <source>OID %1 has already been created</source>
         <translation>OID %1 は既に作成されています</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="213"/>
+        <location filename="../oid_info_dlg.cpp" line="212"/>
         <source>SN %1 has already been used</source>
         <translation>短い名前 %1 は既に使用されています</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="220"/>
+        <location filename="../oid_info_dlg.cpp" line="219"/>
         <source>failed to create OID</source>
         <translation>OIDの作成に失敗しました</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="224"/>
         <source>OID(%1) has beed added successfully</source>
-        <translation>OID(%1)の作成に成功しました</translation>
+        <translation type="vanished">OID(%1)の作成に成功しました</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="249"/>
+        <location filename="../oid_info_dlg.cpp" line="248"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../oid_info_dlg.cpp" line="251"/>
+        <location filename="../oid_info_dlg.cpp" line="250"/>
         <source>String value</source>
         <translation>文字値</translation>
     </message>
@@ -17498,11 +17965,31 @@ Use %2</source>
         <translation>CMS検証失敗: %1(%2)</translation>
     </message>
     <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2030"/>
+        <source>The PDF is already encrypted</source>
+        <translation>このPDFは既に暗号化されています</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2036"/>
+        <source>This PDF is signed. Encrypting it will invalidate the signature. Would you like to continue?</source>
+        <translation>このPDFは署名されています。暗号化すると署名が無効になります。続行しますか?</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2133"/>
+        <source>The PDF is not encrypted</source>
+        <translation>このPDFは暗号化されていません</translation>
+    </message>
+    <message>
         <location filename="../pdf_signer_dlg.cpp" line="2433"/>
         <location filename="../pdf_signer_dlg.cpp" line="2506"/>
         <location filename="../pdf_signer_dlg.cpp" line="2652"/>
         <source>Select a PDF file</source>
         <translation>PDFファイルを選択してください</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2685"/>
+        <source>DocTSP appended successfully</source>
+        <translation>DocTSPを正常に追加しました</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2805"/>
@@ -17523,14 +18010,12 @@ Use %2</source>
         <translation>PDF情報の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2030"/>
         <source>It&apos;s already encrypted</source>
-        <translation>既に暗号化されています</translation>
+        <translation type="vanished">既に暗号化されています</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2036"/>
         <source>There is an electronic signature. Encryption will result in a signature mismatch. Would you like to continue?</source>
-        <translation>電子署名があります。暗号化すると署名値が一致しなくなります。続行しますか?</translation>
+        <translation type="vanished">電子署名があります。暗号化すると署名値が一致しなくなります。続行しますか?</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2064"/>
@@ -17543,9 +18028,8 @@ Use %2</source>
         <translation>PDF暗号化失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2133"/>
         <source>It is not encrypted</source>
-        <translation>暗号化されていません</translation>
+        <translation type="vanished">暗号化されていません</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2139"/>
@@ -17604,9 +18088,8 @@ Use %2</source>
         <translation>CMS内容の取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2685"/>
         <source>append DocTSP successfully</source>
-        <translation>ドキュメントタイムスタンプの追加に成功しました</translation>
+        <translation type="vanished">ドキュメントタイムスタンプの追加に成功しました</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="2736"/>
@@ -17986,6 +18469,11 @@ Use %2</source>
         <translation>EnvelopedData生成失敗 [%1]</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="622"/>
+        <source>This message is not of SignedData type[Type:%1]</source>
+        <translation>このメッセージはSignedData型ではありません[タイプ:%1]</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="695"/>
         <source>VerifyData Success</source>
         <translation>VerifyData成功</translation>
@@ -18035,9 +18523,8 @@ Use %2</source>
         <translation>受信者用証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="806"/>
         <source>failed to develop data: %1(%2)</source>
-        <translation>DevelopData失敗: %1(%2)</translation>
+        <translation type="vanished">DevelopData失敗: %1(%2)</translation>
     </message>
     <message>
         <source>This message is not SignedData type[Type:%1]</source>
@@ -18053,9 +18540,8 @@ Use %2</source>
         <translation>不正な秘密鍵です</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="802"/>
         <source>DevelopedData Success</source>
-        <translation>DevelopedData成功</translation>
+        <translation type="vanished">DevelopedData成功</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="526"/>
@@ -18070,9 +18556,8 @@ Only RSA is supported.</source>
         <translation>この鍵アルゴリズム(%1)はサポートしていません。RSAのみサポートしています</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="622"/>
         <source>This message is not signed data type[Type:%1]</source>
-        <translation>このメッセージはSignedDataタイプではありません[タイプ:%1]</translation>
+        <translation type="vanished">このメッセージはSignedDataタイプではありません[タイプ:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="699"/>
@@ -18080,9 +18565,8 @@ Only RSA is supported.</source>
         <translation>SignedData検証失敗: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="741"/>
         <source>This message is not enveloped data type[Type:%1]</source>
-        <translation>このメッセージはEnvelopedDataタイプではありません[タイプ:%1]</translation>
+        <translation type="vanished">このメッセージはEnvelopedDataタイプではありません[タイプ:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="836"/>
@@ -18137,6 +18621,21 @@ Only RSA is supported.</source>
         <translation>証明書を指定せずに続行しますか?</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="741"/>
+        <source>This message is not of EnvelopedData type[Type:%1]</source>
+        <translation>このメッセージはEnvelopedData型ではありません[タイプ:%1]</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="802"/>
+        <source>Enveloped data decrypted</source>
+        <translation>EnvelopedDataを復号しました</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="806"/>
+        <source>failed to decrypt enveloped data: %1(%2)</source>
+        <translation>EnvelopedDataの復号に失敗しました: %1(%2)</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="1035"/>
         <source>Private key type is %1</source>
         <translation>秘密鍵タイプは%1です</translation>
@@ -18152,6 +18651,11 @@ Only RSA is supported.</source>
         <translation>データがありません</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="1685"/>
+        <source>Unsupported CMS type[%1]</source>
+        <translation>サポートされていないCMSタイプ[%1]</translation>
+    </message>
+    <message>
         <source>fail to write file: %1</source>
         <translation type="vanished">ファイルの書き込み失敗: %1</translation>
     </message>
@@ -18160,9 +18664,8 @@ Only RSA is supported.</source>
         <translation type="vanished">データファイル[%1]が保存されました</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1474"/>
         <source>This message is not data type[Type:%1]</source>
-        <translation>このメッセージはDataタイプではありません[タイプ:%1]</translation>
+        <translation type="vanished">このメッセージはDataタイプではありません[タイプ:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="1497"/>
@@ -18171,9 +18674,8 @@ Only RSA is supported.</source>
         <translation>%1 成功</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1536"/>
         <source>This message is not digest type[Type:%1]</source>
-        <translation>このメッセージはDigestタイプではありません[タイプ:%1]</translation>
+        <translation type="vanished">このメッセージはDigestタイプではありません[タイプ:%1]</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="1094"/>
@@ -18206,14 +18708,23 @@ Only RSA is supported.</source>
         <translation>データ生成失敗 [%1]</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="1474"/>
+        <source>This message is not of Data type[Type:%1]</source>
+        <translation>このメッセージはData型ではありません[タイプ:%1]</translation>
+    </message>
+    <message>
+        <location filename="../pkcs7_dlg.cpp" line="1536"/>
+        <source>This message is not of DigestData type[Type:%1]</source>
+        <translation>このメッセージはDigestData型ではありません[タイプ:%1]</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="1543"/>
         <source>Failed to get digest [%1]</source>
         <translation>ダイジェスト取得失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1685"/>
         <source>not supported CMS type[%1]</source>
-        <translation>サポートされていないCMSタイプ[%1]</translation>
+        <translation type="vanished">サポートされていないCMSタイプ[%1]</translation>
     </message>
 </context>
 <context>
@@ -19546,7 +20057,7 @@ Only RSA is supported.</source>
         <location filename="../scep_client_dlg.cpp" line="708"/>
         <location filename="../scep_client_dlg.cpp" line="881"/>
         <source>Only RSA CA certificates are supported.</source>
-        <translation type="unfinished"></translation>
+        <translation>RSA CA証明書のみサポートされています。</translation>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="751"/>
@@ -19556,8 +20067,12 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="1119"/>
+        <source>failed to make GetCRL request: %1</source>
+        <translation>GetCRLリクエストの作成に失敗しました: %1</translation>
+    </message>
+    <message>
         <source>failed to make to get crl: %1</source>
-        <translation>CRL情報の読み込みに失敗しました: %1</translation>
+        <translation type="vanished">CRL情報の読み込みに失敗しました: %1</translation>
     </message>
     <message>
         <location filename="../scep_client_dlg.cpp" line="1234"/>
@@ -20068,9 +20583,8 @@ Only RSA is supported.</source>
         <translation>信頼するCA証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="345"/>
         <source>Enter a URL (ex https://www.google.com, www.naver.com)</source>
-        <translation>URLを入力してください(例 https://www.google.com, www.naver.com)</translation>
+        <translation type="vanished">URLを入力してください(例 https://www.google.com, www.naver.com)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="487"/>
@@ -20083,9 +20597,8 @@ Only RSA is supported.</source>
         <translation>クライアント証明書を選択してください</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="854"/>
         <source>Insert URL</source>
-        <translation>URLを入力してください</translation>
+        <translation type="vanished">URLを入力してください</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="872"/>
@@ -20147,9 +20660,8 @@ Only RSA is supported.</source>
         <translation type="vanished">ルートCA取得失敗 : %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="968"/>
         <source>This ceriticate is not root( DN: %1)</source>
-        <translation>この証明書はルートではありません(DN: %1)</translation>
+        <translation type="vanished">この証明書はルートではありません(DN: %1)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="977"/>
@@ -20201,6 +20713,21 @@ Only RSA is supported.</source>
     <message>
         <source>fail to mkdir:%1</source>
         <translation type="vanished">パス作成失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="345"/>
+        <source>Enter a URL (e.g. https://www.google.com, www.naver.com)</source>
+        <translation>URLを入力してください (例: https://www.google.com, www.naver.com)</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="854"/>
+        <source>Enter URL</source>
+        <translation>URLを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="968"/>
+        <source>This certificate is not a root certificate (DN: %1)</source>
+        <translation>この証明書はルート証明書ではありません (DN: %1)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="1320"/>
@@ -20778,9 +21305,8 @@ Only RSA is supported.</source>
         <translation>共有鍵を入力してください</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="217"/>
         <source>Enter a shared number</source>
-        <translation>分割数を入力してください</translation>
+        <translation type="vanished">分割数を入力してください</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="224"/>
@@ -20799,9 +21325,23 @@ Only RSA is supported.</source>
         <translation>入力値がないか、入力タイプが正しくありません</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="264"/>
         <source>Prime value must be greater to the source value</source>
-        <translation>素数は入力値より大きくなければなりません</translation>
+        <translation type="vanished">素数は入力値より大きくなければなりません</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="188"/>
+        <source>%1 has already been added</source>
+        <translation>%1 は既に追加されています</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="217"/>
+        <source>Enter the number of shares</source>
+        <translation>シェア数を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="264"/>
+        <source>Prime value must be greater than the source value</source>
+        <translation>素数は元の値より大きくなければなりません</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="272"/>
@@ -20835,8 +21375,12 @@ Only RSA is supported.</source>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="486"/>
-        <source>Insert a prime value</source>
+        <source>Enter a prime value</source>
         <translation>素数を入力してください</translation>
+    </message>
+    <message>
+        <source>Insert a prime value</source>
+        <translation type="vanished">素数を入力してください</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="502"/>
@@ -20882,9 +21426,8 @@ Only RSA is supported.</source>
         <translation type="vanished">共有鍵を入力してください</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="188"/>
         <source>%1 is already added</source>
-        <translation>%1 は既に追加されています</translation>
+        <translation type="vanished">%1 は既に追加されています</translation>
     </message>
     <message>
         <source>Insert source value</source>
@@ -20967,6 +21510,11 @@ Only RSA is supported.</source>
         <translation>起動時にログタブを使用</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="199"/>
+        <source>Expand OCTET STRING and BIT STRING automatically</source>
+        <translation>OCTET STRING と BIT STRING を自動展開</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="264"/>
         <source>Advanced</source>
         <translation>詳細</translation>
@@ -20993,6 +21541,16 @@ Only RSA is supported.</source>
         <translation>言語(再起動が必要)</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="487"/>
+        <source>Allow changing the original key pair</source>
+        <translation>元のキーペアの変更を許可</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="504"/>
+        <source>Use fixed hex and bit value area</source>
+        <translation>16進数とビット値の領域を固定</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="364"/>
         <source>The size of the file to be read at one time</source>
         <translation>一度に読み込めるファイルのサイズ</translation>
@@ -21013,9 +21571,8 @@ Only RSA is supported.</source>
         <translation>CertMan使用の初期チェック</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="199"/>
         <source>OCTET STRING and BIT STRING automatic expansion</source>
-        <translation>OCTET STRINGとBIT STRINGを自動展開</translation>
+        <translation type="vanished">OCTET STRINGとBIT STRINGを自動展開</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="235"/>
@@ -21028,9 +21585,8 @@ Only RSA is supported.</source>
         <translation>ファイル読み込みサイズ</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="504"/>
         <source>Use fixed hex  and bit value area</source>
-        <translation>Hexおよびビット文字列情報の幅を固定</translation>
+        <translation type="vanished">Hexおよびビット文字列情報の幅を固定</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="511"/>
@@ -21038,9 +21594,8 @@ Only RSA is supported.</source>
         <translation>文字</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="487"/>
         <source>Support for changing original keypair</source>
-        <translation>元の鍵ペアの変更をサポート</translation>
+        <translation type="vanished">元の鍵ペアの変更をサポート</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="533"/>
@@ -21063,9 +21618,13 @@ Only RSA is supported.</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="133"/>
         <source>You have changed language. Restart to apply it?</source>
-        <translation>言語を変更しました。適用するために再起動しますか?</translation>
+        <translation type="vanished">言語を変更しました。適用するために再起動しますか?</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.cpp" line="133"/>
+        <source>Language changed. Restart now to apply it?</source>
+        <translation>言語が変更されました。適用するために今すぐ再起動しますか?</translation>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="144"/>
@@ -21236,7 +21795,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="269"/>
         <location filename="../sign_verify_dlg.ui" line="751"/>
         <source>Final</source>
-        <translation></translation>
+        <translation>Final</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.ui" line="25"/>
@@ -21303,7 +21862,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="256"/>
         <location filename="../sign_verify_dlg.ui" line="926"/>
         <source>Init</source>
-        <translation></translation>
+        <translation>Init</translation>
     </message>
     <message>
         <source>Base64</source>
@@ -21313,7 +21872,7 @@ Only RSA is supported.</source>
         <location filename="../sign_verify_dlg.ui" line="282"/>
         <location filename="../sign_verify_dlg.ui" line="807"/>
         <source>Update</source>
-        <translation></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="1353"/>
@@ -21496,8 +22055,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="912"/>
-        <source>You have to find src file</source>
+        <source>Select a source file</source>
         <translation>ソースファイルを選択してください</translation>
+    </message>
+    <message>
+        <source>You have to find src file</source>
+        <translation type="vanished">ソースファイルを選択してください</translation>
     </message>
     <message>
         <location filename="../sign_verify_dlg.cpp" line="954"/>
@@ -21734,7 +22297,7 @@ Use %2</source>
     <message>
         <location filename="../tsp_client_dlg.ui" line="627"/>
         <source>PKCS#7</source>
-        <translation type="unfinished"></translation>
+        <translation>PKCS#7</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.ui" line="760"/>
@@ -21820,9 +22383,8 @@ Use %2</source>
         <translation>入力値がありません</translation>
     </message>
     <message>
-        <location filename="../tsp_client_dlg.cpp" line="315"/>
         <source>Insert TSP URL</source>
-        <translation>TSP URLを入力してください</translation>
+        <translation type="vanished">TSP URLを入力してください</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -21860,6 +22422,11 @@ Use %2</source>
         <translation>TSPメッセージをエンコードしました</translation>
     </message>
     <message>
+        <location filename="../tsp_client_dlg.cpp" line="315"/>
+        <source>Enter TSP URL</source>
+        <translation>TSP URLを入力してください</translation>
+    </message>
+    <message>
         <location filename="../tsp_client_dlg.cpp" line="335"/>
         <source>Enter a username</source>
         <translation>名前を入力してください</translation>
@@ -21878,6 +22445,11 @@ Use %2</source>
         <location filename="../tsp_client_dlg.cpp" line="373"/>
         <source>failed to send a request to TSP server: %1 (STATUS: %2)</source>
         <translation>TSPサーバーへのリクエスト送信失敗: %1 (ステータス: %2)</translation>
+    </message>
+    <message>
+        <location filename="../tsp_client_dlg.cpp" line="448"/>
+        <source>Response verified successfully</source>
+        <translation>レスポンスを正常に検証しました</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="452"/>
@@ -21925,9 +22497,8 @@ Use %2</source>
         <translation type="obsolete">OCSPサーバー証明書を参照してください</translation>
     </message>
     <message>
-        <location filename="../tsp_client_dlg.cpp" line="448"/>
         <source>verify reponse successfully</source>
-        <translation>検証に成功しました</translation>
+        <translation type="vanished">検証に成功しました</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="509"/>
@@ -22199,14 +22770,18 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="275"/>
-        <source>Insert KMIP URL</source>
+        <source>Enter KMIP URL</source>
         <translation>KMIP URLを入力してください</translation>
+    </message>
+    <message>
+        <source>Insert KMIP URL</source>
+        <translation type="vanished">KMIP URLを入力してください</translation>
     </message>
     <message>
         <location filename="../ttlv_client_dlg.cpp" line="282"/>
         <location filename="../ttlv_client_dlg.cpp" line="655"/>
         <source>No request available</source>
-        <translation></translation>
+        <translation>リクエストがありません</translation>
     </message>
     <message>
         <source>There is no request</source>
@@ -22622,6 +23197,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../ttlv_encoder_dlg.cpp" line="735"/>
+        <location filename="../ttlv_encoder_dlg.cpp" line="892"/>
+        <location filename="../ttlv_encoder_dlg.cpp" line="992"/>
         <location filename="../ttlv_encoder_dlg.cpp" line="1376"/>
         <source>Invalid algorithm: %1</source>
         <translation>無効なアルゴリズム: %1</translation>
@@ -22678,9 +23255,13 @@ Use %2</source>
         <translation>選択されたノードがありません。</translation>
     </message>
     <message>
-        <location filename="../ttlv_tree_model.cpp" line="755"/>
         <source>The item is not structured</source>
-        <translation>該当アイテムは構造型ではありません</translation>
+        <translation type="vanished">該当アイテムは構造型ではありません</translation>
+    </message>
+    <message>
+        <location filename="../ttlv_tree_model.cpp" line="755"/>
+        <source>The item is not a Structure</source>
+        <translation>この項目はStructureではありません</translation>
     </message>
     <message>
         <location filename="../ttlv_tree_model.cpp" line="760"/>
@@ -23168,9 +23749,13 @@ Use %2</source>
         <translation>すべてクリア</translation>
     </message>
     <message>
-        <location filename="../vid_dlg.cpp" line="58"/>
         <source>Enter a identity value</source>
-        <translation>本人確認値を入力してください</translation>
+        <translation type="vanished">本人確認値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../vid_dlg.cpp" line="58"/>
+        <source>Enter an identity value</source>
+        <translation>Identity値を入力してください</translation>
     </message>
     <message>
         <location filename="../vid_dlg.cpp" line="59"/>
@@ -23249,6 +23834,11 @@ Use %2</source>
         <translation>比較対象</translation>
     </message>
     <message>
+        <location filename="../x509_compare_dlg.ui" line="303"/>
+        <source>Auto detection X509 type( Certificate, CRL, CSR )</source>
+        <translation>X509タイプの自動検出 ( 証明書, CRL, CSR )</translation>
+    </message>
+    <message>
         <location filename="../x509_compare_dlg.ui" line="448"/>
         <source>Show Value</source>
         <translation>値を表示</translation>
@@ -23259,9 +23849,8 @@ Use %2</source>
         <translation>BER比較</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.ui" line="303"/>
         <source>Auto dectection X509 type( Certificate, CRL, CSR )</source>
-        <translation>X509形式を自動認識( Certificate, CRL,CSR )</translation>
+        <translation type="vanished">X509形式を自動認識( Certificate, CRL,CSR )</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.ui" line="145"/>
@@ -23322,9 +23911,8 @@ Use %2</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="132"/>
         <source>%1 comparision</source>
-        <translation>%1 比較</translation>
+        <translation type="vanished">%1 比較</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="134"/>
@@ -23444,9 +24032,18 @@ Use %2</source>
         <translation>発行者名</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="103"/>
         <source>Both files A and B already exist</source>
-        <translation>AファイルとBファイルは既に存在します</translation>
+        <translation type="vanished">AファイルとBファイルは既に存在します</translation>
+    </message>
+    <message>
+        <location filename="../x509_compare_dlg.cpp" line="103"/>
+        <source>Files A and B are already loaded</source>
+        <translation>ファイルAとBは既に読み込まれています</translation>
+    </message>
+    <message>
+        <location filename="../x509_compare_dlg.cpp" line="132"/>
+        <source>%1 comparison</source>
+        <translation>%1 比較</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="486"/>
@@ -23552,8 +24149,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="1324"/>
+        <source>File A is not a %1</source>
+        <translation>ファイルAは %1 ではありません</translation>
+    </message>
+    <message>
         <source>This A file is not %1</source>
-        <translation>このAファイルは%1ではありません</translation>
+        <translation type="vanished">このAファイルは%1ではありません</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="1337"/>
