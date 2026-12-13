@@ -114,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
         
-        mMessageLabel->setText( tr("This is the %1 version").arg( berApplet->getBrandMode() ) );
+        mMessageLabel->setText( tr("This is the %1 edition").arg( berApplet->getBrandMode() ) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This is the %1 version" ).arg( berApplet->getBrandMode() );
+        QString strMsg = tr( "This is the %1 edition" ).arg( berApplet->getBrandMode() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )

@@ -1900,7 +1900,7 @@ void DocSignerDlg::clickJSON_CheckObject()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("TThe file is too large (max: 1 MB)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 

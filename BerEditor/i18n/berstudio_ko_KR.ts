@@ -326,9 +326,8 @@
         <translation type="vanished">%1이 이미 존재 합니다</translation>
     </message>
     <message>
-        <location filename="../acme_client_dlg.cpp" line="929"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <source>Verify fail: %1</source>
@@ -617,6 +616,11 @@
         <location filename="../acme_client_dlg.cpp" line="794"/>
         <source>%1 failed to parse : %2</source>
         <translation>%1 파싱 실패: %2</translation>
+    </message>
+    <message>
+        <location filename="../acme_client_dlg.cpp" line="929"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
     </message>
     <message>
         <location filename="../acme_client_dlg.cpp" line="931"/>
@@ -1229,14 +1233,13 @@
         <translation>%1 대해서..</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="25"/>
+        <location filename="../about_dlg.cpp" line="24"/>
         <source>%1 [Version %2]</source>
         <translation>%1 [버전 %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="27"/>
         <source>%1 [Unlicensed Version %2]</source>
-        <translation>%1 [Unlicensed 버전 %2]</translation>
+        <translation type="vanished">%1 [Unlicensed 버전 %2]</translation>
     </message>
     <message>
         <source>This program is a freeware tool created using open source.If you do not use this for commercial purposes, you can use it freely </source>
@@ -1271,7 +1274,7 @@
         <translation type="vanished">이 프로그램은 다음과 다른 라이센스를 가진 소프트웨어에 연결됩니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="118"/>
+        <location filename="../about_dlg.cpp" line="114"/>
         <source>Third party software that may be contained in this application.</source>
         <translation>이 애플리케이션에 포함될 수 있는 타사 소프트웨어.</translation>
     </message>
@@ -1431,8 +1434,12 @@ mailto : jykim74@gmail.com</translation>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../ber_check_dlg.cpp" line="142"/>
         <source>find a source</source>
+        <translation type="vanished">소스를 찾으세요</translation>
+    </message>
+    <message>
+        <location filename="../ber_check_dlg.cpp" line="142"/>
+        <source>Find a source</source>
         <translation>소스를 찾으세요</translation>
     </message>
     <message>
@@ -2214,39 +2221,39 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">라이선스가 맞지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="269"/>
-        <location filename="../ber_applet.cpp" line="343"/>
+        <location filename="../ber_applet.cpp" line="274"/>
+        <location filename="../ber_applet.cpp" line="348"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="274"/>
+        <location filename="../ber_applet.cpp" line="279"/>
         <source>Diagnose with AI</source>
         <translation>AI로 진단하기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="353"/>
-        <location filename="../ber_applet.cpp" line="367"/>
-        <location filename="../ber_applet.cpp" line="399"/>
-        <location filename="../ber_applet.cpp" line="423"/>
+        <location filename="../ber_applet.cpp" line="358"/>
+        <location filename="../ber_applet.cpp" line="372"/>
+        <location filename="../ber_applet.cpp" line="404"/>
+        <location filename="../ber_applet.cpp" line="428"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="354"/>
-        <location filename="../ber_applet.cpp" line="400"/>
-        <location filename="../ber_applet.cpp" line="424"/>
+        <location filename="../ber_applet.cpp" line="359"/>
+        <location filename="../ber_applet.cpp" line="405"/>
+        <location filename="../ber_applet.cpp" line="429"/>
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="368"/>
-        <location filename="../ber_applet.cpp" line="401"/>
+        <location filename="../ber_applet.cpp" line="373"/>
+        <location filename="../ber_applet.cpp" line="406"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="389"/>
+        <location filename="../ber_applet.cpp" line="394"/>
         <source>There is an invalid format character: %1</source>
         <translation>형식에 맞지 않는 문자가 있습니다: %1</translation>
     </message>
@@ -3246,6 +3253,12 @@ mailto : jykim74@gmail.com</translation>
         <translation>전체 길이를 입력하세요</translation>
     </message>
     <message>
+        <location filename="../cavp_dlg2.cpp" line="301"/>
+        <location filename="../cavp_dlg2.cpp" line="363"/>
+        <source>Enter content</source>
+        <translation>내용을 입력하세요</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg2.cpp" line="443"/>
         <source>%1 file saved successfully</source>
         <translation>%1 파일을 성공적으로 저장했습니다</translation>
@@ -3265,10 +3278,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>전체 길이 비트를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="301"/>
-        <location filename="../cavp_dlg2.cpp" line="363"/>
         <source>Enter a content</source>
-        <translation>내용을 입력하세요</translation>
+        <translation type="vanished">내용을 입력하세요</translation>
     </message>
     <message>
         <source>%1 file save successfully</source>
@@ -4839,8 +4850,12 @@ mailto : jykim74@gmail.com</translation>
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="141"/>
+        <source>The CRL has been saved to the manager folder</source>
+        <translation>CRL이 관리 폴더에 저장되었습니다</translation>
+    </message>
+    <message>
         <source>The CRL is saved to manager folder</source>
-        <translation>CRL을 관리 폴더에 저장 하였습니다</translation>
+        <translation type="vanished">CRL을 관리 폴더에 저장 하였습니다</translation>
     </message>
     <message>
         <location filename="../crl_info_dlg.cpp" line="144"/>
@@ -5282,10 +5297,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>디코딩</translation>
     </message>
     <message>
-        <location filename="../cert_id_dlg.cpp" line="61"/>
-        <location filename="../cert_id_dlg.cpp" line="192"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <source>Verify Err: %1</source>
@@ -5305,6 +5318,12 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../cert_id_dlg.cpp" line="213"/>
         <source>Verify</source>
         <translation>검증</translation>
+    </message>
+    <message>
+        <location filename="../cert_id_dlg.cpp" line="61"/>
+        <location filename="../cert_id_dlg.cpp" line="192"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
     </message>
     <message>
         <location filename="../cert_id_dlg.cpp" line="65"/>
@@ -5698,9 +5717,25 @@ mailto : jykim74@gmail.com</translation>
         <translation>정말로 저장 하겠습니까?</translation>
     </message>
     <message>
+        <location filename="../cert_info_dlg.cpp" line="626"/>
+        <location filename="../cert_info_dlg.cpp" line="648"/>
+        <source>The certificate has been saved to the manager folder</source>
+        <translation>인증서가 관리 폴더에 저장되었습니다</translation>
+    </message>
+    <message>
         <location filename="../cert_info_dlg.cpp" line="673"/>
         <source>The file(%1) already exists</source>
         <translation>해당파일(%1)은 이미 존재합니다</translation>
+    </message>
+    <message>
+        <location filename="../cert_info_dlg.cpp" line="683"/>
+        <source>The certificate has been saved to the trusted CA folder</source>
+        <translation>인증서가 신뢰할 수 있는 CA 폴더에 저장되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../cert_info_dlg.cpp" line="686"/>
+        <source>Failed to save the certificate to the trusted CA folder: %1</source>
+        <translation>신뢰할 수 있는 CA 폴더에 인증서 저장 실패: %1</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.cpp" line="802"/>
@@ -5873,10 +5908,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>인증서나 CRL 을 PEM 으로 저장</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.cpp" line="626"/>
-        <location filename="../cert_info_dlg.cpp" line="648"/>
         <source>The certificate is saved to manager folder</source>
-        <translation>인증서를 관리 폴더에 저장 하였습니다</translation>
+        <translation type="vanished">인증서를 관리 폴더에 저장 하였습니다</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.cpp" line="629"/>
@@ -5889,14 +5922,12 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">해당파일(%1)은 이미 존재합니다</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.cpp" line="683"/>
         <source>The Certificate saved to trusted CA directory</source>
-        <translation>인증서가 신뢰CA목록에 저장 되었습니다</translation>
+        <translation type="vanished">인증서가 신뢰CA목록에 저장 되었습니다</translation>
     </message>
     <message>
-        <location filename="../cert_info_dlg.cpp" line="686"/>
         <source>The Certificate failed to save to trusted CA directory [%1]</source>
-        <translation>인증서가 신뢰 CA목록 저장에 실패함 [%1]</translation>
+        <translation type="vanished">인증서가 신뢰 CA목록 저장에 실패함 [%1]</translation>
     </message>
     <message>
         <source>Path verification result : %1 (%2)</source>
@@ -6091,6 +6122,11 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../cert_man_dlg.cpp" line="434"/>
         <source>View Trust</source>
         <translation>신뢰 보기</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.ui" line="14"/>
+        <source>Certificate Manager</source>
+        <translation>인증서 관리자</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.ui" line="1081"/>
@@ -6329,9 +6365,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>CRL 추가</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.ui" line="14"/>
         <source>Certificate Manage</source>
-        <translation>인증서 관리</translation>
+        <translation type="vanished">인증서 관리</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.ui" line="398"/>
@@ -6925,9 +6960,8 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">개인키 변경 실패 : %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="2368"/>
         <source>The private key password is changed successfully</source>
-        <translation>개인키 암호 변경에 성공하였습니다</translation>
+        <translation type="vanished">개인키 암호 변경에 성공하였습니다</translation>
     </message>
     <message>
         <source>fail to read the certificate</source>
@@ -7127,8 +7161,14 @@ mailto : jykim74@gmail.com</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2240"/>
+        <location filename="../cert_man_dlg.cpp" line="4218"/>
         <source>failed to write the private key and certificate: %1</source>
         <translation>개인키와 인증서 쓰기 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="2368"/>
+        <source>The private key password has been changed</source>
+        <translation>개인키 암호가 변경되었습니다</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="2425"/>
@@ -7139,6 +7179,11 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../cert_man_dlg.cpp" line="2718"/>
         <source>This certificate is not a CA certificate</source>
         <translation>이 인증서는 CA 인증서가 아닙니다</translation>
+    </message>
+    <message>
+        <location filename="../cert_man_dlg.cpp" line="3345"/>
+        <source>The trusted CA has been deleted</source>
+        <translation>신뢰할 수 있는 CA가 삭제되었습니다</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="3651"/>
@@ -7203,9 +7248,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>PFX 읽기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="4218"/>
         <source>failed to write the private and certificate: %1</source>
-        <translation>개인키와 인증서 쓰기 실패: %1</translation>
+        <translation type="vanished">개인키와 인증서 쓰기 실패: %1</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="4339"/>
@@ -7241,9 +7285,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>정말로 지우시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../cert_man_dlg.cpp" line="3345"/>
         <source>Trust CA has been deleted</source>
-        <translation>해당 신뢰 CA 삭제 했습니다</translation>
+        <translation type="vanished">해당 신뢰 CA 삭제 했습니다</translation>
     </message>
     <message>
         <location filename="../cert_man_dlg.cpp" line="3349"/>
@@ -8473,8 +8516,12 @@ mailto : jykim74@gmail.com</translation>
     </message>
     <message>
         <location filename="../data_converter_dlg.cpp" line="131"/>
+        <source>The file is too large (max: 1 MB)</source>
+        <translation>파일이 너무 큽니다 (최대: 1 MB)</translation>
+    </message>
+    <message>
         <source>The file size is too large(Max:1M)</source>
-        <translation>파일 사이즈가 너무 큽니다(최대 1M)</translation>
+        <translation type="vanished">파일 사이즈가 너무 큽니다(최대 1M)</translation>
     </message>
     <message>
         <location filename="../data_converter_dlg.cpp" line="161"/>
@@ -9337,17 +9384,8 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">값</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="737"/>
-        <location filename="../doc_signer_dlg.cpp" line="1903"/>
-        <location filename="../doc_signer_dlg.cpp" line="1974"/>
-        <location filename="../doc_signer_dlg.cpp" line="2090"/>
-        <location filename="../doc_signer_dlg.cpp" line="2271"/>
-        <location filename="../doc_signer_dlg.cpp" line="2368"/>
-        <location filename="../doc_signer_dlg.cpp" line="2467"/>
-        <location filename="../doc_signer_dlg.cpp" line="2587"/>
-        <location filename="../doc_signer_dlg.cpp" line="2666"/>
         <source>The file size is too large(Max:1M)</source>
-        <translation>파일 사이즈가 너무 큽니다(최대 1M)</translation>
+        <translation type="vanished">파일 사이즈가 너무 큽니다(최대 1M)</translation>
     </message>
     <message>
         <source>Enter a CMS data</source>
@@ -9402,9 +9440,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>다이제스트 얻기 성공 [검증:%1]</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1936"/>
         <source>Payload is object</source>
-        <translation>페이로드는 객체이다</translation>
+        <translation type="vanished">페이로드는 객체이다</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2010"/>
@@ -9460,9 +9497,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>입력 본문은 유효한 XML 입니다</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="2497"/>
         <source>Enter a data</source>
-        <translation>데이타를 입력하세요</translation>
+        <translation type="vanished">데이타를 입력하세요</translation>
     </message>
     <message>
         <source>find a source pdf</source>
@@ -9572,6 +9608,11 @@ mailto : jykim74@gmail.com</translation>
         <translation>데이타 만들기 실패: %1</translation>
     </message>
     <message>
+        <location filename="../doc_signer_dlg.cpp" line="1808"/>
+        <source>Data retrieved successfully</source>
+        <translation>데이터를 성공적으로 가져왔습니다</translation>
+    </message>
+    <message>
         <location filename="../doc_signer_dlg.cpp" line="1812"/>
         <source>failed to get data: %1</source>
         <translation>데이타 가져오기 실패: %1</translation>
@@ -9580,6 +9621,15 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../doc_signer_dlg.cpp" line="1867"/>
         <source>failed to get digest: %1</source>
         <translation>다이제스트 얻기 실패: %1</translation>
+    </message>
+    <message>
+        <source>TThe file is too large (max: 1 MB)</source>
+        <translation type="vanished">파일이 너무 큽니다 (최대: 1 MB)</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1936"/>
+        <source>Payload is a valid JSON object</source>
+        <translation>페이로드가 유효한 JSON 오브젝트입니다</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2120"/>
@@ -9592,6 +9642,11 @@ mailto : jykim74@gmail.com</translation>
         <translation>서명 생성 실패: %1</translation>
     </message>
     <message>
+        <location filename="../doc_signer_dlg.cpp" line="2497"/>
+        <source>Enter data</source>
+        <translation>데이타를 입력하세요</translation>
+    </message>
+    <message>
         <location filename="../doc_signer_dlg.cpp" line="2549"/>
         <source>failed to encrypt: %1</source>
         <translation>암호화 실패: %1</translation>
@@ -9600,6 +9655,11 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../doc_signer_dlg.cpp" line="2598"/>
         <source>Enter an XML body that contains a signature</source>
         <translation>서명이 포함된 XML 본문을 입력하세요</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="2625"/>
+        <source>XML Verification succeeded</source>
+        <translation>XML 검증 성공</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2731"/>
@@ -9712,10 +9772,8 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">서명된 데이타 CMS 메세지가 아닙니다</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1448"/>
-        <location filename="../doc_signer_dlg.cpp" line="2140"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <source>fail to verify: %1</source>
@@ -9764,9 +9822,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>검증 실패 : %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="728"/>
         <source>find a source</source>
-        <translation>소스를 찾으세요</translation>
+        <translation type="vanished">소스를 찾으세요</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="882"/>
@@ -9782,6 +9839,12 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../doc_signer_dlg.cpp" line="1356"/>
         <source>Signed data created successfully</source>
         <translation>서명 데이터를 성공적으로 생성했습니다</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="1448"/>
+        <location filename="../doc_signer_dlg.cpp" line="2140"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="1548"/>
@@ -9892,6 +9955,24 @@ mailto : jykim74@gmail.com</translation>
         <translation>서명자 인증서 가져오기 실패: %1</translation>
     </message>
     <message>
+        <location filename="../doc_signer_dlg.cpp" line="728"/>
+        <source>Find a source</source>
+        <translation>소스를 찾으세요</translation>
+    </message>
+    <message>
+        <location filename="../doc_signer_dlg.cpp" line="737"/>
+        <location filename="../doc_signer_dlg.cpp" line="1903"/>
+        <location filename="../doc_signer_dlg.cpp" line="1974"/>
+        <location filename="../doc_signer_dlg.cpp" line="2090"/>
+        <location filename="../doc_signer_dlg.cpp" line="2271"/>
+        <location filename="../doc_signer_dlg.cpp" line="2368"/>
+        <location filename="../doc_signer_dlg.cpp" line="2467"/>
+        <location filename="../doc_signer_dlg.cpp" line="2587"/>
+        <location filename="../doc_signer_dlg.cpp" line="2666"/>
+        <source>The file is too large (max: 1 MB)</source>
+        <translation>파일이 너무 큽니다 (최대: 1 MB)</translation>
+    </message>
+    <message>
         <location filename="../doc_signer_dlg.cpp" line="768"/>
         <source>Enter source data</source>
         <translation>소스 데이타를 입력하세요</translation>
@@ -9968,9 +10049,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>이것은 데이타 메세지가 아닙니다: %1</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="1808"/>
         <source>Get OK</source>
-        <translation>가져오기 성공</translation>
+        <translation type="vanished">가져오기 성공</translation>
     </message>
     <message>
         <source>fail to get data: %1</source>
@@ -10043,9 +10123,8 @@ mailto : jykim74@gmail.com</translation>
         <translation type="vanished">본문에 XML 서명 데이타를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../doc_signer_dlg.cpp" line="2625"/>
         <source>XML Verify OK</source>
-        <translation>XML 검증 성공</translation>
+        <translation type="vanished">XML 검증 성공</translation>
     </message>
     <message>
         <location filename="../doc_signer_dlg.cpp" line="2727"/>
@@ -10243,10 +10322,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>개인키 복호화 실패: %1</translation>
     </message>
     <message>
-        <location filename="../est_client_dlg.cpp" line="408"/>
-        <location filename="../est_client_dlg.cpp" line="413"/>
         <source>It is not supported</source>
-        <translation>지원하지 않습니다</translation>
+        <translation type="vanished">지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../est_client_dlg.cpp" line="292"/>
@@ -10272,6 +10349,12 @@ mailto : jykim74@gmail.com</translation>
         <location filename="../est_client_dlg.cpp" line="350"/>
         <source>Select a certificate</source>
         <translation>인증서를 선택하세요</translation>
+    </message>
+    <message>
+        <location filename="../est_client_dlg.cpp" line="408"/>
+        <location filename="../est_client_dlg.cpp" line="413"/>
+        <source>This operation is not supported</source>
+        <translation>이 작업은 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../est_client_dlg.cpp" line="426"/>
@@ -10619,6 +10702,11 @@ mailto : jykim74@gmail.com</translation>
         <translation>변경에 실패 했습니다: %1</translation>
     </message>
     <message>
+        <location filename="../edit_value_dlg.cpp" line="309"/>
+        <source>The parent item is not a constructed type.</source>
+        <translation>상위 아이템이 Constructed 타입이 아닙니다.</translation>
+    </message>
+    <message>
         <location filename="../edit_value_dlg.cpp" line="356"/>
         <source>failed to insert</source>
         <translation>입력에 실패 했습니다</translation>
@@ -10641,9 +10729,8 @@ mailto : jykim74@gmail.com</translation>
         <translation>최상위 노드는 추가 될 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../edit_value_dlg.cpp" line="309"/>
         <source>Parent item is not constructed.</source>
-        <translation>상위 노드가 구조적이지 않습니다</translation>
+        <translation type="vanished">상위 노드가 구조적이지 않습니다</translation>
     </message>
     <message>
         <location filename="../edit_value_dlg.cpp" line="314"/>
@@ -11116,6 +11203,12 @@ Do you want to delete the file and continue?</source>
         <translation>대상 파일 [%1] 이 이미 존재 합니다. 대상 파일을 지우고 계속 하시겠습니까?</translation>
     </message>
     <message>
+        <location filename="../enc_dec_dlg.cpp" line="707"/>
+        <location filename="../enc_dec_dlg.cpp" line="1612"/>
+        <source>File (%1) saved successfully</source>
+        <translation>파일(%1) 저장 성공</translation>
+    </message>
+    <message>
         <source>fail to read file: %1</source>
         <translation type="vanished">파일 읽기 실패: %1</translation>
     </message>
@@ -11139,10 +11232,8 @@ Do you want to delete the file and continue?</source>
         <translation>파일에 추가 하기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../enc_dec_dlg.cpp" line="707"/>
-        <location filename="../enc_dec_dlg.cpp" line="1612"/>
         <source>File(%1) save was successful</source>
-        <translation>파일(%1) 저장에 성공하였습니다</translation>
+        <translation type="vanished">파일(%1) 저장에 성공하였습니다</translation>
     </message>
     <message>
         <location filename="../enc_dec_dlg.cpp" line="761"/>
@@ -13050,8 +13141,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../key_add_dlg.cpp" line="232"/>
+        <source>The key length must be %1 bytes</source>
+        <translation>키 길이는 %1 바이트여야 합니다</translation>
+    </message>
+    <message>
         <source>Key Length is not %1 bytes</source>
-        <translation>키 길이가 %1 바이트가 아닙니다</translation>
+        <translation type="vanished">키 길이가 %1 바이트가 아닙니다</translation>
     </message>
 </context>
 <context>
@@ -13718,9 +13813,8 @@ Use %2</source>
 <context>
     <name>KeyManDlg</name>
     <message>
-        <location filename="../key_man_dlg.ui" line="14"/>
         <source>Key Manage</source>
-        <translation>키 관리</translation>
+        <translation type="vanished">키 관리</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.ui" line="71"/>
@@ -13736,6 +13830,11 @@ Use %2</source>
         <location filename="../key_man_dlg.ui" line="96"/>
         <source>PBKDF2</source>
         <translation>PBKDF2</translation>
+    </message>
+    <message>
+        <location filename="../key_man_dlg.ui" line="14"/>
+        <source>Key Manager</source>
+        <translation>키 관리자</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.ui" line="51"/>
@@ -14169,9 +14268,8 @@ Use %2</source>
         <translation>KEK 용 대칭키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../key_man_dlg.cpp" line="586"/>
         <source>Must be 16 bytes or more in KW mode</source>
-        <translation>KW 모드에서는 16바이트 이상이어야 합니다</translation>
+        <translation type="vanished">KW 모드에서는 16바이트 이상이어야 합니다</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="614"/>
@@ -14240,6 +14338,11 @@ Use %2</source>
         <location filename="../key_man_dlg.cpp" line="471"/>
         <source>failed to make key: %1</source>
         <translation>키 만들기 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../key_man_dlg.cpp" line="586"/>
+        <source>The key must be at least 16 bytes in KW mode</source>
+        <translation>KW 모드에서는 키가 최소 16 바이트여야 합니다</translation>
     </message>
     <message>
         <location filename="../key_man_dlg.cpp" line="931"/>
@@ -14396,6 +14499,11 @@ Use %2</source>
         <translation>C</translation>
     </message>
     <message>
+        <location filename="../key_pair_man_dlg.ui" line="14"/>
+        <source>KeyPair Manager</source>
+        <translation>키 쌍 관리자</translation>
+    </message>
+    <message>
         <location filename="../key_pair_man_dlg.ui" line="383"/>
         <location filename="../key_pair_man_dlg.ui" line="568"/>
         <source>V</source>
@@ -14501,9 +14609,8 @@ Use %2</source>
         <translation>내보내기</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.ui" line="14"/>
         <source>KeyPair Manage</source>
-        <translation>키 쌍 관리</translation>
+        <translation type="vanished">키 쌍 관리</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.ui" line="174"/>
@@ -15000,10 +15107,8 @@ Use %2</source>
         <translation type="vanished">공개키 파일 쓰기 실패</translation>
     </message>
     <message>
-        <location filename="../key_pair_man_dlg.cpp" line="1085"/>
-        <location filename="../key_pair_man_dlg.cpp" line="1718"/>
         <source>Key pair saving was successful</source>
-        <translation>키 쌍 저장에 성공하였습니다</translation>
+        <translation type="vanished">키 쌍 저장에 성공하였습니다</translation>
     </message>
     <message>
         <source>fail to write: %1</source>
@@ -15034,6 +15139,12 @@ Use %2</source>
         <location filename="../key_pair_man_dlg.cpp" line="858"/>
         <source>Replace the original key with the modified key?</source>
         <translation>원본 키를 수정된 키로 바꾸시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../key_pair_man_dlg.cpp" line="1085"/>
+        <location filename="../key_pair_man_dlg.cpp" line="1718"/>
+        <source>Key pair saved successfully</source>
+        <translation>키 쌍을 성공적으로 저장했습니다</translation>
     </message>
     <message>
         <location filename="../key_pair_man_dlg.cpp" line="1153"/>
@@ -15175,7 +15286,7 @@ Use %2</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="419"/>
-        <location filename="../lcn_info_dlg.cpp" line="767"/>
+        <location filename="../lcn_info_dlg.cpp" line="766"/>
         <source>Get</source>
         <translation>가져오기</translation>
     </message>
@@ -15234,17 +15345,17 @@ Use %2</source>
         <translation type="vanished">이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="556"/>
+        <location filename="../lcn_info_dlg.cpp" line="555"/>
         <source>Please enter a license key</source>
         <translation>라이센스 키를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="565"/>
+        <location filename="../lcn_info_dlg.cpp" line="564"/>
         <source>failed to get license %1 : %2</source>
         <translation>라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="701"/>
+        <location filename="../lcn_info_dlg.cpp" line="700"/>
         <source>failed to renew license %1 : %2</source>
         <translation>라이선스 갱신 실패 %1 : %2</translation>
     </message>
@@ -15261,64 +15372,71 @@ Use %2</source>
         <translation type="vanished">%1은 라이선스 버전 입니다.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="114"/>
         <source>This %1 is a licensed version</source>
-        <translation>이 %1은(는) 라이선스 버전입니다</translation>
+        <translation type="vanished">이 %1은(는) 라이선스 버전입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="119"/>
         <source>This %1 is an unlicensed version</source>
-        <translation>%1은 라이선스가 없는 버전 입니다</translation>
+        <translation type="vanished">%1은 라이선스가 없는 버전 입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="128"/>
+        <location filename="../lcn_info_dlg.cpp" line="131"/>
         <source>[Expired:%1]</source>
         <translation>[만료 일자: %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="136"/>
         <source>[No license]</source>
-        <translation>[라이선스 없음]</translation>
+        <translation type="vanished">[라이선스 없음]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="220"/>
+        <source>This is the %1 version</source>
+        <translation type="vanished">%1 버전입니다</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="117"/>
+        <location filename="../lcn_info_dlg.cpp" line="122"/>
+        <source>This is the %1 edition</source>
+        <translation>%1 에디션입니다</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="219"/>
         <source>Notice: </source>
         <translation>알림: </translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="549"/>
+        <location filename="../lcn_info_dlg.cpp" line="548"/>
         <source>Please enter an email</source>
         <translation>이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="576"/>
+        <location filename="../lcn_info_dlg.cpp" line="575"/>
         <source>failed to parse license [%1]</source>
         <translation>라이선스 파싱 실패: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="584"/>
+        <location filename="../lcn_info_dlg.cpp" line="583"/>
         <source>The license is not valid:%1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="596"/>
-        <location filename="../lcn_info_dlg.cpp" line="712"/>
+        <location filename="../lcn_info_dlg.cpp" line="595"/>
+        <location filename="../lcn_info_dlg.cpp" line="711"/>
         <source>Your current license has a longer usage period.</source>
         <translation>현재 라이선스가 더 긴 기간입니다.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="614"/>
-        <location filename="../lcn_info_dlg.cpp" line="737"/>
+        <location filename="../lcn_info_dlg.cpp" line="613"/>
+        <location filename="../lcn_info_dlg.cpp" line="736"/>
         <source>The license changed. Restart now to apply it?</source>
         <translation>라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="635"/>
+        <location filename="../lcn_info_dlg.cpp" line="634"/>
         <source>An email address is required to issue a free license.</source>
         <translation>무료 라이선스 발급을 위해서 이메일 주소가 필요합니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="640"/>
+        <location filename="../lcn_info_dlg.cpp" line="639"/>
         <source>Would you like to request a free license?</source>
         <translation>무료 라이선스를 요청 하겠습니까?</translation>
     </message>
@@ -15327,22 +15445,22 @@ Use %2</source>
         <translation type="vanished">메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="647"/>
+        <location filename="../lcn_info_dlg.cpp" line="646"/>
         <source>failed to get free license %1 : %2</source>
         <translation>무료 라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="660"/>
+        <location filename="../lcn_info_dlg.cpp" line="659"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>무료 라이선스가 발급 되었습니다. 다시 시작 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="689"/>
+        <location filename="../lcn_info_dlg.cpp" line="688"/>
         <source>There is currently no license.</source>
         <translation>현재 라이선스가 없습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="763"/>
+        <location filename="../lcn_info_dlg.cpp" line="762"/>
         <source>Find</source>
         <translation>찾기</translation>
     </message>
@@ -15351,17 +15469,17 @@ Use %2</source>
         <translation type="vanished">라이선스 갱신 실패: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="725"/>
+        <location filename="../lcn_info_dlg.cpp" line="724"/>
         <source>License is invalid : %1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="746"/>
+        <location filename="../lcn_info_dlg.cpp" line="745"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>유효하지 않는 라이선스를 제거 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="753"/>
+        <location filename="../lcn_info_dlg.cpp" line="752"/>
         <source>Remove invalid license settings</source>
         <translation>유효하지 않는 라이선스 설정 제거하기</translation>
     </message>
@@ -15374,9 +15492,9 @@ Use %2</source>
         <translation type="vanished">라이선스가 발급 되지 않았습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="450"/>
-        <location filename="../lcn_info_dlg.cpp" line="540"/>
-        <location filename="../lcn_info_dlg.cpp" line="681"/>
+        <location filename="../lcn_info_dlg.cpp" line="449"/>
+        <location filename="../lcn_info_dlg.cpp" line="539"/>
+        <location filename="../lcn_info_dlg.cpp" line="680"/>
         <source>This service is not yet supported.</source>
         <translation>아직 지원하지 않는 서비스 입니다</translation>
     </message>
@@ -15416,14 +15534,12 @@ Use %2</source>
 <context>
     <name>LinkManDlg</name>
     <message>
-        <location filename="../link_man_dlg.ui" line="14"/>
         <source>Link Manage Window</source>
-        <translation>링크 관리 창</translation>
+        <translation type="vanished">링크 관리 창</translation>
     </message>
     <message>
-        <location filename="../link_man_dlg.ui" line="25"/>
         <source>Link Manage</source>
-        <translation>링크 관리</translation>
+        <translation type="vanished">링크 관리</translation>
     </message>
     <message>
         <location filename="../link_man_dlg.ui" line="72"/>
@@ -15439,6 +15555,16 @@ Use %2</source>
     <message>
         <source>URL Address</source>
         <translation type="vanished">URL 주소</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.ui" line="14"/>
+        <source>Link Manager Window</source>
+        <translation>링크 관리자 창</translation>
+    </message>
+    <message>
+        <location filename="../link_man_dlg.ui" line="25"/>
+        <source>Link Manager</source>
+        <translation>링크 관리자</translation>
     </message>
     <message>
         <location filename="../link_man_dlg.ui" line="92"/>
@@ -16229,17 +16355,27 @@ Use %2</source>
         <translation>BER 데이타 체크</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="1337"/>
+        <source>Cryptographic Algorithm Validation Program</source>
+        <translation>암호 알고리즘 검증 프로그램</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2083"/>
+        <source>This message is not CMS</source>
+        <translation>CMS 메세지가 아닙니다</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="2229"/>
         <source>This data is in TTLV format. Open it as TTLV?</source>
         <translation>이 데이터는 TTLV 형식입니다. TTLV로 여시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4150"/>
+        <location filename="../mainwindow.cpp" line="4147"/>
         <source>Toolbar settings changed. Restart now to apply it?</source>
         <translation>툴바 설정이 변경되었습니다. 적용을 위해 지금 다시 시작하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4215"/>
+        <location filename="../mainwindow.cpp" line="4212"/>
         <source>Do you want to overwrite %1?</source>
         <translation>%1을(를) 덮어쓰시겠습니까?</translation>
     </message>
@@ -16451,12 +16587,12 @@ Use %2</source>
         <translation type="vanished">이 CMS 타입은 지원 하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3078"/>
+        <location filename="../mainwindow.cpp" line="3075"/>
         <source>The current data has been changed. Do you want to save the changed data?</source>
         <translation>현재  데이타가 변경 되었습니다. 변경된 데이타을 저장 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4138"/>
+        <location filename="../mainwindow.cpp" line="4135"/>
         <source>Would you like to change to the initial toolbar view?</source>
         <translation>초기 툴바 상태로 변경 하겠습니까?</translation>
     </message>
@@ -16469,14 +16605,14 @@ Use %2</source>
         <translation type="vanished">이 파일을 TTLV 파일로 덮어 쓰겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4183"/>
-        <location filename="../mainwindow.cpp" line="4240"/>
+        <location filename="../mainwindow.cpp" line="4180"/>
+        <location filename="../mainwindow.cpp" line="4237"/>
         <source>Saved to file [%1]</source>
         <translation>파일에 저장 되었습니다 [%1]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4187"/>
-        <location filename="../mainwindow.cpp" line="4244"/>
+        <location filename="../mainwindow.cpp" line="4184"/>
+        <location filename="../mainwindow.cpp" line="4241"/>
         <source>failed to save file: %1</source>
         <translation>파일 저장에 실패 하였습니다: %1</translation>
     </message>
@@ -16485,17 +16621,17 @@ Use %2</source>
         <translation type="vanished">파일(%1)을 덮어 쓰겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4262"/>
+        <location filename="../mainwindow.cpp" line="4259"/>
         <source>Start logging</source>
         <translation>로그 기록 시작</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4269"/>
+        <location filename="../mainwindow.cpp" line="4266"/>
         <source>Stop logging</source>
         <translation>로그 기록 중지</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4366"/>
+        <location filename="../mainwindow.cpp" line="4363"/>
         <source>The data is not TTLV format</source>
         <translation>이 데이타는 TTLV 포맷이 아닙니다</translation>
     </message>
@@ -16602,9 +16738,8 @@ Use %2</source>
         <translation>이 파일은 개인 키입니다. 개인 키로 여시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2083"/>
         <source>This message is not CMS.</source>
-        <translation>이 메세지는 CMS가 아닙니다</translation>
+        <translation type="vanished">이 메세지는 CMS가 아닙니다</translation>
     </message>
     <message>
         <source>The BER is TTLV format. Do you open as TTLV format?</source>
@@ -16621,7 +16756,7 @@ Use %2</source>
         <translation>이 데이타는 잘못된 BER 포맷입니다</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3022"/>
+        <location filename="../mainwindow.cpp" line="3019"/>
         <source>Certificate Management</source>
         <translation>인증서 관리</translation>
     </message>
@@ -16734,9 +16869,8 @@ Use %2</source>
         <translation>PDF 서명자(&amp;P)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1337"/>
         <source>Cryptography Algorithm Validation Program</source>
-        <translation>Cryptography Algorithm Validation Program</translation>
+        <translation type="vanished">Cryptography Algorithm Validation Program</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1368"/>
@@ -16882,17 +17016,17 @@ Use %2</source>
         <translation type="vanished">[소스가 PEM 형식인 경우 또는 소스 DER 파일이 변경 됨] DER 형식으로 저장 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3090"/>
+        <location filename="../mainwindow.cpp" line="3087"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3093"/>
+        <location filename="../mainwindow.cpp" line="3090"/>
         <source>Select All</source>
         <translation>전체 선택</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3096"/>
+        <location filename="../mainwindow.cpp" line="3093"/>
         <source>Unselect All</source>
         <translation>선택 해제</translation>
     </message>
@@ -16901,9 +17035,9 @@ Use %2</source>
         <translation type="vanished">라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4321"/>
-        <location filename="../mainwindow.cpp" line="4346"/>
-        <location filename="../mainwindow.cpp" line="4360"/>
+        <location filename="../mainwindow.cpp" line="4318"/>
+        <location filename="../mainwindow.cpp" line="4343"/>
+        <location filename="../mainwindow.cpp" line="4357"/>
         <source>There is no data</source>
         <translation>데이타가 없습니다</translation>
     </message>
@@ -17109,7 +17243,7 @@ Use %2</source>
         <translation type="vanished">다른 이름으로 저장...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4399"/>
+        <location filename="../mainwindow.cpp" line="4396"/>
         <source>Print Document</source>
         <translation>문서 인쇄</translation>
     </message>
@@ -17980,9 +18114,13 @@ Use %2</source>
         <translation>Exponent1(DMP1)</translation>
     </message>
     <message>
-        <location filename="../make_pri_key_dlg.ui" line="523"/>
         <source>Modules(N)</source>
-        <translation>Modules(N)</translation>
+        <translation type="vanished">Modules(N)</translation>
+    </message>
+    <message>
+        <location filename="../make_pri_key_dlg.ui" line="523"/>
+        <source>Modulus(N)</source>
+        <translation>모듈러스(N)</translation>
     </message>
     <message>
         <location filename="../make_pri_key_dlg.ui" line="561"/>
@@ -18192,6 +18330,11 @@ Use %2</source>
         <translation>공개키 파일 쓰기 실패</translation>
     </message>
     <message>
+        <location filename="../make_pri_key_dlg.cpp" line="1130"/>
+        <source>Key pair saved successfully</source>
+        <translation>키 쌍을 성공적으로 저장했습니다</translation>
+    </message>
+    <message>
         <source>The folder(%1) is already existed</source>
         <translation type="vanished">해당 폴더(%1)이 이미 존재 합니다</translation>
     </message>
@@ -18204,9 +18347,8 @@ Use %2</source>
         <translation type="vanished">공개키 파일 쓰기 실패</translation>
     </message>
     <message>
-        <location filename="../make_pri_key_dlg.cpp" line="1130"/>
         <source>Key pair saving was successful</source>
-        <translation>키 쌍 저장에 성공하였습니다</translation>
+        <translation type="vanished">키 쌍 저장에 성공하였습니다</translation>
     </message>
     <message>
         <source>PublicKey is invalid</source>
@@ -18279,9 +18421,13 @@ Use %2</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../make_ttlv_dlg.cpp" line="152"/>
         <source>Tag value length is insufficient</source>
-        <translation>태그 길이가 부족합니다</translation>
+        <translation type="vanished">태그 길이가 부족합니다</translation>
+    </message>
+    <message>
+        <location filename="../make_ttlv_dlg.cpp" line="152"/>
+        <source>The tag value is too short</source>
+        <translation>태그 값이 너무 짧습니다</translation>
     </message>
     <message>
         <location filename="../make_ttlv_dlg.cpp" line="159"/>
@@ -18891,6 +19037,11 @@ Use %2</source>
         <translation>OCSP 서버 인증서 찾기</translation>
     </message>
     <message>
+        <location filename="../ocsp_client_dlg.cpp" line="1249"/>
+        <source>OCSP Verification succeeded [status: %1(%2)]</source>
+        <translation>OCSP 검증 성공 [상태: %1(%2)]</translation>
+    </message>
+    <message>
         <source>failed to request : %1)</source>
         <translation type="vanished">요청하기 실패하였습니다: %1</translation>
     </message>
@@ -18973,9 +19124,8 @@ Use %2</source>
         <translation>OCSP 검증 실패 [상테: %1(%2)]</translation>
     </message>
     <message>
-        <location filename="../ocsp_client_dlg.cpp" line="1249"/>
         <source>OCSP Verify OK [status: %1(%2)]</source>
-        <translation>OCSP 검증 성공 [상테: %1(%2)]</translation>
+        <translation type="vanished">OCSP 검증 성공 [상테: %1(%2)]</translation>
     </message>
     <message>
         <source>failed to decode response: %1</source>
@@ -19129,9 +19279,8 @@ Use %2</source>
         <translation>값</translation>
     </message>
     <message>
-        <location filename="../ocsp_rsp_dlg.cpp" line="91"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <source>Verify Fail: %1</source>
@@ -19140,6 +19289,11 @@ Use %2</source>
     <message>
         <source>Error: %1</source>
         <translation type="vanished">에러: %1</translation>
+    </message>
+    <message>
+        <location filename="../ocsp_rsp_dlg.cpp" line="91"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
     </message>
     <message>
         <location filename="../ocsp_rsp_dlg.cpp" line="95"/>
@@ -19342,8 +19496,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../oid_info_dlg.cpp" line="184"/>
+        <source>The OID config file is not set</source>
+        <translation>OID 설정 파일이 지정되지 않았습니다</translation>
+    </message>
+    <message>
         <source>OID config file not set</source>
-        <translation>OID 설정 파일이 설정 되지 않았습니다</translation>
+        <translation type="vanished">OID 설정 파일이 설정 되지 않았습니다</translation>
     </message>
     <message>
         <location filename="../oid_info_dlg.cpp" line="190"/>
@@ -20030,11 +20188,8 @@ Use %2</source>
         <translation>CMS 가져오기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="1955"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3084"/>
-        <location filename="../pdf_signer_dlg.cpp" line="3355"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="1957"/>
@@ -20182,9 +20337,8 @@ Use %2</source>
         <translation>문서 시간 스탬프 가져오기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../pdf_signer_dlg.cpp" line="2815"/>
         <source>DocTimeStamp Verify OK</source>
-        <translation>문서 시간 스탬프 검증 성공</translation>
+        <translation type="vanished">문서 시간 스탬프 검증 성공</translation>
     </message>
     <message>
         <source>failed to verify DocTimeStamp: %1</source>
@@ -20204,6 +20358,18 @@ Use %2</source>
         <location filename="../pdf_signer_dlg.cpp" line="3240"/>
         <source>failed to get TSP: %1</source>
         <translation>TSP 가져오기 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="1955"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3084"/>
+        <location filename="../pdf_signer_dlg.cpp" line="3355"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
+    </message>
+    <message>
+        <location filename="../pdf_signer_dlg.cpp" line="2815"/>
+        <source>DocTimeStamp Verification succeeded</source>
+        <translation>DocTimeStamp 검증 성공</translation>
     </message>
     <message>
         <location filename="../pdf_signer_dlg.cpp" line="3014"/>
@@ -20696,6 +20862,11 @@ Use %2</source>
         <translation>Enveloped 데이터 복호화 실패: %1(%2)</translation>
     </message>
     <message>
+        <location filename="../pkcs7_dlg.cpp" line="1248"/>
+        <source>The file is too large (max: 1 MB)</source>
+        <translation>파일이 너무 큽니다 (최대: 1 MB)</translation>
+    </message>
+    <message>
         <location filename="../pkcs7_dlg.cpp" line="1474"/>
         <source>This message is not of Data type[Type:%1]</source>
         <translation>이 메시지는 Data 유형이 아닙니다[유형:%1]</translation>
@@ -20926,9 +21097,8 @@ Only RSA is supported.</source>
         <translation>이 CMS 타입은 %1 입니다</translation>
     </message>
     <message>
-        <location filename="../pkcs7_dlg.cpp" line="1248"/>
         <source>The file size is too large(Max:1M)</source>
-        <translation>파일 사이즈가 너무 큽니다(최대 1M)</translation>
+        <translation type="vanished">파일 사이즈가 너무 큽니다(최대 1M)</translation>
     </message>
     <message>
         <location filename="../pkcs7_dlg.cpp" line="1360"/>
@@ -21038,9 +21208,13 @@ Only RSA is supported.</source>
         <translation>Coefficient(IQMP)</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="846"/>
         <source>Modules(N)</source>
-        <translation>Modules(N)</translation>
+        <translation type="vanished">Modules(N)</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="846"/>
+        <source>Modulus(N)</source>
+        <translation>모듈러스(N)</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.ui" line="1045"/>
@@ -21209,6 +21383,11 @@ Only RSA is supported.</source>
         <translation>유효한 공개키가 아닙니다</translation>
     </message>
     <message>
+        <location filename="../pri_key_info_dlg.cpp" line="781"/>
+        <source>Key value changed successfully</source>
+        <translation>키 값을 성공적으로 변경했습니다</translation>
+    </message>
+    <message>
         <location filename="../pri_key_info_dlg.cpp" line="799"/>
         <source>failed to apply change: %1</source>
         <translation>변경 적용 실패: %1</translation>
@@ -21242,9 +21421,8 @@ Only RSA is supported.</source>
         <translation>유효하지 않는 키 타입 [%1]</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="781"/>
         <source>Key value change was successful</source>
-        <translation>키 값 변경에 성공하였습니다</translation>
+        <translation type="vanished">키 값 변경에 성공하였습니다</translation>
     </message>
     <message>
         <source>fail to apply change: %1</source>
@@ -21848,107 +22026,107 @@ Only RSA is supported.</source>
         <translation type="vanished">파일 저장</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="538"/>
+        <location filename="../ber_applet.cpp" line="543"/>
         <source>Cert Files</source>
         <translation>인증서 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="543"/>
+        <location filename="../ber_applet.cpp" line="548"/>
         <source>CRL Files</source>
         <translation>CRL 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="548"/>
+        <location filename="../ber_applet.cpp" line="553"/>
         <source>CSR Files</source>
         <translation>요청서 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="553"/>
-        <location filename="../ber_applet.cpp" line="618"/>
+        <location filename="../ber_applet.cpp" line="558"/>
+        <location filename="../ber_applet.cpp" line="623"/>
         <source>PrivateKey Files</source>
         <translation>개인키 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="558"/>
-        <location filename="../ber_applet.cpp" line="622"/>
+        <location filename="../ber_applet.cpp" line="563"/>
+        <location filename="../ber_applet.cpp" line="627"/>
         <source>PKCS8 Files</source>
         <translation>PKCS8 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="563"/>
+        <location filename="../ber_applet.cpp" line="568"/>
         <source>Text Files</source>
         <translation>텍스트 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="568"/>
+        <location filename="../ber_applet.cpp" line="573"/>
         <source>BER Files</source>
         <translation>BER 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="573"/>
+        <location filename="../ber_applet.cpp" line="578"/>
         <source>Config Files</source>
         <translation>설정 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="578"/>
-        <location filename="../ber_applet.cpp" line="626"/>
+        <location filename="../ber_applet.cpp" line="583"/>
+        <location filename="../ber_applet.cpp" line="631"/>
         <source>PFX Files</source>
         <translation>PFX 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="583"/>
+        <location filename="../ber_applet.cpp" line="588"/>
         <source>Binary Files</source>
         <translation>바이너리 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="588"/>
+        <location filename="../ber_applet.cpp" line="593"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="593"/>
+        <location filename="../ber_applet.cpp" line="598"/>
         <source>JSON Files</source>
         <translation>JSON 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="598"/>
+        <location filename="../ber_applet.cpp" line="603"/>
         <source>XML Files</source>
         <translation>XML 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="603"/>
+        <location filename="../ber_applet.cpp" line="608"/>
         <source>PDF Files</source>
         <translation>PDF 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="608"/>
+        <location filename="../ber_applet.cpp" line="613"/>
         <source>License Files</source>
         <translation>라이선스 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="613"/>
+        <location filename="../ber_applet.cpp" line="618"/>
         <source>DH Parameter Files</source>
         <translation>DH 파라미터 파일들</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="631"/>
+        <location filename="../ber_applet.cpp" line="636"/>
         <source>All Files (*.*)</source>
         <translation>모든 파일들 (*.*)</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="650"/>
-        <location filename="../ber_applet.cpp" line="674"/>
+        <location filename="../ber_applet.cpp" line="655"/>
+        <location filename="../ber_applet.cpp" line="679"/>
         <source>Open %1</source>
         <translation>%1 열기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="699"/>
-        <location filename="../ber_applet.cpp" line="728"/>
+        <location filename="../ber_applet.cpp" line="704"/>
+        <location filename="../ber_applet.cpp" line="733"/>
         <source>Save %1</source>
         <translation>%1 저장 하기</translation>
     </message>
     <message>
-        <location filename="../ber_applet.cpp" line="749"/>
+        <location filename="../ber_applet.cpp" line="754"/>
         <source>Open Directory</source>
         <translation>디렉토리 열기</translation>
     </message>
@@ -23162,16 +23340,11 @@ Only RSA is supported.</source>
         <translation>유효하지 않은 URL: %1</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="889"/>
-        <location filename="../ssl_check_dlg.cpp" line="1003"/>
-        <location filename="../ssl_check_dlg.cpp" line="1037"/>
         <source>Verify OK: %1</source>
-        <translation>검증 성공: %1</translation>
+        <translation type="vanished">검증 성공: %1</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="893"/>
-        <location filename="../ssl_check_dlg.cpp" line="1007"/>
-        <location filename="../ssl_check_dlg.cpp" line="1039"/>
         <source>Verify failed : %1(%2)</source>
         <translation>검증 실패: %1(%2)</translation>
     </message>
@@ -23211,9 +23384,8 @@ Only RSA is supported.</source>
         <translation>인증서 경로검증</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1303"/>
         <source>failed to mkdir:%1</source>
-        <translation>경로 만들기 실패: %1</translation>
+        <translation type="vanished">경로 만들기 실패: %1</translation>
     </message>
     <message>
         <source>fail to get RootCA : %1</source>
@@ -23236,6 +23408,12 @@ Only RSA is supported.</source>
         <location filename="../ssl_check_dlg.cpp" line="996"/>
         <source>The Certificate failed to save to trustedCA folder:%1</source>
         <translation>인증서가 신뢰 CA목록 저장에 실패함 : %1</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="1007"/>
+        <location filename="../ssl_check_dlg.cpp" line="1039"/>
+        <source>Verify failed: %1(%2)</source>
+        <translation>검증 실패: %1(%2)</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="1117"/>
@@ -23275,6 +23453,21 @@ Only RSA is supported.</source>
         <translation>인증서가 자체 서명이 아닙니다</translation>
     </message>
     <message>
+        <location filename="../ssl_check_dlg.cpp" line="1303"/>
+        <source>failed to create folder: %1</source>
+        <translation>폴더 생성 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="1320"/>
+        <source>The certificate has been saved to the trusted CA folder</source>
+        <translation>인증서가 신뢰할 수 있는 CA 폴더에 저장되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../ssl_check_dlg.cpp" line="1322"/>
+        <source>Failed to save the certificate to the trusted CA folder: %1</source>
+        <translation>신뢰할 수 있는 CA 폴더에 인증서 저장 실패: %1</translation>
+    </message>
+    <message>
         <source>fail to mkdir:%1</source>
         <translation type="vanished">경로 만들기 실패: %1</translation>
     </message>
@@ -23289,19 +23482,24 @@ Only RSA is supported.</source>
         <translation>URL을 입력하세요</translation>
     </message>
     <message>
+        <location filename="../ssl_check_dlg.cpp" line="889"/>
+        <location filename="../ssl_check_dlg.cpp" line="1003"/>
+        <location filename="../ssl_check_dlg.cpp" line="1037"/>
+        <source>Verification succeeded: %1</source>
+        <translation>검증 성공: %1</translation>
+    </message>
+    <message>
         <location filename="../ssl_check_dlg.cpp" line="968"/>
         <source>This certificate is not a root certificate (DN: %1)</source>
         <translation>이 인증서는 루트 인증서가 아닙니다 (DN: %1)</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1320"/>
         <source>The Certificate saved to trusted CA directory</source>
-        <translation>인증서가 신뢰CA목록에 저장 되었습니다</translation>
+        <translation type="vanished">인증서가 신뢰CA목록에 저장 되었습니다</translation>
     </message>
     <message>
-        <location filename="../ssl_check_dlg.cpp" line="1322"/>
         <source>The Certificate failed to save to trusted CA directory [%1]</source>
-        <translation>인증서가 신뢰 CA목록 저장에 실패함 [%1]</translation>
+        <translation type="vanished">인증서가 신뢰 CA목록 저장에 실패함 [%1]</translation>
     </message>
     <message>
         <location filename="../ssl_check_dlg.cpp" line="1398"/>
@@ -23949,6 +24147,21 @@ Only RSA is supported.</source>
         <translation>공유키를 입력하세요</translation>
     </message>
     <message>
+        <location filename="../sss_dlg.cpp" line="296"/>
+        <source>Key split successfully</source>
+        <translation>키를 성공적으로 분할했습니다</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="339"/>
+        <source>%1 shares are required</source>
+        <translation>%1개의 조각(share)이 필요합니다</translation>
+    </message>
+    <message>
+        <location filename="../sss_dlg.cpp" line="382"/>
+        <source>Key joined successfully</source>
+        <translation>키를 성공적으로 합쳤습니다</translation>
+    </message>
+    <message>
         <source>All inputs must have the same length.</source>
         <translation type="vanished">모든 입력값의 길이는 같아야 합니다</translation>
     </message>
@@ -23997,14 +24210,12 @@ Only RSA is supported.</source>
         <translation>키 나누기 실패 : %1</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="296"/>
         <source>Key splitting was successful</source>
-        <translation>키 나누기 성공하였습니다</translation>
+        <translation type="vanished">키 나누기 성공하였습니다</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="339"/>
         <source>%1 data are required</source>
-        <translation>%1 데이타가 요구 됩니다</translation>
+        <translation type="vanished">%1 데이타가 요구 됩니다</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="372"/>
@@ -24012,9 +24223,8 @@ Only RSA is supported.</source>
         <translation>키 합치기 실패 : %1</translation>
     </message>
     <message>
-        <location filename="../sss_dlg.cpp" line="382"/>
         <source>Key join was successful</source>
-        <translation>키 조인에 성공하였습니다</translation>
+        <translation type="vanished">키 조인에 성공하였습니다</translation>
     </message>
     <message>
         <location filename="../sss_dlg.cpp" line="420"/>
@@ -25305,9 +25515,8 @@ Use %2</source>
         <translation>서명 검증에 실패 하였습니다: %1(%2)</translation>
     </message>
     <message>
-        <location filename="../tsp_client_dlg.cpp" line="543"/>
         <source>Verify OK</source>
-        <translation>검증 성공</translation>
+        <translation type="vanished">검증 성공</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="580"/>
@@ -25368,6 +25577,11 @@ Use %2</source>
         <location filename="../tsp_client_dlg.cpp" line="509"/>
         <source>failed to decode TSP response: %1 (STATUS: %2)</source>
         <translation>응답 디코딩 실패: %1 (상태: %2)</translation>
+    </message>
+    <message>
+        <location filename="../tsp_client_dlg.cpp" line="543"/>
+        <source>Verification succeeded</source>
+        <translation>검증 성공</translation>
     </message>
     <message>
         <location filename="../tsp_client_dlg.cpp" line="571"/>
@@ -26092,6 +26306,11 @@ Use %2</source>
         <translation>TTLV 인코딩 실패: %1</translation>
     </message>
     <message>
+        <location filename="../ttlv_encoder_dlg.cpp" line="1158"/>
+        <source>Enter a signature</source>
+        <translation>서명을 입력하세요</translation>
+    </message>
+    <message>
         <source>fail to encode TTLV: %1</source>
         <translation type="vanished">TTLV 인코딩 실패: %1</translation>
     </message>
@@ -26115,9 +26334,8 @@ Use %2</source>
         <translation>입력값을 넣으세요</translation>
     </message>
     <message>
-        <location filename="../ttlv_encoder_dlg.cpp" line="1158"/>
         <source>Enter a sign</source>
-        <translation>서명을 입력하세요</translation>
+        <translation type="vanished">서명을 입력하세요</translation>
     </message>
     <message>
         <location filename="../ttlv_encoder_dlg.cpp" line="1272"/>
@@ -26811,8 +27029,12 @@ Use %2</source>
     </message>
     <message>
         <location filename="../x509_compare_dlg.ui" line="303"/>
+        <source>Auto-detect X.509 type (Certificate, CRL, CSR)</source>
+        <translation>X.509 타입 자동 인지 (인증서, CRL, CSR)</translation>
+    </message>
+    <message>
         <source>Auto detection X509 type( Certificate, CRL, CSR )</source>
-        <translation>X509 유형 자동 감지 ( 인증서, CRL, CSR )</translation>
+        <translation type="vanished">X509 유형 자동 감지 ( 인증서, CRL, CSR )</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.ui" line="448"/>
@@ -26967,6 +27189,8 @@ Use %2</source>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="170"/>
+        <location filename="../x509_compare_dlg.cpp" line="1276"/>
+        <location filename="../x509_compare_dlg.cpp" line="1286"/>
         <source>Find file A</source>
         <translation>A 파일을 찾으세요</translation>
     </message>
@@ -27135,10 +27359,13 @@ Use %2</source>
         <translation>UnstructuredName</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="1276"/>
-        <location filename="../x509_compare_dlg.cpp" line="1286"/>
+        <location filename="../x509_compare_dlg.cpp" line="1290"/>
+        <source>Select %1 A</source>
+        <translation>%1 A를 선택하세요</translation>
+    </message>
+    <message>
         <source>find a A file</source>
-        <translation>A 파일을 찾으세요</translation>
+        <translation type="vanished">A 파일을 찾으세요</translation>
     </message>
     <message>
         <location filename="../x509_compare_dlg.cpp" line="1301"/>
@@ -27187,9 +27414,8 @@ Use %2</source>
         <translation>비교 데이타가 없습니다</translation>
     </message>
     <message>
-        <location filename="../x509_compare_dlg.cpp" line="1290"/>
         <source>Select a A %1</source>
-        <translation>A %1을 선택 하세요</translation>
+        <translation type="vanished">A %1을 선택 하세요</translation>
     </message>
     <message>
         <source>Find a A file</source>
