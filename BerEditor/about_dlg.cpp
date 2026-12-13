@@ -16,16 +16,12 @@ AboutDlg::AboutDlg(QWidget *parent) :
     QDialog(parent)
 {
     setupUi(this);
-    setWindowTitle(tr("About %1").arg(berApplet->getBrand()));
+    setWindowTitle(tr("About %1").arg(berApplet->getBrandMode()));
     setWindowFlags( (windowFlags() & ~Qt::WindowContextHelpButtonHint) | Qt::WindowStaysOnTopHint );
 
     initialize();
 
-    if( berApplet->isLicense() )
-        version_label_ = tr( "%1 [Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_STUDIO_VERSION));
-    else
-        version_label_ = tr( "%1 [Unlicensed Version %2]").arg(berApplet->getBrand()).arg(STRINGIZE(BER_STUDIO_VERSION));
-
+    version_label_ = tr( "%1 [Version %2]").arg(berApplet->getBrandMode() ).arg(STRINGIZE(BER_STUDIO_VERSION));
     mVersionLabel->setText( version_label_ );
 
     connect(mOKBtn, SIGNAL(clicked()), this, SLOT(close()));

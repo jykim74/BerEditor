@@ -44,12 +44,6 @@ BerApplet::BerApplet(QObject *parent) : QObject(parent)
 {
     settings_mgr_ = new SettingsMgr;
 
-#ifdef JS_PRO
-    is_pro_ = true;
-#else
-    is_pro_ = false;
-#endif
-
 #ifdef _AUTO_UPDATE
     if( AutoUpdateService::instance()->shouldSupportAutoUpdate() ) {
         AutoUpdateService::instance()->start();
@@ -113,7 +107,6 @@ void BerApplet::start()
     }
     else
     {
-        info( QString( "%1 is not licensed" ).arg(getBrand()) );
         time_t tLastTime = berApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -136,7 +129,7 @@ void BerApplet::start()
 
     QString strVersion = STRINGIZE(BER_STUDIO_VERSION);
     logLine();
-    log( QString( "== Start %1 Version: %2" ).arg(getBrand()).arg( strVersion ));
+    log( QString( "== Start %1 Version: %2" ).arg(getBrandMode()).arg( strVersion ));
     logLine();
 }
 
@@ -258,6 +251,18 @@ end :
 QString BerApplet::getBrand()
 {
     return QString::fromUtf8( JS_APP_NAME_BER_STUDIO );
+}
+
+QString BerApplet::getBrandMode()
+{
+    QString strBrand = getBrand();
+
+    if( isLicense() == true )
+        strBrand += " Pro";
+    else
+        strBrand += " Lite";
+
+    return strBrand;
 }
 
 void BerApplet::warningBox(const QString& msg, QWidget *parent)

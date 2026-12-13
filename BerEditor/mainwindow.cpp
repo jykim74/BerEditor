@@ -2370,9 +2370,6 @@ void MainWindow::setTitle( const QString strName )
 {
     QString strTitle = berApplet->getBrand();
 
-    if( berApplet->isLicense() == false )
-        strTitle += " (Unlicensed version)";
-
     if( strName.length() >= 1 )
         strTitle += QString( " - %1" ).arg( strName );
 

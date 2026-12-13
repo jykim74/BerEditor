@@ -60,6 +60,7 @@ public:
 
 
     static QString getBrand();
+    QString getBrandMode();
 
     void restartApp();
     void exitApp( int nNum = 0 );
@@ -68,7 +69,6 @@ public:
     QString getBERPath();
     void setBERPath( const QString strPath );
 
-    bool isPRO() { return is_pro_; };
     bool isLicense() { return is_license_; };
 
     QString curFilePath( const QString strPath = "" );
@@ -90,7 +90,6 @@ private:
     MainWindow* main_win_ = nullptr;
     SettingsMgr* settings_mgr_ = nullptr;
 
-    bool is_pro_;
     bool is_license_;
     JS_LICENSE_INFO license_info_;
 

@@ -111,12 +111,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
         
-        mMessageLabel->setText( tr("This %1 is a licensed version").arg( berApplet->getBrand() ) );
+        mMessageLabel->setText( tr("This %1 version").arg( berApplet->getBrandMode() ) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This %1 is an unlicensed version" ).arg( berApplet->getBrand() );
+        QString strMsg = tr( "This %1 version" ).arg( berApplet->getBrandMode() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -130,10 +130,6 @@ void LCNInfoDlg::initialize()
             mCurEmailText->setStyleSheet( "color: grey;" );
             mCurIssueDateText->setStyleSheet( "color: grey;" );
             mCurExpireDateText->setStyleSheet( "color: grey;" );
-        }
-        else
-        {
-            strAppend = tr( "[No license]" );
         }
 
         strMsg += "\n";
