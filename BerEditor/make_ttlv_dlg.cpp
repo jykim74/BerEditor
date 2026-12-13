@@ -149,7 +149,7 @@ void MakeTTLVDlg::clickOK()
 
     if( strTag.length() < 6 )
     {
-        berApplet->warningBox( tr( "Tag value length is insufficient"), this );
+        berApplet->warningBox( tr( "The tag value is too short"), this );
         mTagText->setFocus();
         return;
     }

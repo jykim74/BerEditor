@@ -138,7 +138,7 @@ void CRLInfoDlg::clickSaveToMan()
         if( berApplet->mainWindow()->certManDlg() )
             berApplet->mainWindow()->certManDlg()->setLoadCRL( false );
 
-        berApplet->messageLog( tr( "The CRL is saved to manager folder" ), this );
+        berApplet->messageLog( tr( "The CRL has been saved to the manager folder" ), this );
     }
     else
         berApplet->warnLog( tr( "failed to save to manager folder: %1" ).arg( JERR(ret) ), this );

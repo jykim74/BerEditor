@@ -88,7 +88,7 @@ void OCSPRspDlg::setResponse( const BIN *pResp )
 
     if( ret == JSR_VERIFY )
     {
-        strVerify = tr("Verify OK");
+        strVerify = tr("Verification succeeded");
     }
     else
     {

@@ -623,7 +623,7 @@ void CertInfoDlg::clickSaveToMan()
         if( berApplet->mainWindow()->certManDlg() )
             berApplet->mainWindow()->certManDlg()->setLoadOther( false );
 
-        berApplet->messageLog( tr( "The certificate is saved to manager folder" ), this );
+        berApplet->messageLog( tr( "The certificate has been saved to the manager folder" ), this );
     }
     else
         berApplet->warnLog( tr( "failed to save to manager folder: %1" ).arg( JERR(ret) ), this );
@@ -645,7 +645,7 @@ void CertInfoDlg::clickSaveToCA()
             berApplet->mainWindow()->certManDlg()->setLoadCA( false );
 
 
-        berApplet->messageLog( tr( "The certificate is saved to manager folder" ), this );
+        berApplet->messageLog( tr( "The certificate has been saved to the manager folder" ), this );
     }
     else
         berApplet->warnLog( tr( "failed to save to manager folder: %1" ).arg( JERR(ret) ), this );
@@ -680,10 +680,10 @@ void CertInfoDlg::clickSaveTrustedCA()
         if( berApplet->mainWindow()->certManDlg() )
             berApplet->mainWindow()->certManDlg()->setLoadTrust( false );
 
-        berApplet->messageBox( tr( "The Certificate saved to trusted CA directory"), this );
+        berApplet->messageBox( tr( "The certificate has been saved to the trusted CA folder"), this );
     }
     else
-        berApplet->warningBox( tr( "The Certificate failed to save to trusted CA directory [%1]" ).arg(JERR(ret)), this );
+        berApplet->warningBox( tr( "Failed to save the certificate to the trusted CA folder: %1" ).arg(JERR(ret)), this );
 }
 
 void CertInfoDlg::clickMakeTree()

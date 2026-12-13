@@ -540,7 +540,7 @@ void TSPClientDlg::clickVerifySigned()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageLog( tr( "Verify OK"), this );
+        berApplet->messageLog( tr( "Verification succeeded"), this );
     }
     else
     {

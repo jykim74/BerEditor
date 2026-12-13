@@ -1273,7 +1273,7 @@ void X509CompareDlg::clickCompare()
     {
         if( mAutoDetectCheck->isChecked() == true )
         {
-            berApplet->warningBox( tr( "find a A file" ), this );
+            berApplet->warningBox( tr( "Find file A" ), this );
             return;
         }
 
@@ -1283,11 +1283,11 @@ void X509CompareDlg::clickCompare()
             certMan.setMode(ManModeSelCRL );
         else
         {
-            berApplet->warningBox( tr( "find a A file" ), this );
+            berApplet->warningBox( tr( "Find file A" ), this );
             return;
         }
 
-        certMan.setTitle( tr( "Select a A %1").arg( mTypeCombo->currentText()) );
+        certMan.setTitle( tr( "Select %1 A").arg( mTypeCombo->currentText()) );
 
         if( certMan.exec() != QDialog::Accepted )
             goto end;

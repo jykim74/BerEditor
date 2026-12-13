@@ -157,7 +157,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>3</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="tabRSA">
       <attribute name="title">
@@ -520,7 +520,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="mRSA_NLabel">
            <property name="text">
-            <string>Modules(N)</string>
+            <string>Modulus(N)</string>
            </property>
           </widget>
          </item>

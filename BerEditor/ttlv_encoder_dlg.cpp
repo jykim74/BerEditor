@@ -1155,7 +1155,7 @@ int TTLVEncoderDlg::runVerify()
 
     if( strSign.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a sign" ), this );
+        berApplet->warningBox( tr( "Enter a signature" ), this );
         mSignText->setFocus();
         goto end;
     }

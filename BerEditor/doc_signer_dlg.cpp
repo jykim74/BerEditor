@@ -725,7 +725,7 @@ int DocSignerDlg::readCMSSrc( BIN *pData )
     {
         if( strSrcPath.length() < 1 )
         {
-            berApplet->warningBox( tr( "find a source" ), this );
+            berApplet->warningBox( tr( "Find a source" ), this );
             mSrcPathText->setFocus();
             return JSR_ERR;
         }
@@ -734,7 +734,7 @@ int DocSignerDlg::readCMSSrc( BIN *pData )
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return JSR_ERR2;
         }
 
@@ -1445,7 +1445,7 @@ void DocSignerDlg::clickCMSVerifySign()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageBox( tr( "Verify OK" ), this );
+        berApplet->messageBox( tr( "Verification succeeded" ), this );
     }
     else
     {
@@ -1805,7 +1805,7 @@ void DocSignerDlg::clickCMSGetData()
 
     if( ret == JSR_OK )
     {
-        berApplet->messageBox( tr( "Get OK" ), this );
+        berApplet->messageBox( tr( "Data retrieved successfully" ), this );
     }
     else
     {
@@ -1900,7 +1900,7 @@ void DocSignerDlg::clickJSON_CheckObject()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("TThe file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -1933,7 +1933,7 @@ void DocSignerDlg::clickJSON_CheckObject()
         return;
     }
 
-    berApplet->messageBox( tr( "Payload is object" ), this );
+    berApplet->messageBox( tr( "Payload is a valid JSON object" ), this );
 }
 
 void DocSignerDlg::clickJSON_ComputeSignature()
@@ -1971,7 +1971,7 @@ void DocSignerDlg::clickJSON_ComputeSignature()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2087,7 +2087,7 @@ void DocSignerDlg::clickJSON_VerifySignature()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2137,7 +2137,7 @@ void DocSignerDlg::clickJSON_VerifySignature()
     mJSON_JWSText->setPlainText( acmeObj.getPayloadJSON() );
 
     if( ret == JSR_VERIFY )
-        berApplet->messageBox( tr("Verify OK" ), this );
+        berApplet->messageBox( tr("Verification succeeded" ), this );
     else
         berApplet->warningBox( tr("Verify fail: %1").arg( JERR( ret ) ), this );
 end :
@@ -2268,7 +2268,7 @@ void DocSignerDlg::clickXML_Check()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2365,7 +2365,7 @@ void DocSignerDlg::clickXML_MakeSign()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2464,7 +2464,7 @@ void DocSignerDlg::clickXML_Encrypt()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2494,7 +2494,7 @@ void DocSignerDlg::clickXML_Encrypt()
         QString strData = mXMLDataText->text();
         if( strData.length() < 1 )
         {
-            berApplet->warningBox( tr( "Enter a data" ), this );
+            berApplet->warningBox( tr( "Enter data" ), this );
             mXMLDataText->setFocus();
             return;
         }
@@ -2584,7 +2584,7 @@ void DocSignerDlg::clickXML_VerifySign()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 
@@ -2622,7 +2622,7 @@ void DocSignerDlg::clickXML_VerifySign()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageBox( tr("XML Verify OK" ), this );
+        berApplet->messageBox( tr("XML Verification succeeded" ), this );
     }
     else
     {
@@ -2663,7 +2663,7 @@ void DocSignerDlg::clickXML_Decrypt()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 

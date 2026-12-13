@@ -583,7 +583,7 @@ void KeyManDlg::runKW_Wrap()
     {
         if( binInput.nLen < 16 )
         {
-            berApplet->warningBox( tr("Must be 16 bytes or more in KW mode"), this );
+            berApplet->warningBox( tr("The key must be at least 16 bytes in KW mode"), this );
             mKW_SrcText->setFocus();
             goto end;
         }

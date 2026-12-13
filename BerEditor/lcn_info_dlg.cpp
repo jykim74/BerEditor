@@ -93,6 +93,10 @@ void LCNInfoDlg::initialize()
         mCurIssueDateText->setText( issueTime.toString( "yyyy-MM-dd HH:mm:ss") );
         mCurExpireDateText->setText( expireTime.toString( "yyyy-MM-dd HH:mm:ss") );
     }
+    else
+    {
+        mRemoveBtn->hide();
+    }
 
     if( berApplet->isLicense() )
     {
@@ -102,7 +106,6 @@ void LCNInfoDlg::initialize()
             mCurGroup->setEnabled( true );
             mUpdateBtn->show();
             mFreeBtn->hide();
-            mRemoveBtn->hide();
         }
         else
         {
@@ -111,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
         
-        mMessageLabel->setText( tr("This %1 version").arg( berApplet->getBrandMode() ) );
+        mMessageLabel->setText( tr("This is the %1 version").arg( berApplet->getBrandMode() ) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This %1 version" ).arg( berApplet->getBrandMode() );
+        QString strMsg = tr( "This is the %1 version" ).arg( berApplet->getBrandMode() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )

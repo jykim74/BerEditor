@@ -1952,7 +1952,7 @@ void PDFSignerDlg::clickVerifySign()
 
 
     if( ret == JSR_VERIFY )
-        berApplet->messageBox( tr("Verify OK" ), this );
+        berApplet->messageBox( tr("Verification succeeded" ), this );
     else
         berApplet->warningBox( tr( "failed to verify CMS: %1(%2)").arg( JERR(ret)).arg(sResMsg), this );
 
@@ -2812,7 +2812,7 @@ void PDFSignerDlg::clickVerifyDocTSP()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageBox( tr( "DocTimeStamp Verify OK" ), this );
+        berApplet->messageBox( tr( "DocTimeStamp Verification succeeded" ), this );
     }
     else
     {
@@ -3081,7 +3081,7 @@ void PDFSignerDlg::clickVerifyDSS()
 
     if( ret == JSR_VERIFY )
     {
-        berApplet->messageBox( tr("Verify OK" ), this );
+        berApplet->messageBox( tr("Verification succeeded" ), this );
     }
     else
     {
@@ -3352,7 +3352,7 @@ void PDFSignerDlg::clickVerifyDSS_VRI()
         &binSigner, sResMsg );
 
     if( ret == JSR_VERIFY )
-        berApplet->messageBox( tr("Verify OK" ), this );
+        berApplet->messageBox( tr("Verification succeeded" ), this );
     else
         berApplet->warningBox( tr( "failed to verify CMS: %1(%2)").arg( JERR(ret)).arg(sResMsg), this );
 

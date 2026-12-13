@@ -670,7 +670,7 @@ void GenMacDlg::clickMAC()
         {
             if( verifyMAC( &binMAC, &binInMAC ) == JSR_VERIFY )
             {
-                mStatusLabel->setText( "Verify OK" );
+                mStatusLabel->setText( "Verification succeeded" );
                 berApplet->messageBox( tr("MAC verification successful"), this );
             }
             else

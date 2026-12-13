@@ -1127,7 +1127,7 @@ void MakePriKeyDlg::clickSaveToKeyPairMan()
             goto end;
         }
 
-        berApplet->messageLog( tr( "Key pair saving was successful"), this );
+        berApplet->messageLog( tr( "Key pair saved successfully"), this );
     }
 
 

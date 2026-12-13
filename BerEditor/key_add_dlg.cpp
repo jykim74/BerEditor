@@ -229,7 +229,7 @@ void KeyAddDlg::clickOK()
 
     if( nLen > 0 && nLen != binKey.nLen )
     {
-        berApplet->warningBox( tr( "Key Length is not %1 bytes").arg( nLen ), this );
+        berApplet->warningBox( tr( "The key length must be %1 bytes").arg( nLen ), this );
         ret = -1;
         goto end;
     }

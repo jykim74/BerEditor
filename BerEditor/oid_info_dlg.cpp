@@ -181,7 +181,7 @@ void OIDInfoDlg::createOID()
     QString strOIDPath = berApplet->settingsMgr()->OIDConfigPath();
     if( strOIDPath.length() < 1 )
     {
-        berApplet->warningBox( tr( "OID config file not set" ), this );
+        berApplet->warningBox( tr( "The OID config file is not set" ), this );
         return;
     }
 

@@ -405,12 +405,12 @@ end :
 
 void ESTClientDlg::clickMakeFullCMC()
 {
-    berApplet->warningBox( tr("It is not supported"), this );
+    berApplet->warningBox( tr("This operation is not supported"), this );
 }
 
 void ESTClientDlg::clickMakeServerKeyGen()
 {
-    berApplet->warningBox( tr("It is not supported"), this );
+    berApplet->warningBox( tr("This operation is not supported"), this );
 }
 
 void ESTClientDlg::clickMakeCSRAttrs()

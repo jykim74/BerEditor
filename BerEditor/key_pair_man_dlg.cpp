@@ -1082,7 +1082,7 @@ void KeyPairManDlg::clickSaveToList()
 
         loadKeyPairList();
 
-        berApplet->messageLog( tr( "Key pair saving was successful"), this );
+        berApplet->messageLog( tr( "Key pair saved successfully"), this );
     }
 
 
@@ -1715,7 +1715,7 @@ void KeyPairManDlg::clickImport()
 
         loadKeyPairList();
 
-        berApplet->messageLog( tr( "Key pair saving was successful"), this );
+        berApplet->messageLog( tr( "Key pair saved successfully"), this );
     }
 
 

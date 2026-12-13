@@ -1334,7 +1334,7 @@ void MainWindow::createServiceActions()
     cavp_act_ = new QAction(cavpIcon, tr("&CAVP"), this);
     cavp_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_F));
     connect( cavp_act_, &QAction::triggered, this, &MainWindow::CAVP );
-    cavp_act_->setStatusTip(tr("Cryptography Algorithm Validation Program"));
+    cavp_act_->setStatusTip(tr("Cryptographic Algorithm Validation Program"));
     serviceMenu->addAction( cavp_act_ );
     if( isView( ACT_SERVICE_CAVP ) ) service_tool_->addAction( cavp_act_ );
 
@@ -2080,7 +2080,7 @@ void MainWindow::openCMS()
     nCMSType = JS_CMS_getType( &binCMS );
     if( nCMSType < 0 )
     {
-        berApplet->warningBox( tr( "This message is not CMS.").arg( nCMSType ), this );
+        berApplet->warningBox( tr( "This message is not CMS"), this );
         JS_BIN_reset( &binCMS );
         return;
     }

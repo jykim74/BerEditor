@@ -298,7 +298,7 @@ void CAVPDlg::clickACVP_LDTRun()
     QString strContent = mACVP_LDTContentText->text();
     if( strContent.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a content" ), this );
+        berApplet->warningBox( tr( "Enter content" ), this );
         mACVP_LDTContentText->setFocus();
         return;
     }
@@ -360,7 +360,7 @@ void CAVPDlg::clickACVP_LDTThreadRun()
 
     if( strContent.length() < 1 )
     {
-        berApplet->warningBox( tr( "Enter a content" ), this );
+        berApplet->warningBox( tr( "Enter content" ), this );
         mACVP_LDTContentText->setFocus();
         return;
     }

@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>KeyPair Manage</string>
+   <string>KeyPair Manager</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>

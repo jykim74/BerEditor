@@ -1245,7 +1245,7 @@ void PKCS7Dlg::clickReadFile()
 
         if( fileInfo.size() >  kFileMax )
         {
-            berApplet->warningBox( tr("The file size is too large(Max:1M)"), this );
+            berApplet->warningBox( tr("The file is too large (max: 1 MB)"), this );
             return;
         }
 

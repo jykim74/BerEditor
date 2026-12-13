@@ -886,7 +886,7 @@ void SSLCheckDlg::clickCheck()
 
     if( ret == JSR_VERIFY)
     {
-        berApplet->messageLog( tr( "Verify OK: %1").arg( strMsg ), this );
+        berApplet->messageLog( tr( "Verification succeeded: %1").arg( strMsg ), this );
     }
     else
     {
@@ -1000,11 +1000,11 @@ void SSLCheckDlg::checkRootAndTrust( const BIN *pCA, const QString strHost, int 
     ret = verifyURL( strHost, nPort, strRes );
     if( ret == JSR_VERIFY)
     {
-        berApplet->messageLog( tr( "Verify OK: %1").arg( strRes ), this );
+        berApplet->messageLog( tr( "Verification succeeded: %1").arg( strRes ), this );
     }
     else
     {
-        berApplet->warnLog( tr( "Verify failed : %1(%2)").arg(JERR(ret)).arg(strRes), this );
+        berApplet->warnLog( tr( "Verify failed: %1(%2)").arg(JERR(ret)).arg(strRes), this );
     }
 
 end :
@@ -1034,9 +1034,9 @@ void SSLCheckDlg::clickRefresh()
         ret = verifyURL( strHost, nPort, strMsg );
 
         if( ret == JSR_VERIFY)
-            berApplet->log( tr( "Verify OK: %1").arg( strMsg ) );
+            berApplet->log( tr( "Verification succeeded: %1").arg( strMsg ) );
         else
-            berApplet->elog( tr( "Verify failed : %1(%2)").arg( JERR(ret) ).arg(strMsg) );
+            berApplet->elog( tr( "Verify failed: %1(%2)").arg( JERR(ret) ).arg(strMsg) );
     }
 }
 
@@ -1300,7 +1300,7 @@ void SSLCheckDlg::saveTrustedCA()
     {
         if( dir.mkdir( strTrustedCAPath ) == false )
         {
-            berApplet->warningBox( tr( "failed to mkdir:%1").arg( strTrustedCAPath), this);
+            berApplet->warningBox( tr( "failed to create folder: %1").arg( strTrustedCAPath), this);
             return;
         }
     }
@@ -1317,9 +1317,9 @@ void SSLCheckDlg::saveTrustedCA()
 
     ret = CertManDlg::writeNameHash( strTrustedCAPath, &binCert, nullptr );
     if( ret > 0 )
-        berApplet->messageBox( tr( "The Certificate saved to trusted CA directory"), this );
+        berApplet->messageBox( tr( "The certificate has been saved to the trusted CA folder"), this );
     else
-        berApplet->warningBox( tr( "The Certificate failed to save to trusted CA directory [%1]" ).arg(JERR(ret)), this );
+        berApplet->warningBox( tr( "Failed to save the certificate to the trusted CA folder: %1" ).arg(JERR(ret)), this );
 
 end :
     JS_BIN_reset( &binCert );

@@ -306,7 +306,7 @@ void EditValueDlg::runAdd()
 
     if( parentItem->isConstructed() == false )
     {
-        berApplet->warningBox( tr( "Parent item is not constructed."), this );
+        berApplet->warningBox( tr( "The parent item is not a constructed type."), this );
         QDialog::reject();
         return;
     }

@@ -926,7 +926,7 @@ void ACMEClientDlg::clickVerify()
 
     int ret = acmeObj.verifySignature( &binPub );
     if( ret == JSR_VERIFY )
-        berApplet->messageBox( tr("Verify OK" ), this );
+        berApplet->messageBox( tr("Verification succeeded" ), this );
     else
         berApplet->warningBox( tr("Verify failed: %1").arg( ret ), this );
 

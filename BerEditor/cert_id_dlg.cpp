@@ -58,7 +58,7 @@ void CertIDDlg::setResponse( const BIN *pResp )
 
     if( ret == JSR_VERIFY )
     {
-        strVerify = tr("Verify OK");
+        strVerify = tr("Verification succeeded");
     }
     else
     {
@@ -189,7 +189,7 @@ void CertIDDlg::setResponse2( const BIN *pResp )
 
     if( ret == JSR_VERIFY )
     {
-        strVerify = tr("Verify OK");
+        strVerify = tr("Verification succeeded");
     }
     else
     {

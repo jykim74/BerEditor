@@ -293,7 +293,7 @@ void SSSDlg::clickSplit()
     }
 
     berApplet->logLine();
-    berApplet->messageBox( tr("Key splitting was successful"), this );
+    berApplet->messageBox( tr("Key split successfully"), this );
 
 end :
     JS_BIN_reset( &binSrc );
@@ -336,7 +336,7 @@ void SSSDlg::clickJoin()
 
     if( nRow < strThresHold.toInt() )
     {
-        berApplet->warningBox( tr("%1 data are required").arg( strThresHold ), this );
+        berApplet->warningBox( tr("%1 shares are required").arg( strThresHold ), this );
         mShareText->setFocus();
         return;
     }
@@ -379,7 +379,7 @@ void SSSDlg::clickJoin()
     berApplet->logLine();
 
     mJoinedText->setText( strKeyValue );
-    berApplet->messageBox( tr("Key join was successful"), this );
+    berApplet->messageBox( tr("Key joined successfully"), this );
 
 end :
     JS_BIN_reset( &binKey );

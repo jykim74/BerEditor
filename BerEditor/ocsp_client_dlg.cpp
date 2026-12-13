@@ -1246,7 +1246,7 @@ void OCSPClientDlg::clickVerify()
     }
     else if( ret == JSR_VERIFY)
     {
-        berApplet->messageBox( tr( "OCSP Verify OK [status: %1(%2)]" )
+        berApplet->messageBox( tr( "OCSP Verification succeeded [status: %1(%2)]" )
                                   .arg( JS_OCSP_getCertStatusName( sStatusInfo.nStatus ) )
                                   .arg( sStatusInfo.nStatus ), this);
     }

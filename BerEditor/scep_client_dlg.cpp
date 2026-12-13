@@ -1302,7 +1302,7 @@ void SCEPClientDlg::clickVerify()
     }
     else
     {
-        berApplet->messageLog( QString( "Verify OK" ), this );
+        berApplet->messageLog( QString( "Verification succeeded" ), this );
         berApplet->log( QString( "SignedData: %1").arg( getHexString(&binData)));
     }
 

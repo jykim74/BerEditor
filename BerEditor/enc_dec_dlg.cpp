@@ -704,7 +704,7 @@ void EncDecDlg::fileRun()
             ret = encDecFinal();
             if( ret == JSR_OK )
             {
-                berApplet->messageLog( tr( "File(%1) save was successful" ).arg( strDstFile ), this );
+                berApplet->messageLog( tr( "File (%1) saved successfully" ).arg( strDstFile ), this );
             }
         }
     }
@@ -1609,7 +1609,7 @@ void EncDecDlg::onTaskFinished()
 
     if( ret == 0 )
     {
-        berApplet->messageLog( tr( "File(%1) save was successful" ).arg( strDstFile ), this );
+        berApplet->messageLog( tr( "File (%1) saved successfully" ).arg( strDstFile ), this );
     }
 
     thread_->quit();

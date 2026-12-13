@@ -778,7 +778,7 @@ void PriKeyInfoDlg::clickApplyChange()
 
     if( ret == 0 )
     {
-        berApplet->messageBox( tr( "Key value change was successful" ), this );
+        berApplet->messageBox( tr( "Key value changed successfully" ), this );
         if( pri_key_.nLen > 0 )
         {
             JS_BIN_reset( &pri_key_ );

@@ -139,7 +139,7 @@ int BERCheckDlg::readSrc( BIN *pSrc )
     {
         if( strPath.length() < 1 )
         {
-            berApplet->warningBox( tr( "find a source" ), this );
+            berApplet->warningBox( tr( "Find a source" ), this );
             mFilePathText->setFocus();
             return -1;
         }

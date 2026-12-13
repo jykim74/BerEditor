@@ -2365,7 +2365,7 @@ void CertManDlg::clickChangePasswd()
             goto end;
         }
 
-        berApplet->messageLog( tr( "The private key password is changed successfully" ), this );
+        berApplet->messageLog( tr( "The private key password has been changed" ), this );
     }
 
 
@@ -3342,7 +3342,7 @@ void CertManDlg::clickRemoveTrust()
     if( bVal == true )
     {
         loadTrustList();
-        berApplet->messageBox( tr( "Trust CA has been deleted"), this );
+        berApplet->messageBox( tr( "The trusted CA has been deleted"), this );
     }
     else
     {
@@ -4215,7 +4215,7 @@ void CertManDlg::clickTLSavePFX()
     }
     else
     {
-        berApplet->warningBox( tr( "failed to write the private and certificate: %1" ).arg( JERR(ret)), this );
+        berApplet->warningBox( tr( "failed to write the private key and certificate: %1" ).arg( JERR(ret)), this );
     }
 
 end :
