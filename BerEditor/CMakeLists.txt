@@ -380,10 +380,19 @@ target_compile_definitions( ${PROJECT_NAME} PRIVATE
 #)
 
 
-find_package(Qt${QT_VERSION_MAJOR} COMPONENTS Widgets LinguistTools REQUIRED)
-set(TS_FILES berstudio_ko_KR.ts)
-#qt_create_translation(QM_FILES ${CMAKE_SOURCE_DIR} ${TS_FILES})
-qt5_add_translation( ${PROJECT_NAME} TS_FILES berstudio_ko_KR.ts )
+find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets LinguistTools)
+
+set(TS_FILES
+    i18n/berstudio_ko_KR.ts
+    i18n/berstudio_de_DE.ts
+    i18n/berstudio_es_ES.ts
+    i18n/berstudio_ja_JP.ts
+    i18n/berstudio_zh_CN.ts
+)
+
+qt5_add_translation(QM_FILES ${TS_FILES})
+target_sources(${PROJECT_NAME} PRIVATE ${QM_FILES})
+
 
 if(WIN32)
     install( TARGETS ${PROJECT_NAME} RUNTIME DESTINATION bin )
