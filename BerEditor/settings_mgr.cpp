@@ -5,6 +5,7 @@
  */
 #include <QSettings>
 #include <QDir>
+#include <QStandardPaths>
 #include "settings_mgr.h"
 
 
@@ -352,7 +353,14 @@ QString SettingsMgr::getCertPath()
     QSettings sets;
 
     sets.beginGroup( kBehaviorGroup );
-    cert_path_ = sets.value( kCertPath, kCertManPath ).toString();
+    cert_path_ = sets.value( kCertPath, "" ).toString();
+
+    if( cert_path_.length() < 1 )
+    {
+        cert_path_ = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+        cert_path_ += QString( "/%1" ).arg( kCertManPath );
+    }
+
     sets.endGroup();
 
     return cert_path_;
