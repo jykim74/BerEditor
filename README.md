@@ -8,13 +8,13 @@ This overview follows the feature set described by the BERStudio project page an
 
 The main window is the starting point for opening and navigating encoded data. The screenshot below shows the BERStudio interface with a decoded structure displayed in the central view.
 
-![BERStudio main window showing a decoded data structure](https://jykim74.github.io/bereditor_manual/images/mainwindow.png)
+![BERStudio main window showing a decoded data structure](https://jykim74.github.io/berstudio_man/images/mainwindow.png)
 
 ## Download
 
 Executable files are available for download for Windows, macOS (Intel), and Linux 64-bit.
 
-[BERStudio Download](https://jykim74.github.io/wiki/bereditor/download/)
+[BERStudio Download](https://jykim74.github.io/jklab/berstudio/download/)
 
 ## What BERStudio is for
 
