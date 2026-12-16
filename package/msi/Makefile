@@ -30,8 +30,7 @@ sources = WixUI_InstallDir_NoLicense.wxs MyInstallDirDlg.wxs fragment.wxs BERStu
 OBJECTS = ${sources:%.wxs=%.wixobj}
 
 fragment.wxs:
-#	$(PARAFFIN) -dir ./BERStudio -gn group_bin -alias bin fragment.wxs
-	$(PARAFFIN) -dir ./BERStudio -gn group_bin fragment.wxs
+	$(PARAFFIN) -dir ./BERStudio -gn group_bin -alias bin fragment.wxs
 	cp -rf ./BERStudio/* ./bin
 
 %.wixobj : %.wxs
