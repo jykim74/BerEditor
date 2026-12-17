@@ -714,7 +714,7 @@ int ExportDlg::exportCRL()
 
     if( nExportType == ExportCRL_PEM )
     {
-        ret = JS_BIN_writePEM( &data_, JS_PEM_TYPE_CERTIFICATE, strFilename.toLocal8Bit().toStdString().c_str() );
+        ret = JS_BIN_writePEM( &data_, JS_PEM_TYPE_CRL, strFilename.toLocal8Bit().toStdString().c_str() );
     }
     else if( nExportType == ExportCRL_DER )
     {
