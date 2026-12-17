@@ -1459,7 +1459,7 @@ int ACMEClientDlg::makeNewOrder( QJsonObject& object )
 int ACMEClientDlg::makeRevokeCert( QJsonObject& object )
 {
     BIN binCert = {0,0};
-    char *pValue;
+    char *pValue = NULL;
 
     int nReason = -1;
 

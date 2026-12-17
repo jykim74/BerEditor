@@ -489,7 +489,7 @@ void TextViewDlg::textHex( BerModel *pModel )
 
                     QString strEmpty;
                     strLine += QString( "%1" ).arg( strEmpty, nWidth, QLatin1Char(' '));
-                    strLine += QString( "; %1 unused bytes" ).arg( cUnused );
+                    strLine += QString( "; %1 unused bits" ).arg( cUnused );
                 }
 
                 log( strHead, nLevel + nSpace, strLine );

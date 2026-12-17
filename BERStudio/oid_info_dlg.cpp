@@ -106,7 +106,7 @@ void OIDInfoDlg::findOID()
      memset( sOID, 0x00, sizeof(sOID) );
      QString strInput = mInputText->text();
 
-     if( strInput.isEmpty() )
+     if( strInput.isEmpty() || strInput.length() >= 1024 )
      {
          mOIDText->clear();
          mOIDHexText->clear();

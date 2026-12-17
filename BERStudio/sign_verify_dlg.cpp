@@ -425,6 +425,7 @@ int SignVerifyDlg::signVerifyInit()
     BIN binPubKey = {0,0};
     QString strHash = mHashTypeCombo->currentText();
     QString strAlg;
+    int nVersion = 0;
 
     clickReset();
 
@@ -439,7 +440,14 @@ int SignVerifyDlg::signVerifyInit()
         if( ret != CKR_OK ) goto end;
     }
 
+    if( mVersionCombo->currentIndex() == 0 )
+        nVersion = JS_PKI_RSA_PADDING_V15;
+    else {
+        nVersion = JS_PKI_RSA_PADDING_V21;
+    }
+
     strAlg = JS_PKI_getKeyAlgName( nType );
+
 
     if( _isUseHash( nType ) == false )
     {
@@ -472,7 +480,7 @@ int SignVerifyDlg::signVerifyInit()
     if( mSignRadio->isChecked() )
     {
         mOutputText->clear();
-        ret = JS_PKI_signInit( &sctx_, strHash.toStdString().c_str(), nType, &binPri );
+        ret = JS_PKI_signInit( &sctx_, strHash.toStdString().c_str(), nType, nVersion, &binPri );
 
 
         if( ret == 0 )
@@ -485,7 +493,7 @@ int SignVerifyDlg::signVerifyInit()
     }
     else
     {
-        ret = JS_PKI_verifyInit( &sctx_, strHash.toStdString().c_str(), nType, &binPubKey );
+        ret = JS_PKI_verifyInit( &sctx_, strHash.toStdString().c_str(), nType, nVersion, &binPubKey );
 
         if( ret == 0 )
         {
@@ -1031,6 +1039,7 @@ void SignVerifyDlg::digestRun()
     QString strInput = mInputText->toPlainText();
     QString strType = mInputTypeCombo->currentText();
 
+
     if( strInput.isEmpty() )
     {
         berApplet->warningBox( tr( "Enter your data"), this );
@@ -1090,6 +1099,10 @@ void SignVerifyDlg::digestRun()
         if( ret != CKR_OK ) goto end;
 
         QString strAlg = JS_PKI_getKeyAlgName( nAlgType );
+        QString strOut = mOutputText->toPlainText();
+
+        ret = getBINFromString( &binOut, DATA_HEX, strOut );
+        FORMAT_WARN_GO(ret);
 
         if( nAlgType != JS_PKI_KEY_TYPE_RSA
             && nAlgType != JS_PKI_KEY_TYPE_ECDSA

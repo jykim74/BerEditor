@@ -1630,8 +1630,7 @@ int getWrapKey( const char *pPasswd, const BIN *pKey, BIN *pEncKey )
     BIN binSalt = {0,0};
     BIN binKEK = {0,0};
 
-    binSalt.pVal = (unsigned char *)kSalt.toStdString().c_str();
-    binSalt.nLen = kSalt.length();
+    JS_BIN_set( &binSalt, (unsigned char *)kSalt.toStdString().c_str(), kSalt.length() );
 
     ret = JS_PKI_PBKDF2( pPasswd, &binSalt, kIterCnt, "SHA256", 16, &binKEK );
     if( ret != 0 ) goto end;
@@ -1641,6 +1640,7 @@ int getWrapKey( const char *pPasswd, const BIN *pKey, BIN *pEncKey )
 
 end :
     JS_BIN_reset( &binKEK );
+    JS_BIN_reset( &binSalt );
     return ret;
 }
 
@@ -1671,13 +1671,13 @@ int getDigestLength( const QString strHash )
         return 16;
     else if( strHash == "SHA1" )
         return 20;
-    else if( strHash == "SHA224" )
+    else if( strHash == "SHA224" || strHash == "SHA3-224" )
         return 28;
-    else if( strHash == "SHA256" || strHash == "SM3" )
+    else if( strHash == "SHA256" || strHash == "SM3" || strHash == "SHA3-256" )
         return 32;
-    else if( strHash == "SHA384" )
+    else if( strHash == "SHA384" || strHash == "SHA3-384" )
         return 48;
-    else if( strHash == "SHA512" )
+    else if( strHash == "SHA512" || strHash == "SHA3-512" )
         return 64;
 
     return -1;

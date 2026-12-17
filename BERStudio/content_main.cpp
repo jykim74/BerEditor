@@ -290,7 +290,7 @@ void ContentMain::find()
 
 void ContentMain::findText( const QString& text )
 {
-    if( mContentBroswer->find( text ))
+    if( !mContentBroswer->find( text ))
     {
         // 끝까지 찾았으면 처음부터 다시 검색
         QTextCursor cursor = mContentBroswer->textCursor();

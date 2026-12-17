@@ -156,7 +156,7 @@ int GenHashDlg::hashInit()
     }
 
     update();
-    return 0;
+    return ret;
 }
 
 void GenHashDlg::hashUpdate()

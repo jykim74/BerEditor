@@ -1912,6 +1912,7 @@ void MainWindow::openCSR()
 
 void MainWindow::openPriKey()
 {
+    int ret = 0;
     int nKeyType = -1;
     QString strPath;
 
@@ -1945,8 +1946,8 @@ void MainWindow::openPriKey()
                         bVal = berApplet->yesOrCancelBox( tr( "Replace the original key with the modified key?" ), this, false );
                         if( bVal == true )
                         {
-                            JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPath.toLocal8Bit().toStdString().c_str() );
-                            berApplet->messageLog( tr( "Key change saved." ), this );
+                            ret = JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPath.toLocal8Bit().toStdString().c_str() );
+                            if( ret >= 0 ) berApplet->messageLog( tr( "Key change saved." ), this );
                         }
                     }
 
@@ -1975,8 +1976,8 @@ void MainWindow::openPriKey()
                 bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
                 if( bVal == true )
                 {
-                    JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PRIVATE_KEY, strPath.toLocal8Bit().toStdString().c_str() );
-                    berApplet->messageLog( tr( "Key change saved." ), this );
+                    ret = JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PRIVATE_KEY, strPath.toLocal8Bit().toStdString().c_str() );
+                    if( ret >= 0 ) berApplet->messageLog( tr( "Key change saved." ), this );
                 }
             }
 
@@ -1989,6 +1990,7 @@ void MainWindow::openPriKey()
 
 void MainWindow::openPubKey()
 {
+    int ret = 0;
     int nKeyType = -1;
     QString strPath;
 
@@ -2022,8 +2024,8 @@ void MainWindow::openPubKey()
                         bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
                         if( bVal == true )
                         {
-                            JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PRIVATE_KEY, strPath.toLocal8Bit().toStdString().c_str() );
-                            berApplet->messageLog( tr( "Key change saved." ), this );
+                            ret = JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PRIVATE_KEY, strPath.toLocal8Bit().toStdString().c_str() );
+                            if( ret >= 0 ) berApplet->messageLog( tr( "Key change saved." ), this );
                         }
                     }
 
@@ -2052,8 +2054,8 @@ void MainWindow::openPubKey()
                 bool bVal = berApplet->yesOrCancelBox( tr( "Do you want to change the original key to the changed key?" ), this, false );
                 if( bVal == true )
                 {
-                    JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPath.toLocal8Bit().toStdString().c_str() );
-                    berApplet->messageLog( tr( "Key change saved." ), this );
+                    ret = JS_BIN_writePEM( &binRead, JS_PEM_TYPE_PUBLIC_KEY, strPath.toLocal8Bit().toStdString().c_str() );
+                    if( ret >= 0 ) berApplet->messageLog( tr( "Key change saved." ), this );
                 }
             }
 
@@ -2496,7 +2498,7 @@ void MainWindow::unsetView( int nAct )
     int nValue = berApplet->settingsMgr()->viewValue( nType );
     if( nValue < 0 ) return;
 
-    if( nValue & nAct ) nValue -= nAct;
+    if( nValue & nAct ) nValue &= ~nAct;
 
     nValue |= nType;
 

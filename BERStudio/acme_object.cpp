@@ -239,7 +239,7 @@ int ACMEObject::setSignature( const BIN *pPri,const QString strHash )
 
 
     JS_BIN_set( &binSrc, (unsigned char *)strJSON.toStdString().c_str(), strJSON.length() );
-    ret = JS_PKI_signInit( &pCTX, strHash.toStdString().c_str(), nKeyType, pPri );
+    ret = JS_PKI_signInit( &pCTX, strHash.toStdString().c_str(), nKeyType, 0, pPri );
     if( ret != JSR_OK ) goto end;
 
     ret = JS_PKI_sign( pCTX, &binSrc, &binSign );
@@ -334,7 +334,7 @@ int ACMEObject::verifySignature( const BIN *pPub )
         JS_BIN_reset( &binS );
     }
 
-    ret = JS_PKI_verifyInit( &pCTX, strHash.toStdString().c_str(), nKeyType, pPub );
+    ret = JS_PKI_verifyInit( &pCTX, strHash.toStdString().c_str(), nKeyType, 0, pPub );
     if( ret != 0 )
     {
         ret = -1;

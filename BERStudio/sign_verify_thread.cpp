@@ -44,7 +44,7 @@ void SignVerifyThread::run()
     int nRead = 0;
     int nPartSize = berApplet->settingsMgr()->fileReadSize();
     qint64 nReadSize = 0;
-    int nLeft = 0;
+    qint64 nLeft = 0;
     qint64 nOffset = 0;
 
     BIN binPart = {0,0};
@@ -85,7 +85,7 @@ void SignVerifyThread::run()
 
         if( ret != 0 )
         {
-            berApplet->elog( QString( "failed to update [%1]").arg(ret));
+            if( g_nVerbose ) fprintf( stderr, "failed to update: %d\n", ret );
             break;
         }
 

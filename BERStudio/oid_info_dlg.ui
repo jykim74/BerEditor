@@ -84,6 +84,9 @@
          <height>0</height>
         </size>
        </property>
+       <property name="maxLength">
+        <number>1000</number>
+       </property>
       </widget>
      </item>
     </layout>

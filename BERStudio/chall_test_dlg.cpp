@@ -306,9 +306,9 @@ int ChallTestDlg::makeRequest()
 
                 QJsonObject jSubObj;
                 jSubObj["tag"] = nameVal.at(0);
-                jSubObj["vallue"] = nameVal.at(1);
+                jSubObj["value"] = nameVal.at(1);
 
-                jSubArr.append( jObj );
+                jSubArr.append( jSubObj );
             }
 
             jObj[strValueLabel] = jSubArr;
