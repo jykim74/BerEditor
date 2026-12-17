@@ -465,7 +465,7 @@ int BerModel::removeItem( BerItem *pItem )
 
     if( pItem == NULL ) return JSR_ERR;
 
-    if( pItem->parent() == NULL ) JSR_ERR2;
+    if( pItem->parent() == NULL ) return JSR_ERR2;
 
     JS_BIN_copy( &binMod, &binBer_ );
 
@@ -608,7 +608,7 @@ int BerModel::changeDefinteItem( BerItem *pItem )
 
         nModSize += 2;
     }
-    else if( length <= 1677215 )
+    else if( length <= 16777215 )
     {
         header_size = 5;
         header[1] = 0x83;

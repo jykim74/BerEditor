@@ -430,7 +430,7 @@ int BerItem::changeLength( int nNewLen, int *pnDiffLen )
         header_[2] = (nNewLen >> 8) & 0xFF;
         header_[3] = nNewLen & 0xFF;
     }
-    else if( nNewLen <= 1677215 )
+    else if( nNewLen <= 16777215 )
     {
         header_size_ = 5;
         header_[1] = 0x83;

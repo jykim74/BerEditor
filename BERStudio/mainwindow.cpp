@@ -2355,8 +2355,10 @@ int MainWindow::berFileOpen(const QString berPath)
 
     if( ret > 0 )
     {
-        openBer( &binRead );
+        ret = openBer( &binRead );
         JS_BIN_reset( &binRead );
+
+        if( ret < 0 ) return ret;
 
         file_path_ = berPath;
         adjustForCurrentFile( berPath );
@@ -3059,7 +3061,10 @@ void MainWindow::dropEvent(QDropEvent *event)
     foreach (const QUrl &url, event->mimeData()->urls()) {
         QString fileName = url.toLocalFile();
         qDebug() << "Dropped file:" << fileName;
-        berFileOpen(fileName);
+        int ret = berFileOpen(fileName);
+
+        if( ret < 0 ) return;
+
         file_path_ = fileName;
 
         setTitle( fileName );

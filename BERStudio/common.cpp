@@ -1113,6 +1113,7 @@ static int _getNC( const BIN *pBinExt, bool bShow, QString& strVal )
         pCurList = pCurList->pNext;
     }
 
+    if( pNCList ) JS_PKI_resetExtNameConstsList( &pNCList );
     return 0;
 }
 
@@ -1671,7 +1672,7 @@ int getDigestLength( const QString strHash )
     else if( strHash == "SHA1" )
         return 20;
     else if( strHash == "SHA224" )
-        return 24;
+        return 28;
     else if( strHash == "SHA256" || strHash == "SM3" )
         return 32;
     else if( strHash == "SHA384" )

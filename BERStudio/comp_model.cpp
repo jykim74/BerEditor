@@ -456,7 +456,7 @@ BerItem* CompModel::getPrev( BerItem *pItem )
 {
     if( tree_view_ == nullptr ) return nullptr;
 
-    return tree_view_->getNext( pItem );
+    return tree_view_->getPrev( pItem );
 }
 
 void CompModel::setItemColor( BerItem *pItem, QColor cr )

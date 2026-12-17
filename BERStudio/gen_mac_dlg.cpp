@@ -512,7 +512,7 @@ int GenMacDlg::verifyMAC( const BIN *pMAC, const BIN *pInMAC )
         {
             if( pInMAC->nLen >= 4 && pInMAC->nLen <= 16 )
             {
-                if( memcmp( pInMAC->pVal, pInMAC->pVal, pInMAC->nLen ) == 0 )
+                if( memcmp( pMAC->pVal, pInMAC->pVal, pInMAC->nLen ) == 0 )
                     bSame = true;
             }
         }

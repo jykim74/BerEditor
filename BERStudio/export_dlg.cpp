@@ -864,7 +864,7 @@ int ExportDlg::exportP8Info()
     {
         ret = JS_BIN_writePEM( &binP8, JS_PEM_TYPE_PRIVATE_KEY, strFilename.toLocal8Bit().toStdString().c_str() );
     }
-    else if( nExportType == ExportP8EncDER )
+    else if( nExportType == ExportP8InfoDER )
     {
         ret = JS_BIN_fileWrite( &binP8, strFilename.toLocal8Bit().toStdString().c_str() );
     }
