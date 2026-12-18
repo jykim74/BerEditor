@@ -162,9 +162,8 @@ void EncDecThread::run()
         JS_BIN_reset( &binDst );
     }
 
-    fclose( fp );
-
 end :
+    if( fp ) fclose( fp );
     if( nReadSize == fileSize )
     {
         emit taskFinished();

@@ -212,6 +212,7 @@ void KeyAgreeDlg::calcualteA()
     {
         BIN binX = {0,0};
         BIN binY = {0,0};
+        QString strParam = mECDHParamCombo->currentText();
 
         if( mAECDHPriKeyText->text().length() < 1 )
         {
@@ -233,7 +234,13 @@ void KeyAgreeDlg::calcualteA()
         JS_BIN_set( &binX, binPub.pVal, binPub.nLen / 2 );
         JS_BIN_set( &binY, &binPub.pVal[binX.nLen], binPub.nLen / 2);
 
-        ret = JS_PKI_getECDHComputeKey( mECDHParamCombo->currentText().toStdString().c_str(), &binPri, &binX, &binY, &binSecX, &binSecY );
+        if( JS_PKI_IsValidECCPubKey( strParam.toStdString().c_str(), &binX, &binY ) == 0 )
+        {
+            berApplet->warningBox( tr( "Invalid ECDSA public key" ), this );
+            return;
+        }
+
+        ret = JS_PKI_getECDHComputeKey( strParam.toStdString().c_str(), &binPri, &binX, &binY, &binSecX, &binSecY );
 
         if( ret == 0 )
         {
@@ -344,6 +351,8 @@ void KeyAgreeDlg::calcualteB()
         BIN binX = {0,0};
         BIN binY = {0,0};
 
+        QString strParam = mECDHParamCombo->currentText();
+
         if( mBECDHPriKeyText->text().length() < 1 )
         {
             berApplet->warningBox( tr( "Enter ECDH B Private Key"), this );
@@ -364,7 +373,13 @@ void KeyAgreeDlg::calcualteB()
         JS_BIN_set( &binX, binPub.pVal, binPub.nLen/2 );
         JS_BIN_set( &binY, &binPub.pVal[binX.nLen], binPub.nLen/2 );
 
-        ret = JS_PKI_getECDHComputeKey( mECDHParamCombo->currentText().toStdString().c_str(), &binPri, &binX, &binY, &binSecX, &binSecY );
+        if( JS_PKI_IsValidECCPubKey( strParam.toStdString().c_str(), &binX, &binY ) == 0 )
+        {
+            berApplet->warningBox( tr( "Invalid ECDSA public key" ), this );
+            return;
+        }
+
+        ret = JS_PKI_getECDHComputeKey( strParam.toStdString().c_str(), &binPri, &binX, &binY, &binSecX, &binSecY );
 
         if( ret == 0 )
         {

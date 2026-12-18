@@ -503,7 +503,7 @@ void TextViewDlg::textHex( BerModel *pModel )
                 binVal.nLen = curItem->length_;
             }
 
-            logBIN2( curItem->GetOffset() + curItem->GetHeaderSize(), nLevel + nSpace, &binVal, bInfo );
+            logBIN2( base_offset_ + curItem->GetOffset() + curItem->GetHeaderSize(), nLevel + nSpace, &binVal, bInfo );
         }
 
         curItem = treeView->getNext( curItem );
@@ -625,7 +625,7 @@ void TextViewDlg::textHex( TTLVTreeModel *pModel )
             binVal.pVal = &data_.pVal[curItem->getOffset() + JS_TTLV_HEADER_SIZE];
             binVal.nLen = curItem->getLength();
 
-            logBIN2( curItem->getOffset() + JS_TTLV_HEADER_SIZE, nLevel + nSpace, &binVal, bInfo );
+            logBIN2( base_offset_ + curItem->getOffset() + JS_TTLV_HEADER_SIZE, nLevel + nSpace, &binVal, bInfo );
         }
 
         curItem = treeView->getNext( curItem );

@@ -1316,7 +1316,7 @@ void CertPVDDlg::clickPathValidation()
             QString strName = file.baseName();
             QString strSuffix = file.suffix();
 
-            if( strName.length() != 8 && strSuffix.length() != 1 ) continue;
+            if( strName.length() != 8 || strSuffix.length() != 1 ) continue;
 
             JS_BIN_fileReadBER( file.absoluteFilePath().toLocal8Bit().toStdString().c_str(), &binCA );
             if( binCA.nLen < 1 ) continue;

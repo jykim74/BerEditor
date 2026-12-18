@@ -774,7 +774,7 @@ void CMSInfoDlg::setSigned()
             if( strAlg.length() < 1 )
                 strAlg = pCurList->pStr;
             else
-                strAlg = QString( ";%1" ).arg( pCurList->pStr );
+                strAlg += QString( ";%1" ).arg( pCurList->pStr );
 
             pCurList = pCurList->pNext;
         }
@@ -1042,7 +1042,7 @@ void CMSInfoDlg::setSignedCMS()
             if( strAlg.length() < 1 )
                 strAlg = pCurList->pStr;
             else
-                strAlg = QString( ";%1" ).arg( pCurList->pStr );
+                strAlg += QString( ";%1" ).arg( pCurList->pStr );
 
             pCurList = pCurList->pNext;
         }
@@ -1294,7 +1294,7 @@ void CMSInfoDlg::setSignedAndEnveloped()
             if( strAlg.length() < 1 )
                 strAlg = pCurList->pStr;
             else
-                strAlg = QString( ";%1" ).arg( pCurList->pStr );
+                strAlg += QString( ";%1" ).arg( pCurList->pStr );
 
             pCurList = pCurList->pNext;
         }

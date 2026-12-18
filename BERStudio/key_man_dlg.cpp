@@ -446,7 +446,7 @@ void KeyManDlg::clickKD_DeriveKey()
         ret = JS_PKI_Scrypt( strSecret.toStdString().c_str(), &binSalt, nN, nP, nR, nKeySize, &binKey );
         berApplet->log( QString( "-- Scrypt" ));
         berApplet->logLine2();
-        berApplet->log( QString( "N        : %1" ).arg( nIter ));
+        berApplet->log( QString( "N        : %1" ).arg( nN ));
         berApplet->log( QString( "R        : %1" ).arg( nR ));
         berApplet->log( QString( "P        : %1" ).arg( nP ));
         berApplet->log( QString( "Salt     : %1" ).arg(getHexString(&binSalt)));

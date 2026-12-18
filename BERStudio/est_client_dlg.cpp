@@ -389,6 +389,7 @@ void ESTClientDlg::clickMakeSimpleReenroll()
     JS_BIN_encodePEM( JS_PEM_TYPE_CSR, &binCSR, &pPEM );
 
     mRequestText->setPlainText( pPEM );
+    /* 새로 만든 개인키 저장해서 인증서 세트와 같이 저장 필요함 */
 
 end :
     JS_BIN_reset( &binPriKey );
@@ -846,7 +847,7 @@ void ESTClientDlg::clickSend()
     }
 
     strLink = strURL;
-    strLink += ";";
+    strLink += "/";
     strLink += strCmd;
 
     QString strAuth;
@@ -890,7 +891,7 @@ void ESTClientDlg::clickSend()
         {
             ret = JS_HTTP_requestAuthPostBin(
                 strLink.toStdString().c_str(),
-                "application/pkcs10",
+                "application/est_request",
                 strAuth.toStdString().c_str(),
                 &binReq,
                 &nStatus,
@@ -902,7 +903,7 @@ void ESTClientDlg::clickSend()
                 strLink.toStdString().c_str(),
                 NULL,
                 NULL,
-                "application/pkcs10",
+                "application/est_request",
                 &binReq,
                 &nStatus,
                 &binRsp );

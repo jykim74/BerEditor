@@ -1100,8 +1100,11 @@ void SCEPClientDlg::clickMakeGetCRL()
 
     if( strTransID.length() < 1 )
     {
-        pTransID = JS_strdup( "12345678" );
+        BIN binRand = {0,0};
+        JS_PKI_genRandom( 4, &binRand );
+        pTransID = JS_strdup( getHexString( &binRand).toStdString().c_str() );
         mTransIDText->setText( pTransID );
+        JS_BIN_reset( &binRand );
     }
     else
     {

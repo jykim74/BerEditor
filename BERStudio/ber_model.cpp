@@ -967,7 +967,7 @@ void BerModel::selectValue( BerItem *pItem, const BIN *pValue, bool bPart )
         int nCol = 0;
         getTablePosition( nStart + i, &nRow, &nCol );
         QTableWidgetItem *pTableItem = pTable->item( nRow, nCol );
-        pTableItem->setSelected(true);
+        if( pTableItem ) pTableItem->setSelected(true);
     }
 }
 
@@ -1232,6 +1232,8 @@ void BerModel::InsertBER()
     BIN binData = {0,0};
 
     BerItem* item = tree_view_->currentItem();
+    if( item == NULL ) return;
+
     if( item->isConstructed() == false ) return;
 
     MakeBerDlg makeBer;

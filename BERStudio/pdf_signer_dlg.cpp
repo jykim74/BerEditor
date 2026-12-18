@@ -245,9 +245,9 @@ int PDFSignerDlg::getTSP( const BIN *pSrc, BIN *pTSP )
     if( ret != 0 ) goto end;
 
     if( tspDlg.mAuthGroup->isChecked() == true )
-        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/tsp-request", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/timestamp-query", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
     else
-        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/tsp-request", &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/timestamp-query", &binReq, &nStatus, &binRsp );
 
     if( ret != 0 ) goto end;
 
@@ -1325,7 +1325,10 @@ void PDFSignerDlg::clickGetInfo()
                 }
 
                 if( pVRIDataList->pNext )
+                {
                     pCurData = pVRIDataList->pNext->pDSSData;
+                    pVRIDataList = pVRIDataList->pNext;
+                }
                 else
                     pCurData = nullptr;
             }
@@ -1521,6 +1524,7 @@ end :
 void PDFSignerDlg::clickMakeSign()
 {
     int ret = 0;
+    bool bVal = true;
     QString strSrcPath = mSrcPathText->text();
     QString strDstPath = mDstPathText->text();
     time_t now_t = mDateTime->dateTime().toTime_t();
@@ -1794,15 +1798,18 @@ void PDFSignerDlg::clickMakeSign()
     if( mDSSCheck->isChecked() == true || mDocTimeStampCheck->isChecked() == true )
     {
         QFile dstFile( strTmpPath2 );
-        dstFile.copy( strDstPath );
+        bVal = dstFile.copy( strDstPath );
     }
     else
     {
         QFile dstFile( strTmpPath );
-        dstFile.copy( strDstPath );
+        bVal = dstFile.copy( strDstPath );
     }
 
-    berApplet->messageBox( tr("PDF signing was successful"), this );
+    if( bVal == true )
+        berApplet->messageBox( tr("PDF signing was successful"), this );
+    else
+        berApplet->warningBox( tr( "failed to generate PDF sign" ), this );
 
 end :
     if( QFile::exists( strTmpPath ) ) QFile::remove( strTmpPath );

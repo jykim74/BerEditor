@@ -122,17 +122,6 @@ void SettingsDlg::updateSettings()
             berApplet->mainWindow()->keyListDlg()->setReload();
     }
 
-    bool language_changed = false;
-
-    if( mLangComboBox->currentIndex() != I18NHelper::getInstance()->preferredLanguage() )
-    {
-        language_changed = true;
-        I18NHelper::getInstance()->setPreferredLanguage(mLangComboBox->currentIndex());
-    }
-
-    if( language_changed && berApplet->yesOrNoBox(tr("Language changed. Restart now to apply it?"), this, true))
-        berApplet->restartApp();
-
     mgr->setOIDConfigPath( mOIDConfigPathText->text() );
 
     mgr->setUseLogTab( mUseLogTabCheck->checkState() == Qt::Checked );
@@ -149,6 +138,17 @@ void SettingsDlg::updateSettings()
     }
 
     mgr->setHexAreaWidth( mHexAreaWidthCombo->currentText().toInt());
+
+    bool language_changed = false;
+
+    if( mLangComboBox->currentIndex() != I18NHelper::getInstance()->preferredLanguage() )
+    {
+        language_changed = true;
+        I18NHelper::getInstance()->setPreferredLanguage(mLangComboBox->currentIndex());
+    }
+
+    if( language_changed && berApplet->yesOrNoBox(tr("Language changed. Restart now to apply it?"), this, true))
+        berApplet->restartApp();
 }
 
 void SettingsDlg::clickRestoreDefaults()

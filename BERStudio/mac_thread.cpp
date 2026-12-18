@@ -101,9 +101,9 @@ void MacThread::run()
         JS_BIN_reset( &binPart );
     }
 
-    fclose( fp );
-
 end :
+    if( fp ) fclose( fp );
+
     if( nReadSize == fileSize )
     {
         emit taskFinished();

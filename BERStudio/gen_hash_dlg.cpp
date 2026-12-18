@@ -432,7 +432,7 @@ void GenHashDlg::clickDigestSrcFile()
     int nRead = 0;
     int nPartSize = berApplet->settingsMgr()->fileReadSize();
     qint64 nReadSize = 0;
-    int nLeft = 0;
+    qint64 nLeft = 0;
     qint64 nOffset = 0;
     int nPercent = 0;
 

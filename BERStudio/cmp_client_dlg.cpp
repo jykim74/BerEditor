@@ -1587,7 +1587,7 @@ void CMPClientDlg::clickSend()
         strURL.toStdString().c_str(),
         NULL,
         NULL,
-        "application/cmp-request",
+        "application/pkixcmp",
         &binReq,
         &nStatus,
         &binRsp );

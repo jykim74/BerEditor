@@ -972,7 +972,7 @@ void CertInfoDlg::clickCRLCheck()
     {
         int nStatus = -1;
         time_t tRevokedTime = 0;
-        char sSerial[32];
+        char sSerial[128];
         char sRevokedTime[64];
 
         memset( sSerial, 0x00, sizeof(sSerial));
@@ -990,7 +990,7 @@ void CertInfoDlg::clickCRLCheck()
             if( nStatus == 0 )
                 berApplet->messageBox( tr( "The certificate is not revoked (STATUS:Good)" ), this );
             else
-                berApplet->warningBox( tr( "The certificate is revoked: (STATUS:Revoked %1:%2)" )
+                berApplet->warningBox( tr( "The certificate is revoked: (STATUS:Revoked %1:%2:%3)" )
                                           .arg(nStatus).arg( sSerial ).arg( sRevokedTime ), this );
         }
     }

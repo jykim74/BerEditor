@@ -72,7 +72,7 @@ public:
     static int writeCRL( const QString strCRLPath, const BIN *pCRL, QWidget *parent );
     static int getCA( const BIN *pCert, BIN *pCA );
     static int getCRL_CA( const BIN *pCRL, BIN *pCA );
-    static int getChain( const BIN *pCert, BINList *pChainList );
+//    static int getChain( const BIN *pCert, BINList *pChainList );
     static int getCertCRL( const BIN *pCert, BIN *pCRL );
 
 private slots:

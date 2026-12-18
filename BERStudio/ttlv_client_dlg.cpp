@@ -340,7 +340,7 @@ void TTLVClientDlg::clickSend()
             }
         }
 
-        JS_BIN_fileRead( strCACertPath.toStdString().c_str(), &binCA );
+        JS_BIN_fileReadBER( strCACertPath.toStdString().c_str(), &binCA );
 
         if( mCertGroup->isChecked() )
         {
@@ -375,9 +375,11 @@ void TTLVClientDlg::clickSend()
         }
 
         JS_SSL_initClient( &pCTX );
-        JS_SSL_initSSL( pCTX, nSockFd, &pSSL );
         JS_SSL_setClientCACert( pCTX, &binCA );
         JS_SSL_setCertAndPriKey( pCTX, &binPriKey, &binCert );
+
+        JS_SSL_initSSL( pCTX, nSockFd, &pSSL );
+
 
         JS_SSL_connect( pSSL );
         if( pSSL == NULL )

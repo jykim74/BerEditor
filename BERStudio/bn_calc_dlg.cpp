@@ -978,8 +978,8 @@ void BNCalcDlg::clickDiv()
     {
         if( binREM.nLen > 0 )
         {
-            mResText->appendPlainText( QString( "REM : %1").arg( getHexString( &binREM )));
-            berApplet->log( QString( "REM : %1").arg( getHexString(&binREM)));
+            mResText->appendPlainText( QString( "REM : %1").arg( getOutput( &binREM )));
+            berApplet->log( QString( "REM : %1").arg( getOutput(&binREM)));
         }
     }
 

@@ -1269,9 +1269,9 @@ int DocSignerDlg::getTSP( const BIN *pSrc, BIN *pTSP )
     if( ret != 0 ) goto end;
 
     if( tspDlg.mAuthGroup->isChecked() == true )
-        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/tsp-request", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/timestamp-query", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
     else
-        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/tsp-request", &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/timestamp-query", &binReq, &nStatus, &binRsp );
 
     if( ret != 0 ) goto end;
 

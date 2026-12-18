@@ -2367,7 +2367,7 @@ int MainWindow::berFileOpen(const QString berPath)
         setTitle( berPath );
     }
 
-    return 0;
+    return ret;
 }
 
 void MainWindow::setTitle( const QString strName )

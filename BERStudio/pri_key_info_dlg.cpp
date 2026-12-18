@@ -126,10 +126,16 @@ bool PriKeyInfoDlg::isChanged()
             JS_PKI_getRSAKeyValFromPub( &pub_key_, &sRSAKey );
 
         if( mRSA_EText->text().simplified().toUpper() != QString( "%1" ).arg( sRSAKey.pE ) )
+        {
+            JS_PKI_resetRSAKeyVal( &sRSAKey );
             return true;
+        }
 
         if( mRSA_NText->toPlainText().simplified().toUpper() != QString( "%1" ).arg( sRSAKey.pN ) )
+        {
+            JS_PKI_resetRSAKeyVal( &sRSAKey );
             return true;
+        }
 
         if( pri_key_.nLen > 0 )
         {

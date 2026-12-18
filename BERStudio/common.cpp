@@ -987,6 +987,7 @@ static int _getIDP( const BIN *pBinExt, bool bShow, QString& strVal )
         }
 
         pCurList = pCurList->pNext;
+        i++;
     }
 
     if( pIDPList ) JS_UTIL_resetNumValList( &pIDPList );
@@ -1086,7 +1087,7 @@ static int _getNC( const BIN *pBinExt, bool bShow, QString& strVal )
             if( pCurList->sNameConsts.nKind == JS_PKI_NAME_CONSTS_KIND_PST )
             {
                 if( pi == 1 ) strVal += QString( "Permitted\n" );
-                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( pCurList->sNameConsts.nMax ).arg( pCurList->sNameConsts.nMin );
+                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( pi ).arg( pCurList->sNameConsts.nMin ).arg( pCurList->sNameConsts.nMax );
                 strVal += QString( "  %1 : %2\n" ).arg( strType ).arg( pCurList->sNameConsts.pValue );
 
                 pi++;
@@ -1094,7 +1095,7 @@ static int _getNC( const BIN *pBinExt, bool bShow, QString& strVal )
             else
             {
                 if( ei == 1 ) strVal += QString( "Excluded\n" );
-                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( pCurList->sNameConsts.nMax ).arg( pCurList->sNameConsts.nMin );
+                strVal += QString( " [%1]Subtrees(%2..%3)\n" ).arg( ei ).arg( pCurList->sNameConsts.nMin ).arg( pCurList->sNameConsts.nMax );
                 strVal += QString( "  %1 : %2\n" ).arg( strType ).arg( pCurList->sNameConsts.pValue );
 
                 ei++;
@@ -1124,7 +1125,7 @@ static int _getCRLReason( const BIN *pBinExt, bool bShow, QString& strVal )
 
     ret = JS_PKI_getCRLReasonValue( pBinExt, &nReason );
 
-    if( nReason >= 0 ) strVal = crl_reasons[nReason];
+    if( nReason >= 0 && nReason <= 11 ) strVal = crl_reasons[nReason];
 
     return 0;
 }
@@ -1651,8 +1652,7 @@ int getUnwrapKey( const char *pPasswd, const BIN *pEncKey, BIN *pKey )
     BIN binSalt = {0,0};
     BIN binKEK = {0,0};
 
-    binSalt.pVal = (unsigned char *)kSalt.toStdString().c_str();
-    binSalt.nLen = kSalt.length();
+    JS_BIN_set( &binSalt, (unsigned char *)kSalt.toStdString().c_str(), kSalt.length() );
 
     ret = JS_PKI_PBKDF2( pPasswd, &binSalt, kIterCnt, "SHA256", 16, &binKEK );
     if( ret != 0 ) goto end;
@@ -1662,6 +1662,7 @@ int getUnwrapKey( const char *pPasswd, const BIN *pEncKey, BIN *pKey )
 
 end :
     JS_BIN_reset( &binKEK );
+    JS_BIN_reset( &binSalt );
     return ret;
 }
 

@@ -199,7 +199,7 @@ int GetURIDlg::getLDAP()
         strFilter = mFilterText->text();
     }
     else {
-        char    sHost[1024];
+        char    sHost[2048];
         char    sDN[1024];
         char    sFilter[256];
         char    sAttribute[256];

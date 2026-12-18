@@ -1847,6 +1847,7 @@ end :
     return ret;
 }
 
+/*
 int CertManDlg::getChain( const BIN *pCert, BINList *pChainList )
 {
     int ret = 0;
@@ -1878,6 +1879,7 @@ end :
 
     return count;
 }
+*/
 
 int CertManDlg::getCertCRL( const BIN *pCert, BIN *pCRL )
 {

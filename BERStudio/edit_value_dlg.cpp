@@ -330,7 +330,7 @@ void EditValueDlg::runAdd()
 
     if( ber_item_->isType( JS_BITSTRING ) && binVal.nLen > 0 )
     {
-        if( binData.pVal[0] >= 0x08 )
+        if( binVal.pVal[0] >= 0x08 )
         {
             berApplet->warningBox( tr( "The first byte of a bit string must be between 0x00 and 0x07." ), this );
             mValueText->setFocus();

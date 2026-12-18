@@ -606,7 +606,7 @@ void TTLVTreeModel::selectValue( TTLVTreeItem *pItem, const BIN *pValue, bool bP
         int nCol = 0;
         getTablePosition( nStart + i, &nRow, &nCol );
         QTableWidgetItem *pTableItem = pTable->item( nRow, nCol );
-        pTableItem->setSelected(true);
+        if( pTableItem ) pTableItem->setSelected(true);
     }
 }
 

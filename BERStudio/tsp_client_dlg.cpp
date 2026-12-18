@@ -357,9 +357,9 @@ void TSPClientDlg::clickSend()
     FORMAT_WARN_GO(ret);
 
     if( mAuthGroup->isChecked() == true )
-        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/tsp-request", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestAuthPostBin( strURL.toStdString().c_str(), "application/timestamp-query", strAuth.toStdString().c_str(), &binReq, &nStatus, &binRsp );
     else
-        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/tsp-request", &binReq, &nStatus, &binRsp );
+        ret = JS_HTTP_requestPostBin( strURL.toStdString().c_str(), "application/timestamp-query", &binReq, &nStatus, &binRsp );
 
     if( ret == 0 && nStatus == JS_HTTP_STATUS_OK )
     {

@@ -149,7 +149,7 @@ void CSRInfoDlg::initialize()
 
     if( berApplet->isLicense() == false ) mValidGroup->setEnabled( false );
 
-    if( req_bin_.nLen < 0 )
+    if( req_bin_.nLen <= 0 )
     {
         berApplet->warningBox( tr( "Select a CSR"), this );
         this->hide();

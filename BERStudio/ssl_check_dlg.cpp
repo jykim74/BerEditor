@@ -499,7 +499,7 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
 
         if( mCertGroup->isChecked() )
         {
-            QString strClientCertPath = mClientCAPathText->text();
+            QString strClientCertPath = mClientCertPathText->text();
 
             if( strClientCertPath.length() > 0 )
                 JS_BIN_fileReadBER( strClientCertPath.toLocal8Bit().toStdString().c_str(), &binClientCert );
@@ -544,8 +544,18 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
         goto end;
     }
 
+    if( binClientCA.nLen > 0 )
+        JS_SSL_setClientCACert( pCTX, &binClientCA );
+
+    if( binClientPriKey.nLen > 0 && binClientCert.nLen > 0 )
+    {
+        JS_SSL_setCertAndPriKey( pCTX, &binClientPriKey, &binClientCert );
+        log( "Mutual Auth Set" );
+    }
+
     log( QString( "Check time          : %1").arg( dateTime.toString("yyyy-MM-dd HH:mm:ss") ) );
     log( "Server connection   : OK" );
+
 
     ret = JS_SSL_initSSL( pCTX, nSockFd, &pSSL );
     if( ret != 0 )
@@ -553,15 +563,6 @@ int SSLCheckDlg::verifyURL( const QString strHost, int nPort, QString& strMsg, B
         berApplet->elog( QString("failed to initialize SSL(%1:%2)").arg( strHost ).arg( nPort ));
         ret = JSR_SSL_INIT_FAIL;
         goto end;
-    }
-
-    if( binClientCA.nLen > 0 )
-        JS_SSL_setClientCACert( pCTX, &binClientCA );
-
-    if( binClientPriKey.nLen > 0 && binClientCert.nLen > 0 )
-    {
-        JS_SSL_setCertAndPriKey( pCTX, &binClientPriKey, &binClientCert );
-        log( "Mutual Auth         : OK" );
     }
 
     if( nVerifyDepth > 0 )
@@ -1023,8 +1024,8 @@ void SSLCheckDlg::clickRefresh()
 
     for( int i = 0; i < nCount; i++ )
     {
-        QTableWidgetItem *item0 = mURLTable->item(0, 0);
-        QTableWidgetItem *item1 = mURLTable->item(0, 1);
+        QTableWidgetItem *item0 = mURLTable->item(i, 0);
+        QTableWidgetItem *item1 = mURLTable->item(i, 1);
 
         QString strHost = item0->text();
         int nPort = item1->text().toInt();
