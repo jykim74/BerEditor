@@ -16,6 +16,7 @@
 #include "js_http.h"
 #include "js_pki_x509.h"
 #include "js_pki_tools.h"
+#include "js_cms.h"
 
 #include "est_client_dlg.h"
 
@@ -30,6 +31,8 @@ ESTClientDlg::ESTClientDlg(QWidget *parent)
 {
     setupUi(this);
     initUI();
+
+    memset( &pri_key_, 0x00, sizeof(BIN));
 
     connect( mCloseBtn, SIGNAL(clicked()), this, SLOT(close()));
     connect( mClearAllBtn, SIGNAL(clicked()), this, SLOT(clickClearAll()));
@@ -52,14 +55,13 @@ ESTClientDlg::ESTClientDlg(QWidget *parent)
     connect( mPriKeyViewBtn, SIGNAL(clicked()), this, SLOT(viewPriKey()));
 
     connect( mRequestClearBtn, SIGNAL(clicked()), this, SLOT(clearRequest()));
-    connect( mRequestDecodeBtn, SIGNAL(clicked()), this, SLOT(decodeRequest()));
 
     connect( mResponseClearBtn, SIGNAL(clicked()), this, SLOT(clearResponse()));
-    connect( mResponseDecodeBtn, SIGNAL(clicked()), this, SLOT(decodeResponse()));
 
     connect( mGetCABtn, SIGNAL(clicked()), this, SLOT(clickGetCA()));
     connect( mSendBtn, SIGNAL(clicked()), this, SLOT(clickSend()));
     connect( mViewCertBtn, SIGNAL(clicked()), this, SLOT(clickViewCert()));
+    connect( mParseEncrollBtn, SIGNAL(clicked()), this, SLOT(clickParseEnroll()));
 
     connect( mURLClearBtn, SIGNAL(clicked()), this, SLOT(clickClearURL()));
 
@@ -87,9 +89,7 @@ ESTClientDlg::ESTClientDlg(QWidget *parent)
     mPriKeyViewBtn->setFixedWidth(34);
 
     mRequestClearBtn->setFixedWidth(34);
-    mRequestDecodeBtn->setFixedWidth(34);
     mResponseClearBtn->setFixedWidth(34);
-    mResponseDecodeBtn->setFixedWidth(34);
 #endif
     resize(minimumSizeHint().width(), minimumSizeHint().height());
     initialize();
@@ -98,7 +98,7 @@ ESTClientDlg::ESTClientDlg(QWidget *parent)
 
 ESTClientDlg::~ESTClientDlg()
 {
-
+    JS_BIN_reset( &pri_key_ );
 }
 
 void ESTClientDlg::checkEncPriKey()
@@ -107,6 +107,36 @@ void ESTClientDlg::checkEncPriKey()
 
     mPasswdLabel->setEnabled(bVal);
     mPasswdText->setEnabled(bVal);
+}
+
+void ESTClientDlg::clickParseEnroll()
+{
+    int ret = 0;
+    BIN binCMS = {0,0};
+    BIN binCert = {0,0};
+
+    QString strRsp = mResponseText->toPlainText();
+
+    if( strRsp.length() < 1 )
+    {
+        berApplet->warnLog( tr( "There is no response" ), this);
+        return;
+    }
+
+    JS_BIN_decodeBase64( strRsp.toStdString().c_str(), &binCMS );
+
+    ret = JS_CMS_getSignedDataSigner( &binCMS, &binCert );
+    if( ret != JSR_OK )
+    {
+        berApplet->warningBox( tr( "failed to get certificate: %1" ).arg( JERR(ret)), this );
+        goto end;
+    }
+
+    savePriKeyCert( &pri_key_, &binCert );
+
+end :
+    JS_BIN_reset( &binCMS );
+    JS_BIN_reset( &binCert );
 }
 
 void ESTClientDlg::initUI()
@@ -287,7 +317,7 @@ void ESTClientDlg::clickMakeSimpleEnroll()
     BIN binCSR = {0,0};
 
     QString strHex;
-    char *pPEM = NULL;
+    char *pBase64 = NULL;
 
     genKeyPair.setFixName( tr("EST SimpleEnroll KeyPair" ));
     if( genKeyPair.exec() != QDialog::Accepted ) goto end;
@@ -301,15 +331,17 @@ void ESTClientDlg::clickMakeSimpleEnroll()
     strHex = makeCSR.getCSRHex();
     JS_BIN_decodeHex( strHex.toStdString().c_str(), &binCSR );
 
-    JS_BIN_encodePEM( JS_PEM_TYPE_CSR, &binCSR, &pPEM );
+    JS_BIN_encodeBase64( &binCSR, &pBase64 );
 
-    mRequestText->setPlainText( pPEM );
+    mRequestText->setPlainText( pBase64 );
+    JS_BIN_reset( &pri_key_ );
+    JS_BIN_copy( &pri_key_, &binPriKey );
 
 end :
     JS_BIN_reset( &binPriKey );
     JS_BIN_reset( &binPubKey );
     JS_BIN_reset( &binCSR );
-    if( pPEM ) JS_free( pPEM );
+    if( pBase64 ) JS_free( pBase64 );
 }
 
 void ESTClientDlg::clickMakeSimpleReenroll()
@@ -327,7 +359,7 @@ void ESTClientDlg::clickMakeSimpleReenroll()
     int nParam = -1;
     JCertInfo sCertInfo;
     QString strHex;
-    char *pPEM = NULL;
+    char *pBase64 = NULL;
 
     if( mCertGroup->isChecked() == true )
     {
@@ -386,10 +418,12 @@ void ESTClientDlg::clickMakeSimpleReenroll()
 
     JS_BIN_decodeHex( strHex.toStdString().c_str(), &binCSR );
 
-    JS_BIN_encodePEM( JS_PEM_TYPE_CSR, &binCSR, &pPEM );
+    JS_BIN_encodeBase64( &binCSR, &pBase64 );
 
-    mRequestText->setPlainText( pPEM );
+    mRequestText->setPlainText( pBase64 );
     /* 새로 만든 개인키 저장해서 인증서 세트와 같이 저장 필요함 */
+    JS_BIN_reset( &pri_key_ );
+    JS_BIN_copy( &pri_key_, &binNewPri );
 
 end :
     JS_BIN_reset( &binPriKey );
@@ -401,7 +435,7 @@ end :
     JS_BIN_reset( &binNewPub );
 
     JS_PKI_resetCertInfo( &sCertInfo );
-    if( pPEM ) JS_free( pPEM );
+    if( pBase64 ) JS_free( pBase64 );
 }
 
 void ESTClientDlg::clickMakeFullCMC()
@@ -667,43 +701,6 @@ void ESTClientDlg::decodePriKey()
     JS_BIN_reset( &binData );
 }
 
-void ESTClientDlg::decodeRequest()
-{
-    BIN binData = {0,0};
-    QString strHex = mRequestText->toPlainText();
-
-    if( strHex.length() < 1)
-    {
-        berApplet->warningBox( tr( "No request available" ), this );
-        mRequestText->setFocus();
-        return;
-    }
-
-    int ret = getBINFromString( &binData, DATA_HEX, strHex );
-    FORMAT_WARN_GO(ret);
-
-    berApplet->decodeTitle( &binData, "EST Request" );
-end :
-    JS_BIN_reset( &binData );
-}
-
-void ESTClientDlg::decodeResponse()
-{
-    BIN binData = {0,0};
-    QString strHex = mResponseText->toPlainText();
-
-    if( strHex.length() < 1)
-    {
-        berApplet->warningBox( tr( "There is no response" ), this );
-        mResponseText->setFocus();
-        return;
-    }
-
-    JS_BIN_decodeHex( strHex.toStdString().c_str(), &binData );
-
-    berApplet->decodeTitle( &binData, "EST Response" );
-    JS_BIN_reset( &binData );
-}
 
 void ESTClientDlg::clearRequest()
 {

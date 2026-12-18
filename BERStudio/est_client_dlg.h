@@ -52,9 +52,6 @@ private slots:
     void decodeCert();
     void decodePriKey();
 
-    void decodeRequest();
-    void decodeResponse();
-
     void clearRequest();
     void clearResponse();
 
@@ -67,6 +64,7 @@ private slots:
     void clickViewCert();
 
     void checkEncPriKey();
+    void clickParseEnroll();
 private:
     void initUI();
     void initialize();
@@ -77,6 +75,8 @@ private:
 
     int getCA( BIN *pCA );
     void savePriKeyCert( const BIN *pPriKey, const BIN *pCert );
+
+    BIN pri_key_;
 };
 
 #endif // EST_CLIENT_DLG_H
