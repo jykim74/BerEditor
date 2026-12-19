@@ -2372,10 +2372,17 @@ int MainWindow::berFileOpen(const QString berPath)
 
 void MainWindow::setTitle( const QString strName )
 {
-    QString strTitle = berApplet->getBrand();
+    QString strTitle;
 
     if( strName.length() >= 1 )
+    {
+        strTitle = berApplet->getBrand();
         strTitle += QString( " - %1" ).arg( strName );
+    }
+    else
+    {
+        strTitle = berApplet->getBrandMode();
+    }
 
    setWindowTitle( strTitle );
 }

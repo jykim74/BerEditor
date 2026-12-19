@@ -90,7 +90,7 @@ void BerApplet::setBERPath( const QString strPath )
 }
 
 void BerApplet::start()
-{    
+{
     checkLicense();
 
     main_win_ = new MainWindow;
